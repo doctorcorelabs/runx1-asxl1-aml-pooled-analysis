@@ -1,0 +1,37 @@
+cohort,group,time_days,n_risk
+pooled-4,Wild-type keduanya,0,1780
+pooled-4,Wild-type keduanya,365,1157
+pooled-4,Wild-type keduanya,730,846
+pooled-4,Wild-type keduanya,1095,702
+pooled-4,Wild-type keduanya,1825,382
+pooled-4,Wild-type keduanya,3650,43
+pooled-4,RUNX1 saja,0,172
+pooled-4,RUNX1 saja,365,105
+pooled-4,RUNX1 saja,730,62
+pooled-4,RUNX1 saja,1095,44
+pooled-4,RUNX1 saja,1825,19
+pooled-4,RUNX1 saja,3650,2
+pooled-4,ASXL1 saja,0,79
+pooled-4,ASXL1 saja,365,44
+pooled-4,ASXL1 saja,730,28
+pooled-4,ASXL1 saja,1095,24
+pooled-4,ASXL1 saja,1825,10
+pooled-4,ASXL1 saja,3650,4
+pooled-4,Double-mutant,0,43
+pooled-4,Double-mutant,365,21
+pooled-4,Double-mutant,730,11
+pooled-4,Double-mutant,1095,8
+pooled-4,Double-mutant,1825,2
+pooled-4,Double-mutant,3650,0
+pooled-4,Either-gene,0,294
+pooled-4,Either-gene,365,170
+pooled-4,Either-gene,730,101
+pooled-4,Either-gene,1095,76
+pooled-4,Either-gene,1825,31
+pooled-4,Either-gene,3650,6
+pooled-4,Tidak ada keduanya,0,1780
+pooled-4,Tidak ada keduanya,365,1157
+pooled-4,Tidak ada keduanya,730,846
+pooled-4,Tidak ada keduanya,1095,702
+pooled-4,Tidak ada keduanya,1825,382
+pooled-4,Tidak ada keduanya,3650,43

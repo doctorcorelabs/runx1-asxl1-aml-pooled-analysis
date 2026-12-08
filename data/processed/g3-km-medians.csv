@@ -1,0 +1,37 @@
+cohort,group,n,events,median_os,median_ci_low,median_ci_high,median_os_bulan,median_ci_low_bulan,median_ci_high_bulan,time_unit
+GSE146173,geno 0,160,81,1382.0,,,45.400788436268066,,,hari
+GSE146173,geno 1,20,17,432.0,,,14.19185282522996,,,hari
+GSE146173,geno 2,11,6,1209.0,,,39.71747700394218,,,hari
+GSE146173,geno 3,14,10,621.0,,,20.40078843626807,,,hari
+GSE146173,either vs WT: either,45,33,607.0,,,19.940867279894874,,,hari
+GSE146173,either vs WT: WT,160,81,1382.0,,,45.400788436268066,,,hari
+TCGA-A,geno 0,114,77,427.3228786208,,,14.03820232,,,hari
+TCGA-A,geno 1,14,10,489.369760406,,,16.07653615,,,hari
+TCGA-A,geno 2,3,2,577.4363021572,,,18.96965513,,,hari
+TCGA-A,geno 3,3,3,181.13686424636,,,5.950619719,,,hari
+TCGA-A,either vs WT: either,20,15,489.369760406,,,16.07653615,,,hari
+TCGA-A,either vs WT: WT,114,77,427.3228786208,,,14.03820232,,,hari
+BeatAML-baris,geno 0,312,142,864.0,,,28.38370565045992,,,hari
+BeatAML-baris,geno 1,23,15,541.0,,,17.772667542706962,,,hari
+BeatAML-baris,geno 2,13,6,386.0,,,12.680683311432325,,,hari
+BeatAML-baris,geno 3,8,6,135.0,,,4.434954007884363,,,hari
+BeatAML-baris,either vs WT: either,44,27,386.0,,,12.680683311432325,,,hari
+BeatAML-baris,either vs WT: WT,312,142,864.0,,,28.38370565045992,,,hari
+BeatAML-subjek,geno 0,281,126,870.0,,,28.580814717477004,,,hari
+BeatAML-subjek,geno 1,19,11,541.0,,,17.772667542706962,,,hari
+BeatAML-subjek,geno 2,13,6,386.0,,,12.680683311432325,,,hari
+BeatAML-subjek,geno 3,7,5,135.0,,,4.434954007884363,,,hari
+BeatAML-subjek,either vs WT: either,39,22,470.0,,,15.440210249671484,,,hari
+BeatAML-subjek,either vs WT: WT,281,126,870.0,,,28.580814717477004,,,hari
+AMLSG,geno 0,1194,684,888.0,,,29.17214191852825,,,hari
+AMLSG,geno 1,115,83,579.0,,,19.021024967148488,,,hari
+AMLSG,geno 2,52,40,396.0,,,13.009198423127463,,,hari
+AMLSG,geno 3,18,17,380.0,,,12.483574244415243,,,hari
+AMLSG,either vs WT: either,185,140,480.0,,,15.768725361366622,,,hari
+AMLSG,either vs WT: WT,1194,684,888.0,,,29.17214191852825,,,hari
+GSE37642-primer,geno 0 (WT),311,220,403.0,,,13.23915900131406,,,hari
+GSE37642-primer,geno 1 (RUNX1-mut),57,56,183.0,,,6.011826544021025,,,hari
+GSE37642-sens-dual,geno 0 (WT),311,220,403.0,,,13.23915900131406,,,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),59,57,184.0,,,6.044678055190539,,,hari
+GSE37642-S3,geno 0 (WT),291,210,369.0,,,12.12220762155059,,,hari
+GSE37642-S3,geno 1 (RUNX1-mut),57,56,183.0,,,6.011826544021025,,,hari

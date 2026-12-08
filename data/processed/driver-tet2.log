@@ -1,0 +1,85 @@
+SRC bytes: 38531
+OK out-dir g3-repl-tet2-20261208
+OK penanda log TET2
+OK input mutasi TCGA rebuild-156
+OK ekspektasi TCGA 134/92
+OK REPL-CHECK TCGA 134/92
+OK string ringkasan deviasi
+WROTE /data/home/icksh-p1/scripts/week2/g3-cox-repl-tet2.py bytes: 38728
+G3-COX-REPLACEMENT D-21 ANY-ROW + D-23 overallSurvival(hari) + D-28 TCGA os_months 0,0 dikeluarkan + ph_test robust + TET2-REBUILD 2026-12-08 (entrez 54790; subset A 145/102; Cox 134/92)
+TCGA crosstab NPM1 x FLT3 (cek marginal identik 54/54):
+flt3   0   1
+npm1        
+0     65  21
+1     19  29
+Beat AML: subjek tanpa sampel DNA di prep (dnmt3a NA): 11 baris
+AMLSG FINAL_CALL non-OK per gen target:
+  RUNX1: total baris 151, FINAL_CALL: {'OK': 151}
+  ASXL1: total baris 71, FINAL_CALL: {'OK': 71}
+  NPM1: total baris 440, FINAL_CALL: {'OK': 440}
+  TP53: total baris 111, FINAL_CALL: {'OK': 111}
+  DNMT3A: total baris 382, FINAL_CALL: {'OK': 382}
+  FLT3: total baris 572, FINAL_CALL: {'OK': 572}
+AMLSG NPM1 klinis vs genetik: cocok 1379 dari 1379, klinis-mut 435, genetik-mut 435
+CHECK GSE146173: got={'n': 205, 'ev': 114, 'r': 34, 'a': 25, 'dbl': 14, 'eth': 45, 'wt': 160} expected={'n': 205, 'ev': 114, 'r': 34, 'a': 25, 'dbl': 14, 'eth': 45, 'wt': 160} match=True
+CHECK TCGA-A: got={'n': 134, 'ev': 92, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 114} expected={'n': 134, 'ev': 92, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 114} match=True
+CHECK BeatAML-baris: got={'n': 356, 'ev': 169, 'r': 31, 'a': 21, 'dbl': 8, 'eth': 44, 'wt': 312} expected={'n': 356, 'ev': 169, 'r': 31, 'a': 21, 'dbl': 8, 'eth': 44, 'wt': 312} match=True
+CHECK BeatAML-subjek: got={'n': 320, 'ev': 148, 'r': 26, 'a': 20, 'dbl': 7, 'eth': 39, 'wt': 281} expected={'n': 320, 'ev': 148, 'r': 26, 'a': 20, 'dbl': 7, 'eth': 39, 'wt': 281} match=True
+CHECK AMLSG: got={'n': 1379, 'ev': 824, 'r': 133, 'a': 70, 'dbl': 18, 'eth': 185, 'wt': 1194} expected={'n': 1379, 'ev': 824, 'r': 133, 'a': 70, 'dbl': 18, 'eth': 185, 'wt': 1194} match=True
+CHECK GSE37642-primer: got={'n': 368, 'ev': 276, 'r': 57, 'a': 0, 'dbl': 0, 'eth': 57, 'wt': 311} expected={'n': 368, 'ev': 276, 'r': 57} match=True
+CHECK GSE37642-sens-dual: got={'n': 370, 'ev': 277, 'r': 59, 'a': 0, 'dbl': 0, 'eth': 59, 'wt': 311} expected={'n': 370, 'ev': 277, 'r': 59} match=True
+CHECK GSE37642-S3: got={'n': 348, 'ev': 266, 'r': 57, 'a': 0, 'dbl': 0, 'eth': 57, 'wt': 291} expected={'n': 348, 'ev': 266, 'r': 57} match=True
+PH GSE146173 Model B RUNX1: global_p=0.9094 pelanggar=[]
+PH GSE146173 Model B ASXL1: global_p=0.8052 pelanggar=[]
+PH GSE146173 Model B either: global_p=0.9254 pelanggar=[]
+PH TCGA-A Model B RUNX1: global_p=0.2202 pelanggar=[]
+PH TCGA-A Model B ASXL1: global_p=0.4824 pelanggar=[]
+PH TCGA-A Model B either: global_p=0.2815 pelanggar=[]
+PH BeatAML-baris Model B RUNX1: global_p=0.0001852 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-baris Model B ASXL1: global_p=0.0001456 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-baris Model B either: global_p=0.0004772 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B RUNX1: global_p=0.003265 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B ASXL1: global_p=0.001207 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B either: global_p=0.002037 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH AMLSG Model B RUNX1: global_p=0.2773 pelanggar=['flt3_itd']
+PH AMLSG Model B ASXL1: global_p=0.2532 pelanggar=['flt3_itd']
+PH AMLSG Model B either: global_p=0.2915 pelanggar=['flt3_itd']
+PH GSE37642-primer Model B RUNX1: global_p=0.3729 pelanggar=[]
+PH GSE37642-sens-dual Model B RUNX1: global_p=0.4216 pelanggar=[]
+PH GSE37642-S3 Model B RUNX1: global_p=0.4306 pelanggar=[]
+T3 rows: 18; T5 rows: 24; PH rows: 132; geno4 rows: 15
+KM rows: 36; at-risk rows: 216; log-rank rows: 13
+G3-COX SELESAI
+REPL-APPENDIX dimulai (meta fixed/random + Holm + IPD strata + eksploratori)
+REPL-CHECK TCGA-A pasca-D-28: {'n': 134, 'E': 92, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 114, 'r_deaths': 13, 'eth_deaths': 15}
+REPL-CHECK BeatAML-subjek ANY-ROW: {'n': 320, 'E': 148, 'r': 26, 'a': 20, 'dbl': 7, 'eth': 39, 'wt': 281, 'r_deaths': 16, 'eth_deaths': 22}
+REPL-META primer-subjek RUNX1: k=5 n=2406 E=1454 FE HR=1.6930 (1.4607-1.9624) p=2.754e-12 RE HR=1.7160 Q=6.430 df=4 pQ=0.1693 I2=37.8%
+REPL-META primer-subjek ASXL1: k=4 n=2038 E=1178 FE HR=1.6027 (1.2899-1.9914) p=2.063e-05 RE HR=1.6027 Q=1.678 df=3 pQ=0.6419 I2=0.0%
+REPL-META primer-subjek either: k=4 n=2038 E=1178 FE HR=1.5366 (1.3222-1.7858) p=2.112e-08 RE HR=1.5366 Q=1.914 df=3 pQ=0.5904 I2=0.0%
+REPL-META pembanding-baris RUNX1: k=5 n=2442 E=1475 FE HR=1.7280 (1.4933-1.9996) p=2.058e-13 RE HR=1.7680 Q=6.510 df=4 pQ=0.1642 I2=38.6%
+REPL-META pembanding-baris ASXL1: k=4 n=2074 E=1199 FE HR=1.6178 (1.3037-2.0076) p=1.255e-05 RE HR=1.6178 Q=1.748 df=3 pQ=0.6264 I2=0.0%
+REPL-META pembanding-baris either: k=4 n=2074 E=1199 FE HR=1.5689 (1.3523-1.8202) p=2.83e-09 RE HR=1.5689 Q=1.839 df=3 pQ=0.6066 I2=0.0%
+REPL-META 3kohort-subjek RUNX1: k=3 n=659 E=354 FE HR=1.6429 (1.2290-2.1963) p=0.0008025 RE HR=1.6429 Q=1.584 df=2 pQ=0.453 I2=0.0%
+REPL-META 3kohort-subjek ASXL1: k=3 n=659 E=354 FE HR=1.3705 (0.9496-1.9779) p=0.0922 RE HR=1.3705 Q=0.601 df=2 pQ=0.7404 I2=0.0%
+REPL-META 3kohort-subjek either: k=3 n=659 E=354 FE HR=1.4659 (1.1234-1.9127) p=0.00484 RE HR=1.4659 Q=1.737 df=2 pQ=0.4195 I2=0.0%
+REPL-META 3kohort-baris RUNX1: k=3 n=695 E=375 FE HR=1.7739 (1.3432-2.3427) p=5.354e-05 RE HR=1.7739 Q=1.672 df=2 pQ=0.4335 I2=0.0%
+REPL-META 3kohort-baris ASXL1: k=3 n=695 E=375 FE HR=1.4140 (0.9856-2.0285) p=0.05993 RE HR=1.4140 Q=0.915 df=2 pQ=0.633 I2=0.0%
+REPL-META 3kohort-baris either: k=3 n=695 E=375 FE HR=1.5649 (1.2103-2.0233) p=0.0006352 RE HR=1.5649 Q=1.838 df=2 pQ=0.3989 I2=0.0%
+REPL-HOLM primer RUNX1: p mentah=2.754e-12 Holm-adjusted=8.261e-12
+REPL-HOLM primer ASXL1: p mentah=2.063e-05 Holm-adjusted=2.063e-05
+REPL-HOLM primer either: p mentah=2.112e-08 Holm-adjusted=4.223e-08
+REPL-HOLM ModelB RUNX1: p mentah=4.278e-06 Holm-adjusted=1.283e-05
+REPL-HOLM ModelB ASXL1: p mentah=0.001105 Holm-adjusted=0.001105
+REPL-HOLM ModelB either: p mentah=5.587e-05 Holm-adjusted=0.0001117
+REPL-IPD IPD-univariabel-strata (5 kohort) runx1: n=2406 E=1454 HR=1.6744 (1.4458-1.9390) p=5.833e-12 PHglobal=0.02774
+REPL-IPD IPD-1 strata+usia (5 kohort) runx1: n=2371 E=1428 HR=1.3435 (1.1565-1.5608) p=0.0001127 PHglobal=0.1417
+REPL-IPD IPD-2 strata+usia+NPM1+FLT3+TP53 (4 kohort) runx1: n=2003 E=1152 HR=1.3580 (1.1334-1.6270) p=0.0009075 PHglobal=0.2501
+REPL-IPD IPD-univariabel-strata (4 kohort) asxl1: n=2038 E=1178 HR=1.5885 (1.2776-1.9750) p=3.115e-05 PHglobal=0.5882
+REPL-IPD IPD-1 strata+usia (4 kohort) asxl1: n=2003 E=1152 HR=1.3138 (1.0511-1.6420) p=0.01647 PHglobal=0.7895
+REPL-IPD IPD-2 strata+usia+NPM1+FLT3+TP53 (4 kohort) asxl1: n=2003 E=1152 HR=1.3881 (1.1063-1.7417) p=0.004623 PHglobal=0.2751
+REPL-IPD IPD-univariabel-strata (4 kohort) either: n=2038 E=1178 HR=1.5313 (1.3179-1.7793) p=2.611e-08 PHglobal=0.6672
+REPL-IPD IPD-1 strata+usia (4 kohort) either: n=2003 E=1152 HR=1.2816 (1.0992-1.4942) p=0.001535 PHglobal=0.6908
+REPL-IPD IPD-2 strata+usia+NPM1+FLT3+TP53 (4 kohort) either: n=2003 E=1152 HR=1.3674 (1.1624-1.6086) p=0.0001592 PHglobal=0.3142
+REPL-EKSPLORATORI double META FE HR=2.1784 p=7.861e-06; interaksi HR=1.0165 p=0.9461
+REPL-APPENDIX SELESAI
+RC 0

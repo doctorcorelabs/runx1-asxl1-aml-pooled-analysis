@@ -1,0 +1,21 @@
+{
+  "geo_accessions": {
+    "GSE146173": "discovery + validation cohort (n=205)",
+    "GSE37642": "GPL96, RUNX1-only cohort (n=368 rows)",
+    "GSE6891": "score-distribution cohort",
+    "GSE71014": "Asian validation cohort"
+  },
+  "cbioportal": {
+    "study": "laml_tcga_pan_can_atlas_2018",
+    "molecular_profile": "laml_tcga_pan_can_atlas_2018_mutations",
+    "sample_list": "laml_tcga_pan_can_atlas_2018_all",
+    "import_date": "2026-10-30",
+    "api_base": "https://www.cbioportal.org/api",
+    "note": "Study identifier confirmed in analysis/01d-cbioportal.py, docs/verification/deviation-log.md, and data/processed/tet2-rebuild-20261208/FETCH-LOG.md."
+  },
+  "tet2_entrez": {
+    "correct": 54790,
+    "wrong_in_01d": 54739,
+    "wrong_gene": "XAF1 (0 mutation records in this study, so the original fetch returned [])"
+  }
+}

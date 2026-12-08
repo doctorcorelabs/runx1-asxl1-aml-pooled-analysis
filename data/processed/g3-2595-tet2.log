@@ -1,0 +1,47 @@
+G3-2595-TET2 dimulai (eksklusi ambiguous-lineage atas data TCGA rebuild)
+BeatAML-subjek frame: n=320 E=148 r=26 a=20 eth=39 wt=281
+Subjek 2595: time=314.0 event=1 runx1=0 asxl1=0
+Subjek 2606: time=3022.0 event=0 runx1=0 asxl1=0
+Subjek 2664: time=455.0 event=0 runx1=0 asxl1=0
+Per-cohort rows berubah lama->baru: 3 (kohort: ['TCGA-A'])
+BEAT-SUBJ baseline RUNX1: n=320 E=148 HR=1.5361 (0.9136-2.5826) p=0.1054
+BEAT-SUBJ baseline ASXL1: n=320 E=148 HR=1.6297 (0.8798-3.0187) p=0.1204
+BEAT-SUBJ baseline either: n=320 E=148 HR=1.4009 (0.8899-2.2055) p=0.1454
+BEAT-SUBJ excl-2595 RUNX1: n=319 E=147 HR=1.5442 (0.9182-2.5968) p=0.1014
+BEAT-SUBJ excl-2595 ASXL1: n=319 E=147 HR=1.6362 (0.8832-3.0313) p=0.1176
+BEAT-SUBJ excl-2595 either: n=319 E=147 HR=1.4085 (0.8944-2.2181) p=0.1393
+BEAT-SUBJ excl-all3 RUNX1: n=317 E=147 HR=1.5290 (0.9092-2.5714) p=0.1094
+BEAT-SUBJ excl-all3 ASXL1: n=317 E=147 HR=1.6212 (0.8751-3.0034) p=0.1246
+BEAT-SUBJ excl-all3 either: n=317 E=147 HR=1.3942 (0.8853-2.1955) p=0.1515
+POOL-old-baseline RUNX1: n=2401 E=1452 FE HR=1.6879 (1.4562-1.9565) p=3.682e-12 Holm=1.105e-11 Q=6.775 I2=41.0%
+POOL-old-baseline ASXL1: n=2033 E=1176 FE HR=1.5984 (1.2864-1.9860) p=2.304e-05 Holm=2.304e-05 Q=1.865 I2=0.0%
+POOL-old-baseline either: n=2033 E=1176 FE HR=1.5308 (1.3172-1.7791) p=2.817e-08 Holm=5.633e-08 Q=2.365 I2=0.0%
+POOL-old-excl-2595 RUNX1: n=2400 E=1451 FE HR=1.6887 (1.4568-1.9574) p=3.542e-12 Holm=1.063e-11 Q=6.761 I2=40.8%
+POOL-old-excl-2595 ASXL1: n=2032 E=1175 FE HR=1.5992 (1.2870-1.9870) p=2.261e-05 Holm=2.261e-05 Q=1.867 I2=0.0%
+POOL-old-excl-2595 either: n=2032 E=1175 FE HR=1.5317 (1.3180-1.7802) p=2.699e-08 Holm=5.397e-08 Q=2.347 I2=0.0%
+POOL-old-excl-all3 RUNX1: n=2398 E=1451 FE HR=1.6873 (1.4557-1.9558) p=3.817e-12 Holm=1.145e-11 Q=6.787 I2=41.1%
+POOL-old-excl-all3 ASXL1: n=2030 E=1175 FE HR=1.5973 (1.2855-1.9847) p=2.367e-05 Holm=2.367e-05 Q=1.863 I2=0.0%
+POOL-old-excl-all3 either: n=2030 E=1175 FE HR=1.5300 (1.3165-1.7782) p=2.934e-08 Holm=5.868e-08 Q=2.381 I2=0.0%
+POOL-new-baseline RUNX1: n=2406 E=1454 FE HR=1.6930 (1.4607-1.9624) p=2.754e-12 Holm=8.261e-12 Q=6.430 I2=37.8%
+POOL-new-baseline ASXL1: n=2038 E=1178 FE HR=1.6027 (1.2899-1.9914) p=2.063e-05 Holm=2.063e-05 Q=1.678 I2=0.0%
+POOL-new-baseline either: n=2038 E=1178 FE HR=1.5366 (1.3222-1.7858) p=2.112e-08 Holm=4.223e-08 Q=1.914 I2=0.0%
+POOL-new-excl-2595 RUNX1: n=2405 E=1453 FE HR=1.6938 (1.4613-1.9633) p=2.648e-12 Holm=7.945e-12 Q=6.416 I2=37.7%
+POOL-new-excl-2595 ASXL1: n=2037 E=1177 FE HR=1.6035 (1.2905-1.9924) p=2.024e-05 Holm=2.024e-05 Q=1.679 I2=0.0%
+POOL-new-excl-2595 either: n=2037 E=1177 FE HR=1.5375 (1.3230-1.7869) p=2.022e-08 Holm=4.045e-08 Q=1.896 I2=0.0%
+POOL-new-excl-all3 RUNX1: n=2403 E=1453 FE HR=1.6924 (1.4601-1.9617) p=2.855e-12 Holm=8.565e-12 Q=6.443 I2=37.9%
+POOL-new-excl-all3 ASXL1: n=2035 E=1177 FE HR=1.6017 (1.2891-1.9901) p=2.12e-05 Holm=2.12e-05 Q=1.676 I2=0.0%
+POOL-new-excl-all3 either: n=2035 E=1177 FE HR=1.5358 (1.3215-1.7849) p=2.2e-08 Holm=4.4e-08 Q=1.931 I2=0.0%
+VALIDASI-A RUNX1: hitung=1.6879422 terbitan=1.6879422 selisih=2.22e-16 LOLOS
+VALIDASI-A ASXL1: hitung=1.5983751 terbitan=1.5983751 selisih=0.00e+00 LOLOS
+VALIDASI-A either: hitung=1.5307983 terbitan=1.5307983 selisih=0.00e+00 LOLOS
+VALIDASI-B excl-2595 RUNX1: hitung=1.6887 repair-note=1.689 pembulatan-3desimal=LOLOS
+VALIDASI-B excl-2595 ASXL1: hitung=1.5992 repair-note=1.599 pembulatan-3desimal=LOLOS
+VALIDASI-B excl-2595 either: hitung=1.5317 repair-note=1.532 pembulatan-3desimal=LOLOS
+VALIDASI-B excl-all3 RUNX1: hitung=1.6873 repair-note=1.687 pembulatan-3desimal=LOLOS
+VALIDASI-B excl-all3 ASXL1: hitung=1.5973 repair-note=1.597 pembulatan-3desimal=LOLOS
+VALIDASI-B excl-all3 either: hitung=1.5300 repair-note=1.530 pembulatan-3desimal=LOLOS
+VALIDASI-C RUNX1: hitung=1.6930452 tet2-meta=1.6930452 selisih=0.00e+00 LOLOS
+VALIDASI-C ASXL1: hitung=1.6027381 tet2-meta=1.6027381 selisih=0.00e+00 LOLOS
+VALIDASI-C either: hitung=1.5365904 tet2-meta=1.5365904 selisih=0.00e+00 LOLOS
+SEMUA VALIDASI LOLOS
+G3-2595-TET2 SELESAI

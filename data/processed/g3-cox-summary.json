@@ -1,0 +1,1130 @@
+{
+  "t3": [
+    {
+      "cohort": "GSE146173",
+      "test": "RUNX1",
+      "n": 205,
+      "events": 114,
+      "n_exposed": 34,
+      "events_exposed": 27,
+      "hr": 1.9877141980592572,
+      "ci_low": 1.2876295537416829,
+      "ci_high": 3.068435111391506,
+      "p": 0.0019276778930782655,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "GSE146173",
+      "test": "ASXL1",
+      "n": 205,
+      "events": 114,
+      "n_exposed": 25,
+      "events_exposed": 16,
+      "hr": 1.3094903873851838,
+      "ci_low": 0.7714604874319112,
+      "ci_high": 2.222751654284229,
+      "p": 0.31788433617836465,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "GSE146173",
+      "test": "either",
+      "n": 205,
+      "events": 114,
+      "n_exposed": 45,
+      "events_exposed": 33,
+      "hr": 1.758857505739849,
+      "ci_low": 1.1712482891187186,
+      "ci_high": 2.641267231071136,
+      "p": 0.006490159540001722,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "RUNX1",
+      "n": 134,
+      "events": 92,
+      "n_exposed": 17,
+      "events_exposed": 13,
+      "hr": 1.2584783690602335,
+      "ci_low": 0.6964775900793029,
+      "ci_high": 2.2739680758603775,
+      "p": 0.4462763751622141,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "ASXL1",
+      "n": 134,
+      "events": 92,
+      "n_exposed": 6,
+      "events_exposed": 5,
+      "hr": 1.0791358096400305,
+      "ci_low": 0.43751864884032504,
+      "ci_high": 2.6616787621147733,
+      "p": 0.8686732797485884,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "either",
+      "n": 134,
+      "events": 92,
+      "n_exposed": 20,
+      "events_exposed": 15,
+      "hr": 1.1148025984818766,
+      "ci_low": 0.6386205310391923,
+      "ci_high": 1.9460458491048325,
+      "p": 0.7022177264812296,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "RUNX1",
+      "n": 356,
+      "events": 169,
+      "n_exposed": 31,
+      "events_exposed": 21,
+      "hr": 1.919973701694333,
+      "ci_low": 1.2144805830915821,
+      "ci_high": 3.035288555881228,
+      "p": 0.005245941555169159,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "ASXL1",
+      "n": 356,
+      "events": 169,
+      "n_exposed": 21,
+      "events_exposed": 12,
+      "hr": 1.744985505518272,
+      "ci_low": 0.9679701203254806,
+      "ci_high": 3.1457318263553264,
+      "p": 0.06407008062968915,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "either",
+      "n": 356,
+      "events": 169,
+      "n_exposed": 44,
+      "events_exposed": 27,
+      "hr": 1.671072294542438,
+      "ci_low": 1.1062509020440132,
+      "ci_high": 2.5242760104671333,
+      "p": 0.014696994142172312,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "RUNX1",
+      "n": 320,
+      "events": 148,
+      "n_exposed": 26,
+      "events_exposed": 16,
+      "hr": 1.536079992719762,
+      "ci_low": 0.9136139256337646,
+      "ci_high": 2.5826464306541235,
+      "p": 0.10541367369892758,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "ASXL1",
+      "n": 320,
+      "events": 148,
+      "n_exposed": 20,
+      "events_exposed": 11,
+      "hr": 1.6296980676023727,
+      "ci_low": 0.879834238386197,
+      "ci_high": 3.0186547370768633,
+      "p": 0.12044588897971345,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "either",
+      "n": 320,
+      "events": 148,
+      "n_exposed": 39,
+      "events_exposed": 22,
+      "hr": 1.4009416374604546,
+      "ci_low": 0.88987539149931,
+      "ci_high": 2.20551943600061,
+      "p": 0.1453733498885676,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "RUNX1",
+      "n": 1379,
+      "events": 824,
+      "n_exposed": 133,
+      "events_exposed": 100,
+      "hr": 1.4961465515814074,
+      "ci_low": 1.2135327799701054,
+      "ci_high": 1.8445768756770458,
+      "p": 0.0001620666286213605,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "ASXL1",
+      "n": 1379,
+      "events": 824,
+      "n_exposed": 70,
+      "events_exposed": 57,
+      "hr": 1.7439177724882875,
+      "ci_low": 1.3320746070657459,
+      "ci_high": 2.283092239029827,
+      "p": 5.208014169606803e-05,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "either",
+      "n": 1379,
+      "events": 824,
+      "n_exposed": 185,
+      "events_exposed": 140,
+      "hr": 1.5708749100156687,
+      "ci_low": 1.3093416460989014,
+      "ci_high": 1.8846478993996203,
+      "p": 1.1693841593093754e-06,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "GSE37642-primer",
+      "test": "RUNX1",
+      "n": 368,
+      "events": 276,
+      "n_exposed": 57,
+      "events_exposed": 56,
+      "hr": 2.248820667924774,
+      "ci_low": 1.6678031382105951,
+      "ci_high": 3.0322489990704464,
+      "p": 1.0720724149854365e-07,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "GSE37642-sens-dual",
+      "test": "RUNX1",
+      "n": 370,
+      "events": 277,
+      "n_exposed": 59,
+      "events_exposed": 57,
+      "hr": 2.1010139676992496,
+      "ci_low": 1.5632203192972818,
+      "ci_high": 2.8238244078427126,
+      "p": 8.593313123304145e-07,
+      "time_unit": "hari"
+    },
+    {
+      "cohort": "GSE37642-S3",
+      "test": "RUNX1",
+      "n": 348,
+      "events": 266,
+      "n_exposed": 57,
+      "events_exposed": 56,
+      "hr": 2.2099043154571922,
+      "ci_low": 1.636601330913548,
+      "ci_high": 2.984035874363038,
+      "p": 2.2808513078555041e-07,
+      "time_unit": "hari"
+    }
+  ],
+  "t5": [
+    {
+      "cohort": "GSE146173",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 198,
+      "events_used": 108,
+      "n_params": 8,
+      "epv": 13.5,
+      "hr_adj": 1.3977802171159142,
+      "ci_low": 0.8147864106646943,
+      "ci_high": 2.3979162020715723,
+      "p": 0.22393531086485902,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat)"
+    },
+    {
+      "cohort": "GSE146173",
+      "test": "ASXL1",
+      "exposure": "asxl1",
+      "n_used": 198,
+      "events_used": 108,
+      "n_params": 8,
+      "epv": 13.5,
+      "hr_adj": 1.0051717908585462,
+      "ci_low": 0.5362364946439,
+      "ci_high": 1.8841879268376471,
+      "p": 0.9871620376489681,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat)"
+    },
+    {
+      "cohort": "GSE146173",
+      "test": "either",
+      "exposure": "either",
+      "n_used": 198,
+      "events_used": 108,
+      "n_params": 8,
+      "epv": 13.5,
+      "hr_adj": 1.2430599754762177,
+      "ci_low": 0.7419437436760498,
+      "ci_high": 2.0826351267214207,
+      "p": 0.40860911093563435,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat)"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 100,
+      "events_used": 66,
+      "n_params": 6,
+      "epv": 11.0,
+      "hr_adj": 1.7179091267572824,
+      "ci_low": 0.8041257278881351,
+      "ci_high": 3.670087481899998,
+      "p": 0.1623823684867204,
+      "covariates_used": "age;npm1;flt3;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa WBC dan kariotipe (tidak tersedia di file TCGA)"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "ASXL1",
+      "exposure": "asxl1",
+      "n_used": 100,
+      "events_used": 66,
+      "n_params": 6,
+      "epv": 11.0,
+      "hr_adj": 1.0498503540718562,
+      "ci_low": 0.2459503047908058,
+      "ci_high": 4.481335231043,
+      "p": 0.947617249727619,
+      "covariates_used": "age;npm1;flt3;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa WBC dan kariotipe (tidak tersedia di file TCGA)"
+    },
+    {
+      "cohort": "TCGA-A",
+      "test": "either",
+      "exposure": "either",
+      "n_used": 100,
+      "events_used": 66,
+      "n_params": 6,
+      "epv": 11.0,
+      "hr_adj": 1.5204118127427435,
+      "ci_low": 0.7164097543639047,
+      "ci_high": 3.2267177634678847,
+      "p": 0.2751396782049837,
+      "covariates_used": "age;npm1;flt3;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa WBC dan kariotipe (tidak tersedia di file TCGA)"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 2.2939454454875223,
+      "ci_low": 1.3788371529701569,
+      "ci_high": 3.816393905210386,
+      "p": 0.0013893304940205153,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa DNMT3A prep (diturunkan dari WES, any-variant) dan tanpa kariotipe"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "RUNX1 (stratifikasi PH)",
+      "exposure": "runx1",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 2.358411742461665,
+      "ci_low": 1.418804034776025,
+      "ci_high": 3.920277790765594,
+      "p": 0.0009357837339724817,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "ASXL1",
+      "exposure": "asxl1",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 1.659840858897132,
+      "ci_low": 0.8881227733702591,
+      "ci_high": 3.1021292995442393,
+      "p": 0.11225975849126922,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa DNMT3A prep (diturunkan dari WES, any-variant) dan tanpa kariotipe"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "ASXL1 (stratifikasi PH)",
+      "exposure": "asxl1",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 1.8120641040383674,
+      "ci_low": 0.962179631874852,
+      "ci_high": 3.4126437604443667,
+      "p": 0.06568131204884052,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "either",
+      "exposure": "either",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 1.9298513092885785,
+      "ci_low": 1.2067269321288245,
+      "ci_high": 3.086303932400549,
+      "p": 0.006062835583343098,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Model B tanpa DNMT3A prep (diturunkan dari WES, any-variant) dan tanpa kariotipe"
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "test": "either (stratifikasi PH)",
+      "exposure": "either",
+      "n_used": 297,
+      "events_used": 146,
+      "n_params": 7,
+      "epv": 20.86,
+      "hr_adj": 2.0659232040449518,
+      "ci_low": 1.2904812698820707,
+      "ci_high": 3.3073232325188178,
+      "p": 0.0025099264091795856,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.8686033446423909,
+      "ci_low": 1.0559146739034178,
+      "ci_high": 3.3067808847669315,
+      "p": 0.03181011185055817,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Sensitivitas S6: level subjek, agregasi baris pertama per subjek (g3c)"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "RUNX1 (stratifikasi PH)",
+      "exposure": "runx1",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.92625156981381,
+      "ci_low": 1.088784578085322,
+      "ci_high": 3.4078780916746236,
+      "p": 0.024310326999330948,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "ASXL1",
+      "exposure": "asxl1",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.6328452966848508,
+      "ci_low": 0.8477003339695979,
+      "ci_high": 3.1451960746796863,
+      "p": 0.1426574047817497,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Sensitivitas S6: level subjek, agregasi baris pertama per subjek (g3c)"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "ASXL1 (stratifikasi PH)",
+      "exposure": "asxl1",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.7416634838005036,
+      "ci_low": 0.8974582290867799,
+      "ci_high": 3.3799809199930935,
+      "p": 0.10097394763236471,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "either",
+      "exposure": "either",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.651597228818302,
+      "ci_low": 0.9901752314738871,
+      "ci_high": 2.754839062354623,
+      "p": 0.05458815582564562,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "Sensitivitas S6: level subjek, agregasi baris pertama per subjek (g3c)"
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "test": "either (stratifikasi PH)",
+      "exposure": "either",
+      "n_used": 267,
+      "events_used": 128,
+      "n_params": 7,
+      "epv": 18.29,
+      "hr_adj": 1.7574776045076452,
+      "ci_low": 1.051867921586914,
+      "ci_high": 2.9364214526915915,
+      "p": 0.031315175968213836,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a",
+      "time_unit": "hari",
+      "note": "REMEDI PH: stratifikasi atas flt3_itd (pelanggar PH, p Schoenfeld <0,05); model primer tetap dilaporkan apa adanya."
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 1268,
+      "events_used": 749,
+      "n_params": 8,
+      "epv": 93.62,
+      "hr_adj": 1.328306407299478,
+      "ci_low": 1.0611301719374453,
+      "ci_high": 1.6627535040789128,
+      "p": 0.013219024526382378,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat); karyo = kolom complex (monosomal tidak tersedia terpisah); TP53/DNMT3A dari file genetik FINAL_CALL OK"
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "ASXL1",
+      "exposure": "asxl1",
+      "n_used": 1268,
+      "events_used": 749,
+      "n_params": 8,
+      "epv": 93.62,
+      "hr_adj": 1.5880871884800856,
+      "ci_low": 1.2003807629441852,
+      "ci_high": 2.1010174405234543,
+      "p": 0.0011998829462416282,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat); karyo = kolom complex (monosomal tidak tersedia terpisah); TP53/DNMT3A dari file genetik FINAL_CALL OK"
+    },
+    {
+      "cohort": "AMLSG",
+      "test": "either",
+      "exposure": "either",
+      "n_used": 1268,
+      "events_used": 749,
+      "n_params": 8,
+      "epv": 93.62,
+      "hr_adj": 1.405030189496299,
+      "ci_low": 1.1523439037203502,
+      "ci_high": 1.7131255929957883,
+      "p": 0.0007745031992109814,
+      "covariates_used": "age;log10wbc;npm1;flt3_itd;tp53;dnmt3a;karyo_complex",
+      "time_unit": "hari",
+      "note": "Model B penuh (7 kovariat); karyo = kolom complex (monosomal tidak tersedia terpisah); TP53/DNMT3A dari file genetik FINAL_CALL OK"
+    },
+    {
+      "cohort": "GSE37642-primer",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 368,
+      "events_used": 276,
+      "n_params": 2,
+      "epv": 138.0,
+      "hr_adj": 1.602858998077177,
+      "ci_low": 1.1757615217194783,
+      "ci_high": 2.1851003968557663,
+      "p": 0.0028442086429879515,
+      "covariates_used": "age",
+      "time_unit": "hari",
+      "note": "Hanya RUNX1; Model B = penyesuaian usia saja (tidak ada NPM1/FLT3/TP53/DNMT3A/WBC/kariotipe di file)"
+    },
+    {
+      "cohort": "GSE37642-sens-dual",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 370,
+      "events_used": 277,
+      "n_params": 2,
+      "epv": 138.5,
+      "hr_adj": 1.5284785332043633,
+      "ci_low": 1.126471446786805,
+      "ci_high": 2.073951038111592,
+      "p": 0.006434193945121782,
+      "covariates_used": "age",
+      "time_unit": "hari",
+      "note": "Sensitivitas K-06: 2 sampel dual dihitung sebagai mutan (n=370)"
+    },
+    {
+      "cohort": "GSE37642-S3",
+      "test": "RUNX1",
+      "exposure": "runx1",
+      "n_used": 348,
+      "events_used": 266,
+      "n_params": 2,
+      "epv": 133.0,
+      "hr_adj": 1.5897437987652783,
+      "ci_low": 1.164579006157284,
+      "ci_high": 2.1701278593814277,
+      "p": 0.0035059648901820868,
+      "covariates_used": "age",
+      "time_unit": "hari",
+      "note": "Sensitivitas S3: semua pembawa fusi dikeluarkan (n=348)"
+    }
+  ],
+  "ph_violations": [
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "age",
+      "test_statistic": 5.100432033447809,
+      "p": 0.023919885002953025,
+      "global_chi2": 28.41070839150672,
+      "global_df": 7,
+      "global_p": 0.00018522090861705642
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "log10wbc",
+      "test_statistic": 7.738018398777183,
+      "p": 0.005407010425081061,
+      "global_chi2": 28.41070839150672,
+      "global_df": 7,
+      "global_p": 0.00018522090861705642
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "flt3_itd",
+      "test_statistic": 13.612965752177987,
+      "p": 0.0002246287520799133,
+      "global_chi2": 28.41070839150672,
+      "global_df": 7,
+      "global_p": 0.00018522090861705642
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "age",
+      "test_statistic": 5.475136607579142,
+      "p": 0.019288853072163256,
+      "global_chi2": 28.985818677279337,
+      "global_df": 7,
+      "global_p": 0.00014555093830137533
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "log10wbc",
+      "test_statistic": 6.612996317352313,
+      "p": 0.01012371793847948,
+      "global_chi2": 28.985818677279337,
+      "global_df": 7,
+      "global_p": 0.00014555093830137533
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "flt3_itd",
+      "test_statistic": 14.382767469475537,
+      "p": 0.0001491611246812368,
+      "global_chi2": 28.985818677279337,
+      "global_df": 7,
+      "global_p": 0.00014555093830137533
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "age",
+      "test_statistic": 5.01366394590853,
+      "p": 0.025148028347729078,
+      "global_chi2": 26.131139586422293,
+      "global_df": 7,
+      "global_p": 0.0004772016378679078
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "log10wbc",
+      "test_statistic": 6.578692457747422,
+      "p": 0.010320667829969888,
+      "global_chi2": 26.131139586422293,
+      "global_df": 7,
+      "global_p": 0.0004772016378679078
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "flt3_itd",
+      "test_statistic": 13.930938976035101,
+      "p": 0.00018965096432145898,
+      "global_chi2": 26.131139586422293,
+      "global_df": 7,
+      "global_p": 0.0004772016378679078
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "age",
+      "test_statistic": 6.67415311270205,
+      "p": 0.009782098072214645,
+      "global_chi2": 21.365759801061852,
+      "global_df": 7,
+      "global_p": 0.0032648922506487432
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "log10wbc",
+      "test_statistic": 5.310716822936974,
+      "p": 0.021194634040809356,
+      "global_chi2": 21.365759801061852,
+      "global_df": 7,
+      "global_p": 0.0032648922506487432
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "flt3_itd",
+      "test_statistic": 6.818867163408029,
+      "p": 0.009019976631427097,
+      "global_chi2": 21.365759801061852,
+      "global_df": 7,
+      "global_p": 0.0032648922506487432
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "age",
+      "test_statistic": 6.799977501641223,
+      "p": 0.009115902122875972,
+      "global_chi2": 23.85833856124315,
+      "global_df": 7,
+      "global_p": 0.0012065391683888649
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "log10wbc",
+      "test_statistic": 5.228754467964657,
+      "p": 0.022216435999475592,
+      "global_chi2": 23.85833856124315,
+      "global_df": 7,
+      "global_p": 0.0012065391683888649
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "flt3_itd",
+      "test_statistic": 7.626607282396519,
+      "p": 0.005751339094110781,
+      "global_chi2": 23.85833856124315,
+      "global_df": 7,
+      "global_p": 0.0012065391683888649
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "age",
+      "test_statistic": 6.98674576025371,
+      "p": 0.0082115518335904,
+      "global_chi2": 22.554512194937168,
+      "global_df": 7,
+      "global_p": 0.002037205748139037
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "log10wbc",
+      "test_statistic": 4.641228017118239,
+      "p": 0.031212660053282142,
+      "global_chi2": 22.554512194937168,
+      "global_df": 7,
+      "global_p": 0.002037205748139037
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "flt3_itd",
+      "test_statistic": 7.436710857336253,
+      "p": 0.0063906580882176905,
+      "global_chi2": 22.554512194937168,
+      "global_df": 7,
+      "global_p": 0.002037205748139037
+    },
+    {
+      "cohort": "AMLSG",
+      "model": "Model B RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "flt3_itd",
+      "test_statistic": 4.645998416352215,
+      "p": 0.031126025899704673,
+      "global_chi2": 9.82772623231781,
+      "global_df": 8,
+      "global_p": 0.2773261438627024
+    },
+    {
+      "cohort": "AMLSG",
+      "model": "Model B ASXL1",
+      "exposure": "ASXL1",
+      "covariate": "flt3_itd",
+      "test_statistic": 4.856313343324003,
+      "p": 0.0275451353606525,
+      "global_chi2": 10.17118836714283,
+      "global_df": 8,
+      "global_p": 0.2532157861239981
+    },
+    {
+      "cohort": "AMLSG",
+      "model": "Model B either",
+      "exposure": "either",
+      "covariate": "flt3_itd",
+      "test_statistic": 4.688969876312216,
+      "p": 0.03035684139270605,
+      "global_chi2": 9.636330047471136,
+      "global_df": 8,
+      "global_p": 0.29148383464834804
+    },
+    {
+      "cohort": "GSE37642-primer",
+      "model": "univariabel RUNX1",
+      "exposure": "RUNX1",
+      "covariate": "runx1",
+      "test_statistic": 4.074361534543622,
+      "p": 0.04353871716564522,
+      "global_chi2": 4.074361534543622,
+      "global_df": 1,
+      "global_p": 0.04353871716564517
+    }
+  ],
+  "ph_global": [
+    [
+      "AMLSG",
+      "Model B ASXL1",
+      0.2532157861239981
+    ],
+    [
+      "AMLSG",
+      "Model B RUNX1",
+      0.2773261438627024
+    ],
+    [
+      "AMLSG",
+      "Model B either",
+      0.29148383464834804
+    ],
+    [
+      "AMLSG",
+      "univariabel ASXL1",
+      0.3517991987086344
+    ],
+    [
+      "AMLSG",
+      "univariabel RUNX1",
+      0.1222791628836154
+    ],
+    [
+      "AMLSG",
+      "univariabel either",
+      0.16863917764465697
+    ],
+    [
+      "BeatAML-baris",
+      "Model B ASXL1",
+      0.00014555093830137533
+    ],
+    [
+      "BeatAML-baris",
+      "Model B RUNX1",
+      0.00018522090861705642
+    ],
+    [
+      "BeatAML-baris",
+      "Model B either",
+      0.0004772016378679078
+    ],
+    [
+      "BeatAML-baris",
+      "univariabel ASXL1",
+      0.9605667417433557
+    ],
+    [
+      "BeatAML-baris",
+      "univariabel RUNX1",
+      0.46233457900704944
+    ],
+    [
+      "BeatAML-baris",
+      "univariabel either",
+      0.6763962855877896
+    ],
+    [
+      "BeatAML-subjek",
+      "Model B ASXL1",
+      0.0012065391683888649
+    ],
+    [
+      "BeatAML-subjek",
+      "Model B RUNX1",
+      0.0032648922506487432
+    ],
+    [
+      "BeatAML-subjek",
+      "Model B either",
+      0.002037205748139037
+    ],
+    [
+      "BeatAML-subjek",
+      "univariabel ASXL1",
+      0.6551654991698159
+    ],
+    [
+      "BeatAML-subjek",
+      "univariabel RUNX1",
+      0.6636547257404597
+    ],
+    [
+      "BeatAML-subjek",
+      "univariabel either",
+      0.4244785136694801
+    ],
+    [
+      "GSE146173",
+      "Model B ASXL1",
+      0.8051973551918391
+    ],
+    [
+      "GSE146173",
+      "Model B RUNX1",
+      0.9093565931432606
+    ],
+    [
+      "GSE146173",
+      "Model B either",
+      0.9254179858016448
+    ],
+    [
+      "GSE146173",
+      "univariabel ASXL1",
+      0.8834196077329015
+    ],
+    [
+      "GSE146173",
+      "univariabel RUNX1",
+      0.08118297835131327
+    ],
+    [
+      "GSE146173",
+      "univariabel either",
+      0.17207750196964033
+    ],
+    [
+      "GSE37642-S3",
+      "Model B RUNX1",
+      0.43057061506982486
+    ],
+    [
+      "GSE37642-S3",
+      "univariabel RUNX1",
+      0.07062080421925265
+    ],
+    [
+      "GSE37642-primer",
+      "Model B RUNX1",
+      0.3729214163976905
+    ],
+    [
+      "GSE37642-primer",
+      "univariabel RUNX1",
+      0.04353871716564517
+    ],
+    [
+      "GSE37642-sens-dual",
+      "Model B RUNX1",
+      0.421581235098345
+    ],
+    [
+      "GSE37642-sens-dual",
+      "univariabel RUNX1",
+      0.0713409761155337
+    ],
+    [
+      "TCGA-A",
+      "Model B ASXL1",
+      0.4824252848732252
+    ],
+    [
+      "TCGA-A",
+      "Model B RUNX1",
+      0.220199119831487
+    ],
+    [
+      "TCGA-A",
+      "Model B either",
+      0.2814971406698341
+    ],
+    [
+      "TCGA-A",
+      "univariabel ASXL1",
+      0.6276438278928775
+    ],
+    [
+      "TCGA-A",
+      "univariabel RUNX1",
+      0.38394217382608387
+    ],
+    [
+      "TCGA-A",
+      "univariabel either",
+      0.2609881790379095
+    ]
+  ],
+  "logrank": [
+    {
+      "cohort": "GSE146173",
+      "comparison": "4 level genotipe",
+      "test_statistic": 10.706010293430163,
+      "p": 0.013426594893644754
+    },
+    {
+      "cohort": "GSE146173",
+      "comparison": "either vs WT",
+      "test_statistic": 7.613110684201081,
+      "p": 0.005794543759483267
+    },
+    {
+      "cohort": "TCGA-A",
+      "comparison": "4 level genotipe",
+      "test_statistic": 1.6761597995247022,
+      "p": 0.6422469593683431
+    },
+    {
+      "cohort": "TCGA-A",
+      "comparison": "either vs WT",
+      "test_statistic": 0.14829399214863437,
+      "p": 0.7001710405603376
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "comparison": "4 level genotipe",
+      "test_statistic": 16.997217061392785,
+      "p": 0.0007076743999634153
+    },
+    {
+      "cohort": "BeatAML-baris",
+      "comparison": "either vs WT",
+      "test_statistic": 6.085915401119408,
+      "p": 0.01362637460943363
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "comparison": "4 level genotipe",
+      "test_statistic": 10.082264694031302,
+      "p": 0.017879644338884886
+    },
+    {
+      "cohort": "BeatAML-subjek",
+      "comparison": "either vs WT",
+      "test_statistic": 2.144082538728737,
+      "p": 0.14312057251162963
+    },
+    {
+      "cohort": "AMLSG",
+      "comparison": "4 level genotipe",
+      "test_statistic": 27.912405019428654,
+      "p": 3.789090311360626e-06
+    },
+    {
+      "cohort": "AMLSG",
+      "comparison": "either vs WT",
+      "test_statistic": 24.030493764381713,
+      "p": 9.482200872407505e-07
+    },
+    {
+      "cohort": "GSE37642-primer",
+      "comparison": "RUNX1-mut vs WT",
+      "test_statistic": 29.81553637367169,
+      "p": 4.7516883172130185e-08
+    },
+    {
+      "cohort": "GSE37642-sens-dual",
+      "comparison": "RUNX1-mut vs WT",
+      "test_statistic": 25.353568480714532,
+      "p": 4.772686583868464e-07
+    },
+    {
+      "cohort": "GSE37642-S3",
+      "comparison": "RUNX1-mut vs WT",
+      "test_statistic": 28.211291607295056,
+      "p": 1.0876818295973706e-07
+    }
+  ]
+}

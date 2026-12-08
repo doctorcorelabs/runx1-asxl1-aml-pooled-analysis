@@ -1,0 +1,27 @@
+{
+  "source": "Zenodo record 10654808, DOI 10.5281/zenodo.10654808, CC-BY-4.0 (Beat AML 2.0, Tyner et al.)",
+  "dbgap": "phs001657.v2.p1, study ID 30641",
+  "download_target": "data/raw/beataml/",
+  "download_script": "scripts/download/download-beataml2.py",
+  "note": "Only beataml_wes_wv1to4_mutations_dbgap.txt is frozen in this repo (data/processed/); the other files are downloaded on demand and SHA-verified. File SHAs below are as recorded in the Gate 2 manuscript Methods 2.2.2 for the same Beat AML 2.0 v3.0 release.",
+  "files": [
+    {
+      "name": "beataml_wv1to4_clinical.xlsx",
+      "bytes": 488278,
+      "sha256": "bc692f647f93945e1cf883271af5501bf75c8af3e681676241093c198ed167ad",
+      "note": "raw source of data/processed/beataml-prep.csv"
+    },
+    {
+      "name": "beataml_wes_wv1to4_mutations_dbgap.txt",
+      "bytes": 3668996,
+      "sha256": "5a5a5eb8f492b1385aebe85c490b9333f65590f09391a7c1951b04dd1dba1680",
+      "note": "also frozen in this repo at data/processed/beataml_wes_wv1to4_mutations_dbgap.txt; SHA verified against the frozen copy"
+    },
+    {
+      "name": "beataml_waves1to4_norm_exp_dbgap.txt",
+      "bytes": null,
+      "sha256": null,
+      "note": "about 281 MB; only needed by the guarded expression-subset step of 01d-cbioportal.py; no full SHA-256 was recorded in the available sources, so the download script verifies the file size and records the computed SHA-256 after download"
+    }
+  ]
+}

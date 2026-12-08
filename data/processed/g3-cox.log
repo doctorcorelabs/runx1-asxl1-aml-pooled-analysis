@@ -1,0 +1,44 @@
+G3-COX-REPLACEMENT D-21 ANY-ROW + D-23 overallSurvival(hari) + D-28 TCGA os_months 0,0 dikeluarkan + ph_test robust + TET2-REBUILD 2026-12-08 (entrez 54790; subset A 145/102; Cox 134/92)
+TCGA crosstab NPM1 x FLT3 (cek marginal identik 54/54):
+flt3   0   1
+npm1        
+0     65  21
+1     19  29
+Beat AML: subjek tanpa sampel DNA di prep (dnmt3a NA): 11 baris
+AMLSG FINAL_CALL non-OK per gen target:
+  RUNX1: total baris 151, FINAL_CALL: {'OK': 151}
+  ASXL1: total baris 71, FINAL_CALL: {'OK': 71}
+  NPM1: total baris 440, FINAL_CALL: {'OK': 440}
+  TP53: total baris 111, FINAL_CALL: {'OK': 111}
+  DNMT3A: total baris 382, FINAL_CALL: {'OK': 382}
+  FLT3: total baris 572, FINAL_CALL: {'OK': 572}
+AMLSG NPM1 klinis vs genetik: cocok 1379 dari 1379, klinis-mut 435, genetik-mut 435
+CHECK GSE146173: got={'n': 205, 'ev': 114, 'r': 34, 'a': 25, 'dbl': 14, 'eth': 45, 'wt': 160} expected={'n': 205, 'ev': 114, 'r': 34, 'a': 25, 'dbl': 14, 'eth': 45, 'wt': 160} match=True
+CHECK TCGA-A: got={'n': 134, 'ev': 92, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 114} expected={'n': 134, 'ev': 92, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 114} match=True
+CHECK BeatAML-baris: got={'n': 356, 'ev': 169, 'r': 31, 'a': 21, 'dbl': 8, 'eth': 44, 'wt': 312} expected={'n': 356, 'ev': 169, 'r': 31, 'a': 21, 'dbl': 8, 'eth': 44, 'wt': 312} match=True
+CHECK BeatAML-subjek: got={'n': 320, 'ev': 148, 'r': 26, 'a': 20, 'dbl': 7, 'eth': 39, 'wt': 281} expected={'n': 320, 'ev': 148, 'r': 26, 'a': 20, 'dbl': 7, 'eth': 39, 'wt': 281} match=True
+CHECK AMLSG: got={'n': 1379, 'ev': 824, 'r': 133, 'a': 70, 'dbl': 18, 'eth': 185, 'wt': 1194} expected={'n': 1379, 'ev': 824, 'r': 133, 'a': 70, 'dbl': 18, 'eth': 185, 'wt': 1194} match=True
+CHECK GSE37642-primer: got={'n': 368, 'ev': 276, 'r': 57, 'a': 0, 'dbl': 0, 'eth': 57, 'wt': 311} expected={'n': 368, 'ev': 276, 'r': 57} match=True
+CHECK GSE37642-sens-dual: got={'n': 370, 'ev': 277, 'r': 59, 'a': 0, 'dbl': 0, 'eth': 59, 'wt': 311} expected={'n': 370, 'ev': 277, 'r': 59} match=True
+CHECK GSE37642-S3: got={'n': 348, 'ev': 266, 'r': 57, 'a': 0, 'dbl': 0, 'eth': 57, 'wt': 291} expected={'n': 348, 'ev': 266, 'r': 57} match=True
+PH GSE146173 Model B RUNX1: global_p=0.9094 pelanggar=[]
+PH GSE146173 Model B ASXL1: global_p=0.8052 pelanggar=[]
+PH GSE146173 Model B either: global_p=0.9254 pelanggar=[]
+PH TCGA-A Model B RUNX1: global_p=0.2202 pelanggar=[]
+PH TCGA-A Model B ASXL1: global_p=0.4824 pelanggar=[]
+PH TCGA-A Model B either: global_p=0.2815 pelanggar=[]
+PH BeatAML-baris Model B RUNX1: global_p=0.0001852 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-baris Model B ASXL1: global_p=0.0001456 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-baris Model B either: global_p=0.0004772 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B RUNX1: global_p=0.003265 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B ASXL1: global_p=0.001207 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH BeatAML-subjek Model B either: global_p=0.002037 pelanggar=['age', 'log10wbc', 'flt3_itd']
+PH AMLSG Model B RUNX1: global_p=0.2773 pelanggar=['flt3_itd']
+PH AMLSG Model B ASXL1: global_p=0.2532 pelanggar=['flt3_itd']
+PH AMLSG Model B either: global_p=0.2915 pelanggar=['flt3_itd']
+PH GSE37642-primer Model B RUNX1: global_p=0.3729 pelanggar=[]
+PH GSE37642-sens-dual Model B RUNX1: global_p=0.4216 pelanggar=[]
+PH GSE37642-S3 Model B RUNX1: global_p=0.4306 pelanggar=[]
+T3 rows: 18; T5 rows: 24; PH rows: 132; geno4 rows: 15
+KM rows: 36; at-risk rows: 216; log-rank rows: 13
+G3-COX SELESAI

@@ -1,0 +1,2979 @@
+cohort,group,time_days,survival
+pooled-4,Wild-type keduanya,0,1
+pooled-4,Wild-type keduanya,0,1
+pooled-4,Wild-type keduanya,1,0.99719101123595522
+pooled-4,Wild-type keduanya,2,0.99662921348314581
+pooled-4,Wild-type keduanya,3,0.99438202247190988
+pooled-4,Wild-type keduanya,4,0.99101123595505625
+pooled-4,Wild-type keduanya,5,0.98932584269662882
+pooled-4,Wild-type keduanya,6,0.98876404494381986
+pooled-4,Wild-type keduanya,7,0.98764044943820195
+pooled-4,Wild-type keduanya,8,0.98651685393258448
+pooled-4,Wild-type keduanya,9,0.98595505617977486
+pooled-4,Wild-type keduanya,10,0.98426966292134865
+pooled-4,Wild-type keduanya,13,0.98370786516853936
+pooled-4,Wild-type keduanya,14,0.98145939004815419
+pooled-4,Wild-type keduanya,15,0.97977303370786539
+pooled-4,Wild-type keduanya,16,0.97583820224719175
+pooled-4,Wild-type keduanya,17,0.97471396468699845
+pooled-4,Wild-type keduanya,18,0.97415184590690218
+pooled-4,Wild-type keduanya,19,0.97190337078651756
+pooled-4,Wild-type keduanya,20,0.97134092670620131
+pooled-4,Wild-type keduanya,21,0.96796626222430393
+pooled-4,Wild-type keduanya,22,0.96458963572817302
+pooled-4,Wild-type keduanya,23,0.96233855139741831
+pooled-4,Wild-type keduanya,24,0.95839684872931952
+pooled-4,Wild-type keduanya,25,0.9561444472046905
+pooled-4,Wild-type keduanya,26,0.95332894529890566
+pooled-4,Wild-type keduanya,27,0.95220274453659104
+pooled-4,Wild-type keduanya,28,0.95051344339312061
+pooled-4,Wild-type keduanya,28.021172367080002,0.94995000922394879
+pooled-4,Wild-type keduanya,29,0.94769493501807622
+pooled-4,Wild-type keduanya,30,0.94769493501807622
+pooled-4,Wild-type keduanya,30.022684676840001,0.94600161470535782
+pooled-4,Wild-type keduanya,31,0.94487206053854511
+pooled-4,Wild-type keduanya,31.023440831720002,0.9403511415886
+pooled-4,Wild-type keduanya,32,0.93865477753281734
+pooled-4,Wild-type keduanya,33,0.93639295879177453
+pooled-4,Wild-type keduanya,34,0.93582682036445175
+pooled-4,Wild-type keduanya,35,0.93526033923832375
+pooled-4,Wild-type keduanya,36,0.93355780221301099
+pooled-4,Wild-type keduanya,37,0.93355780221301099
+pooled-4,Wild-type keduanya,38,0.93185319271414357
+pooled-4,Wild-type keduanya,39,0.93128498954785499
+pooled-4,Wild-type keduanya,40,0.92901217688269855
+pooled-4,Wild-type keduanya,41,0.92844397371640952
+pooled-4,Wild-type keduanya,42,0.92787577055012016
+pooled-4,Wild-type keduanya,43,0.92673936421754166
+pooled-4,Wild-type keduanya,44,0.92617116105125297
+pooled-4,Wild-type keduanya,45,0.92503475471867436
+pooled-4,Wild-type keduanya,46,0.92389764991877421
+pooled-4,Wild-type keduanya,48,0.92389764991877421
+pooled-4,Wild-type keduanya,49,0.92162203994360459
+pooled-4,Wild-type keduanya,50,0.92105313744981265
+pooled-4,Wild-type keduanya,51,0.92048423495601972
+pooled-4,Wild-type keduanya,52,0.92048423495601972
+pooled-4,Wild-type keduanya,54,0.91820721767721736
+pooled-4,Wild-type keduanya,55,0.91763796335751624
+pooled-4,Wild-type keduanya,57,0.91706870903781545
+pooled-4,Wild-type keduanya,58,0.91649945471811534
+pooled-4,Wild-type keduanya,59.044613198800008,0.91649945471811534
+pooled-4,Wild-type keduanya,60,0.91592984660455523
+pooled-4,Wild-type keduanya,61,0.91479063037743491
+pooled-4,Wild-type keduanya,61.046125508560003,0.91422102226387492
+pooled-4,Wild-type keduanya,62.04688169388001,0.91365105903303645
+pooled-4,Wild-type keduanya,63,0.91251113257136096
+pooled-4,Wild-type keduanya,64,0.91137120610968547
+pooled-4,Wild-type keduanya,65,0.90966131641717241
+pooled-4,Wild-type keduanya,67,0.90909135318633416
+pooled-4,Wild-type keduanya,68,0.90795142672465878
+pooled-4,Wild-type keduanya,70,0.90681078422877359
+pooled-4,Wild-type keduanya,71,0.90509982048494586
+pooled-4,Wild-type keduanya,73,0.90395845879454906
+pooled-4,Wild-type keduanya,76,0.90281709710415137
+pooled-4,Wild-type keduanya,77,0.90224641625895352
+pooled-4,Wild-type keduanya,78,0.9016757354137549
+pooled-4,Wild-type keduanya,80,0.89996369287815892
+pooled-4,Wild-type keduanya,81,0.89882233118776178
+pooled-4,Wild-type keduanya,82,0.89882233118776178
+pooled-4,Wild-type keduanya,83,0.89882233118776178
+pooled-4,Wild-type keduanya,88,0.89825092474708323
+pooled-4,Wild-type keduanya,89,0.89767951830640447
+pooled-4,Wild-type keduanya,89.06729790608,0.89710811186572548
+pooled-4,Wild-type keduanya,90,0.89653670542504649
+pooled-4,Wild-type keduanya,90.068054060960009,0.89653670542504649
+pooled-4,Wild-type keduanya,91,0.895964934566995
+pooled-4,Wild-type keduanya,92.069566370719997,0.89539316370894306
+pooled-4,Wild-type keduanya,94,0.89367785113478848
+pooled-4,Wild-type keduanya,95,0.89310608027673677
+pooled-4,Wild-type keduanya,97,0.89196180599066777
+pooled-4,Wild-type keduanya,98,0.89024539456156426
+pooled-4,Wild-type keduanya,99,0.89024539456156426
+pooled-4,Wild-type keduanya,100,0.88967288948467582
+pooled-4,Wild-type keduanya,101,0.88910038440778716
+pooled-4,Wild-type keduanya,104,0.88852787933089916
+pooled-4,Wild-type keduanya,105,0.88795463553778209
+pooled-4,Wild-type keduanya,106,0.88738139174466568
+pooled-4,Wild-type keduanya,109,0.88623490415843165
+pooled-4,Wild-type keduanya,110,0.88566166036531502
+pooled-4,Wild-type keduanya,111,0.88508841657219894
+pooled-4,Wild-type keduanya,112,0.88394192898596502
+pooled-4,Wild-type keduanya,113,0.88336868519284817
+pooled-4,Wild-type keduanya,114,0.88164895381349795
+pooled-4,Wild-type keduanya,115,0.88107571002038187
+pooled-4,Wild-type keduanya,116,0.88050246622726513
+pooled-4,Wild-type keduanya,117,0.87935523174358177
+pooled-4,Wild-type keduanya,118,0.87820799725989807
+pooled-4,Wild-type keduanya,119,0.87763438001805594
+pooled-4,Wild-type keduanya,120,0.87706038761778293
+pooled-4,Wild-type keduanya,122,0.87648639521750937
+pooled-4,Wild-type keduanya,122.09225104756001,0.87591202667542745
+pooled-4,Wild-type keduanya,123.09300720243999,0.87533765813334519
+pooled-4,Wild-type keduanya,125,0.87304018396501615
+pooled-4,Wild-type keduanya,127,0.87189144688085107
+pooled-4,Wild-type keduanya,128,0.86959397271252215
+pooled-4,Wild-type keduanya,131,0.86901960417044
+pooled-4,Wild-type keduanya,133,0.86844523562835751
+pooled-4,Wild-type keduanya,134,0.86729649854419355
+pooled-4,Wild-type keduanya,135,0.86557339291794688
+pooled-4,Wild-type keduanya,136,0.86385028729170021
+pooled-4,Wild-type keduanya,137,0.86270155020753525
+pooled-4,Wild-type keduanya,138,0.86212718166545299
+pooled-4,Wild-type keduanya,139,0.86155281312337095
+pooled-4,Wild-type keduanya,140,0.85982970749712451
+pooled-4,Wild-type keduanya,141,0.85868097041295943
+pooled-4,Wild-type keduanya,142,0.85753223332879513
+pooled-4,Wild-type keduanya,143,0.85753223332879513
+pooled-4,Wild-type keduanya,144,0.85695747982120207
+pooled-4,Wild-type keduanya,145,0.85638272631360957
+pooled-4,Wild-type keduanya,151,0.85580758680634683
+pooled-4,Wild-type keduanya,151.11417956952002,0.85523244729908465
+pooled-4,Wild-type keduanya,152,0.85465730779182247
+pooled-4,Wild-type keduanya,153,0.85408216828456029
+pooled-4,Wild-type keduanya,153.11569187928001,0.8523555870818289
+pooled-4,Wild-type keduanya,154,0.85062783927017693
+pooled-4,Wild-type keduanya,155,0.84890009145852419
+pooled-4,Wild-type keduanya,157,0.8483241755213069
+pooled-4,Wild-type keduanya,158,0.84717156115239234
+pooled-4,Wild-type keduanya,159,0.84659525396793489
+pooled-4,Wild-type keduanya,161,0.84601894678347733
+pooled-4,Wild-type keduanya,162,0.84486633241456266
+pooled-4,Wild-type keduanya,164,0.84428963184636174
+pooled-4,Wild-type keduanya,165,0.84371293127816094
+pooled-4,Wild-type keduanya,166,0.84371293127816094
+pooled-4,Wild-type keduanya,167,0.84140455116522528
+pooled-4,Wild-type keduanya,168,0.84082745613699095
+pooled-4,Wild-type keduanya,169,0.83909617105228895
+pooled-4,Wild-type keduanya,170,0.83794198099582073
+pooled-4,Wild-type keduanya,171,0.83678779093935285
+pooled-4,Wild-type keduanya,172,0.83621069591111863
+pooled-4,Wild-type keduanya,175,0.83563360088288441
+pooled-4,Wild-type keduanya,176,0.83505650585465074
+pooled-4,Wild-type keduanya,177,0.83505650585465074
+pooled-4,Wild-type keduanya,178,0.83447901172888683
+pooled-4,Wild-type keduanya,179,0.83216903522583063
+pooled-4,Wild-type keduanya,181,0.83101404697430292
+pooled-4,Wild-type keduanya,182,0.82985825553205739
+pooled-4,Wild-type keduanya,183,0.82928035981093517
+pooled-4,Wild-type keduanya,184,0.82870246408981219
+pooled-4,Wild-type keduanya,184.139132711,0.82696877692644422
+pooled-4,Wild-type keduanya,186,0.82639088120532178
+pooled-4,Wild-type keduanya,187,0.82581298548419924
+pooled-4,Wild-type keduanya,192,0.82523508976307647
+pooled-4,Wild-type keduanya,193,0.82465719404195414
+pooled-4,Wild-type keduanya,195,0.82350140259970916
+pooled-4,Wild-type keduanya,197,0.82292269465691237
+pooled-4,Wild-type keduanya,198,0.82118657082852242
+pooled-4,Wild-type keduanya,199,0.82002915494292916
+pooled-4,Wild-type keduanya,200,0.81945044700013225
+pooled-4,Wild-type keduanya,201,0.81771432317174242
+pooled-4,Wild-type keduanya,202,0.81713520537912832
+pooled-4,Wild-type keduanya,203,0.81655608758651366
+pooled-4,Wild-type keduanya,206,0.81597696979389855
+pooled-4,Wild-type keduanya,207,0.81539785200128412
+pooled-4,Wild-type keduanya,208,0.81308138083082593
+pooled-4,Wild-type keduanya,209,0.81134402745298217
+pooled-4,Wild-type keduanya,210,0.81076490966036774
+pooled-4,Wild-type keduanya,211,0.81018579186775375
+pooled-4,Wild-type keduanya,212.16030510852002,0.80786600434629985
+pooled-4,Wild-type keduanya,214,0.80670527732856057
+pooled-4,Wild-type keduanya,214.16181741828001,0.80554371465422081
+pooled-4,Wild-type keduanya,215,0.80438215197988205
+pooled-4,Wild-type keduanya,215.16257357316002,0.80380095100301852
+pooled-4,Wild-type keduanya,216,0.80321975002615453
+pooled-4,Wild-type keduanya,217,0.80263854904929033
+pooled-4,Wild-type keduanya,218,0.80089494611869805
+pooled-4,Wild-type keduanya,220,0.8003137451418334
+pooled-4,Wild-type keduanya,223,0.79973254416496964
+pooled-4,Wild-type keduanya,224,0.79915134318810532
+pooled-4,Wild-type keduanya,225,0.79915134318810532
+pooled-4,Wild-type keduanya,226,0.79798809523586633
+pooled-4,Wild-type keduanya,228,0.79624322330750819
+pooled-4,Wild-type keduanya,229,0.79507997535526909
+pooled-4,Wild-type keduanya,231,0.79449835137915015
+pooled-4,Wild-type keduanya,233,0.79391672740303065
+pooled-4,Wild-type keduanya,234,0.79333467701637161
+pooled-4,Wild-type keduanya,235,0.79275262662971202
+pooled-4,Wild-type keduanya,236,0.79217057624305298
+pooled-4,Wild-type keduanya,237,0.79100647546973457
+pooled-4,Wild-type keduanya,238,0.78926032430975734
+pooled-4,Wild-type keduanya,239,0.78809622353643938
+pooled-4,Wild-type keduanya,240,0.7863487817991085
+pooled-4,Wild-type keduanya,242,0.78460134006177662
+pooled-4,Wild-type keduanya,242.18298978536001,0.78401885948266659
+pooled-4,Wild-type keduanya,243,0.783436378903556
+pooled-4,Wild-type keduanya,243.18374594024002,0.7816889371662249
+pooled-4,Wild-type keduanya,244,0.78110602222426662
+pooled-4,Wild-type keduanya,245.18525825000003,0.7799401923403495
+pooled-4,Wild-type keduanya,246,0.77935684141114914
+pooled-4,Wild-type keduanya,247,0.77877349048194966
+pooled-4,Wild-type keduanya,248,0.77819013955274929
+pooled-4,Wild-type keduanya,249,0.77702343769434978
+pooled-4,Wild-type keduanya,250,0.77527338490674991
+pooled-4,Wild-type keduanya,251,0.77469003397754954
+pooled-4,Wild-type keduanya,252,0.77293998118994978
+pooled-4,Wild-type keduanya,254,0.77235663026074997
+pooled-4,Wild-type keduanya,255,0.77177327933155015
+pooled-4,Wild-type keduanya,256,0.77118992840234968
+pooled-4,Wild-type keduanya,259,0.77060657747314987
+pooled-4,Wild-type keduanya,260,0.77002322654394995
+pooled-4,Wild-type keduanya,262,0.7688565246855501
+pooled-4,Wild-type keduanya,263,0.7688565246855501
+pooled-4,Wild-type keduanya,264,0.76710514308034394
+pooled-4,Wild-type keduanya,265,0.76652134921194193
+pooled-4,Wild-type keduanya,266,0.7659375553435398
+pooled-4,Wild-type keduanya,269,0.76535376147513801
+pooled-4,Wild-type keduanya,271,0.76360237986993185
+pooled-4,Wild-type keduanya,272,0.76068341052792121
+pooled-4,Wild-type keduanya,273,0.75834823505431292
+pooled-4,Wild-type keduanya,273.20643061708,0.75718064731750878
+pooled-4,Wild-type keduanya,274,0.75659640299087483
+pooled-4,Wild-type keduanya,275.20794292684002,0.75601215866424076
+pooled-4,Wild-type keduanya,276,0.75425942568433946
+pooled-4,Wild-type keduanya,277,0.7519224483778042
+pooled-4,Wild-type keduanya,278,0.75075395972453651
+pooled-4,Wild-type keduanya,279,0.75016971539790234
+pooled-4,Wild-type keduanya,282,0.74783091659697376
+pooled-4,Wild-type keduanya,283,0.74607681749627697
+pooled-4,Wild-type keduanya,285,0.74490741809581262
+pooled-4,Wild-type keduanya,287,0.74432271839558073
+pooled-4,Wild-type keduanya,288,0.74256724028615695
+pooled-4,Wild-type keduanya,289,0.74256724028615695
+pooled-4,Wild-type keduanya,290,0.74139599858223537
+pooled-4,Wild-type keduanya,291,0.73846789432243254
+pooled-4,Wild-type keduanya,292,0.73788227347047164
+pooled-4,Wild-type keduanya,293,0.73671103176654984
+pooled-4,Wild-type keduanya,295,0.7349527715475368
+pooled-4,Wild-type keduanya,297,0.7349527715475368
+pooled-4,Wild-type keduanya,300,0.7343662170610662
+pooled-4,Wild-type keduanya,301,0.73377966257459604
+pooled-4,Wild-type keduanya,302,0.73260655360165472
+pooled-4,Wild-type keduanya,303.22911529392002,0.73201999911518445
+pooled-4,Wild-type keduanya,304.2298714488,0.73026033565577264
+pooled-4,Wild-type keduanya,305,0.72908722668283199
+pooled-4,Wild-type keduanya,306,0.72850067219636139
+pooled-4,Wild-type keduanya,306.23138363680005,0.72791222254192123
+pooled-4,Wild-type keduanya,307,0.72732377288748162
+pooled-4,Wild-type keduanya,308,0.72614687357860264
+pooled-4,Wild-type keduanya,310,0.72555842392416259
+pooled-4,Wild-type keduanya,311,0.72379307496084333
+pooled-4,Wild-type keduanya,312,0.72261617565196401
+pooled-4,Wild-type keduanya,313,0.72202772599752429
+pooled-4,Wild-type keduanya,314,0.72026237703420537
+pooled-4,Wild-type keduanya,315,0.71967392737976554
+pooled-4,Wild-type keduanya,316,0.71790857841644673
+pooled-4,Wild-type keduanya,317,0.71673071364463958
+pooled-4,Wild-type keduanya,319,0.71614178125873651
+pooled-4,Wild-type keduanya,320,0.71496391648692925
+pooled-4,Wild-type keduanya,321,0.71378605171512188
+pooled-4,Wild-type keduanya,322,0.71319711932921814
+pooled-4,Wild-type keduanya,323,0.71201925455741122
+pooled-4,Wild-type keduanya,325,0.71143032217150792
+pooled-4,Wild-type keduanya,326,0.71084138978560429
+pooled-4,Wild-type keduanya,327,0.71025245739970089
+pooled-4,Wild-type keduanya,328,0.70789477289380975
+pooled-4,Wild-type keduanya,329,0.707305351767337
+pooled-4,Wild-type keduanya,330,0.70612650951439149
+pooled-4,Wild-type keduanya,331,0.70553708838791851
+pooled-4,Wild-type keduanya,333,0.70494766726144575
+pooled-4,Wild-type keduanya,335,0.70200056162908187
+pooled-4,Wild-type keduanya,335.25331218920002,0.70141064519073826
+pooled-4,Wild-type keduanya,340,0.70082072875239487
+pooled-4,Wild-type keduanya,342,0.69964089587570732
+pooled-4,Wild-type keduanya,343,0.69846106299901944
+pooled-4,Wild-type keduanya,345,0.69787114656067584
+pooled-4,Wild-type keduanya,347,0.69728073103905064
+pooled-4,Wild-type keduanya,349,0.69669031551742555
+pooled-4,Wild-type keduanya,350,0.69609989999580102
+pooled-4,Wild-type keduanya,351,0.69491906895255073
+pooled-4,Wild-type keduanya,352,0.69373823790930111
+pooled-4,Wild-type keduanya,353,0.69314782238767636
+pooled-4,Wild-type keduanya,355,0.69137657582280121
+pooled-4,Wild-type keduanya,356,0.69019574477955115
+pooled-4,Wild-type keduanya,357,0.68901491373630153
+pooled-4,Wild-type keduanya,358,0.68783408269305146
+pooled-4,Wild-type keduanya,360,0.68724366717142649
+pooled-4,Wild-type keduanya,361,0.68606283612817665
+pooled-4,Wild-type keduanya,362,0.68488200508492703
+pooled-4,Wild-type keduanya,363,0.68429158956330194
+pooled-4,Wild-type keduanya,364,0.68311075852005232
+pooled-4,Wild-type keduanya,365.27599714000002,0.68074909643355241
+pooled-4,Wild-type keduanya,366,0.68015868091192777
+pooled-4,Wild-type keduanya,366.27675323400001,0.67956826539030268
+pooled-4,Wild-type keduanya,367,0.67897784986867782
+pooled-4,Wild-type keduanya,368,0.67779701882542742
+pooled-4,Wild-type keduanya,369,0.67661618778217814
+pooled-4,Wild-type keduanya,370,0.67602577226055327
+pooled-4,Wild-type keduanya,371,0.67543535673892796
+pooled-4,Wild-type keduanya,373,0.67484494121730287
+pooled-4,Wild-type keduanya,375,0.67425400869434537
+pooled-4,Wild-type keduanya,376,0.6736630761713881
+pooled-4,Wild-type keduanya,378,0.67307214364843038
+pooled-4,Wild-type keduanya,379,0.67248069185260584
+pooled-4,Wild-type keduanya,381,0.6718892400567813
+pooled-4,Wild-type keduanya,386,0.67129778826095665
+pooled-4,Wild-type keduanya,388,0.67011488466930735
+pooled-4,Wild-type keduanya,389,0.6695234328734827
+pooled-4,Wild-type keduanya,390,0.66893198107765817
+pooled-4,Wild-type keduanya,393,0.66774907748600842
+pooled-4,Wild-type keduanya,393.29716929400001,0.66774907748600842
+pooled-4,Wild-type keduanya,394,0.66715710135348527
+pooled-4,Wild-type keduanya,395,0.66656512522096223
+pooled-4,Wild-type keduanya,396,0.66597314908843908
+pooled-4,Wild-type keduanya,396.29943788040003,0.66597314908843908
+pooled-4,Wild-type keduanya,397,0.66478814348507886
+pooled-4,Wild-type keduanya,398,0.66478814348507886
+pooled-4,Wild-type keduanya,399,0.66360102180028413
+pooled-4,Wild-type keduanya,400,0.66241390011548928
+pooled-4,Wild-type keduanya,402,0.66063321758829729
+pooled-4,Wild-type keduanya,403,0.65885093372789738
+pooled-4,Wild-type keduanya,405,0.65706864986749725
+pooled-4,Wild-type keduanya,406,0.65647455524736364
+pooled-4,Wild-type keduanya,410,0.65588046062723027
+pooled-4,Wild-type keduanya,412,0.65528636600709733
+pooled-4,Wild-type keduanya,413,0.6546922713869634
+pooled-4,Wild-type keduanya,414,0.65409817676683024
+pooled-4,Wild-type keduanya,415,0.65409817676683024
+pooled-4,Wild-type keduanya,416,0.65350354206067862
+pooled-4,Wild-type keduanya,420,0.65231427264837527
+pooled-4,Wild-type keduanya,421,0.65171963794222398
+pooled-4,Wild-type keduanya,422,0.65112500323607225
+pooled-4,Wild-type keduanya,423,0.65053036852992041
+pooled-4,Wild-type keduanya,424,0.64934109911761717
+pooled-4,Wild-type keduanya,425,0.64814745739129809
+pooled-4,Wild-type keduanya,426,0.64635699480181952
+pooled-4,Wild-type keduanya,427,0.64516335307550032
+pooled-4,Wild-type keduanya,427.3228786208,0.64456597960043005
+pooled-4,Wild-type keduanya,428,0.64456597960043005
+pooled-4,Wild-type keduanya,430,0.64396805197556906
+pooled-4,Wild-type keduanya,432,0.64396805197556906
+pooled-4,Wild-type keduanya,433,0.6433695686558889
+pooled-4,Wild-type keduanya,434,0.6427710853362093
+pooled-4,Wild-type keduanya,435,0.64217204425015506
+pooled-4,Wild-type keduanya,436,0.64157300316410082
+pooled-4,Wild-type keduanya,437,0.63977587990593832
+pooled-4,Wild-type keduanya,438,0.63737746985943033
+pooled-4,Wild-type keduanya,439,0.63557866232454963
+pooled-4,Wild-type keduanya,445,0.6349790598129228
+pooled-4,Wild-type keduanya,447,0.63437945730129586
+pooled-4,Wild-type keduanya,449,0.63318025227804198
+pooled-4,Wild-type keduanya,452,0.63198104725478821
+pooled-4,Wild-type keduanya,453,0.63018053145064346
+pooled-4,Wild-type keduanya,454,0.62958035951592861
+pooled-4,Wild-type keduanya,455,0.62898018758121366
+pooled-4,Wild-type keduanya,455.34405107920003,0.62837829266486778
+pooled-4,Wild-type keduanya,456.34480717320002,0.62777639774852245
+pooled-4,Wild-type keduanya,457,0.62657260791583125
+pooled-4,Wild-type keduanya,457.34556326720002,0.62597071299948537
+pooled-4,Wild-type keduanya,458,0.62476576456252786
+pooled-4,Wild-type keduanya,458.34631936120002,0.62416329034404883
+pooled-4,Wild-type keduanya,459,0.62356081612557002
+pooled-4,Wild-type keduanya,460,0.62235586768861251
+pooled-4,Wild-type keduanya,462,0.6205484450331763
+pooled-4,Wild-type keduanya,464,0.61994597081469727
+pooled-4,Wild-type keduanya,467,0.61934349659621823
+pooled-4,Wild-type keduanya,468,0.61874102237773942
+pooled-4,Wild-type keduanya,470,0.61753607394078225
+pooled-4,Wild-type keduanya,472,0.61693359972230322
+pooled-4,Wild-type keduanya,475,0.6157286512853456
+pooled-4,Wild-type keduanya,476,0.61512617706686668
+pooled-4,Wild-type keduanya,478,0.61512617706686668
+pooled-4,Wild-type keduanya,479,0.61452311218738953
+pooled-4,Wild-type keduanya,481,0.61392004730791205
+pooled-4,Wild-type keduanya,483,0.6133169824284348
+pooled-4,Wild-type keduanya,484,0.61211085266948007
+pooled-4,Wild-type keduanya,485.36673572559999,0.61150778779000303
+pooled-4,Wild-type keduanya,486,0.61090472291052544
+pooled-4,Wild-type keduanya,486.36749181960005,0.61030165803104841
+pooled-4,Wild-type keduanya,487.36824791360004,0.61030165803104841
+pooled-4,Wild-type keduanya,489.36976040600001,0.60969799664822799
+pooled-4,Wild-type keduanya,493,0.60969799664822799
+pooled-4,Wild-type keduanya,494,0.60909373698851754
+pooled-4,Wild-type keduanya,495,0.60788521766909587
+pooled-4,Wild-type keduanya,497,0.60728095800938497
+pooled-4,Wild-type keduanya,500,0.60667669834967397
+pooled-4,Wild-type keduanya,501,0.6054681790302523
+pooled-4,Wild-type keduanya,504,0.60486391937054151
+pooled-4,Wild-type keduanya,507,0.60425905545117131
+pooled-4,Wild-type keduanya,509,0.60304932761242991
+pooled-4,Wild-type keduanya,510,0.60244446369305937
+pooled-4,Wild-type keduanya,511,0.60183959977368895
+pooled-4,Wild-type keduanya,514,0.60123473585431852
+pooled-4,Wild-type keduanya,515,0.59881284366558019
+pooled-4,Wild-type keduanya,517,0.59820737061839557
+pooled-4,Wild-type keduanya,517.39093286439993,0.59760189757121085
+pooled-4,Wild-type keduanya,518,0.59639095147684151
+pooled-4,Wild-type keduanya,518.3916889584001,0.59578547842965679
+pooled-4,Wild-type keduanya,519,0.59518000538247218
+pooled-4,Wild-type keduanya,521,0.59457453233528756
+pooled-4,Wild-type keduanya,523,0.59336235184122965
+pooled-4,Wild-type keduanya,527,0.59215017134717174
+pooled-4,Wild-type keduanya,529,0.59093799085311438
+pooled-4,Wild-type keduanya,531,0.58972456582056187
+pooled-4,Wild-type keduanya,533,0.58911785330428568
+pooled-4,Wild-type keduanya,534,0.58790442827173306
+pooled-4,Wild-type keduanya,535,0.58729771575545642
+pooled-4,Wild-type keduanya,536,0.58729771575545642
+pooled-4,Wild-type keduanya,537,0.58669037582189321
+pooled-4,Wild-type keduanya,539,0.58608303588833055
+pooled-4,Wild-type keduanya,540,0.58608303588833055
+pooled-4,Wild-type keduanya,542,0.58486709597984854
+pooled-4,Wild-type keduanya,545,0.58425912602560759
+pooled-4,Wild-type keduanya,546,0.58243521616288441
+pooled-4,Wild-type keduanya,547,0.58121927625440228
+pooled-4,Wild-type keduanya,548,0.58061130630016156
+pooled-4,Wild-type keduanya,550,0.58000333634592072
+pooled-4,Wild-type keduanya,552,0.58000333634592072
+pooled-4,Wild-type keduanya,554,0.57939472843789763
+pooled-4,Wild-type keduanya,555,0.57939472843789763
+pooled-4,Wild-type keduanya,559,0.57817623268934282
+pooled-4,Wild-type keduanya,560,0.57817623268934282
+pooled-4,Wild-type keduanya,561,0.5775656981247288
+pooled-4,Wild-type keduanya,564,0.57695516356011534
+pooled-4,Wild-type keduanya,568,0.5763446289955011
+pooled-4,Wild-type keduanya,569,0.57573409443088741
+pooled-4,Wild-type keduanya,573,0.5751235598662735
+pooled-4,Wild-type keduanya,575,0.57451302530165937
+pooled-4,Wild-type keduanya,576,0.5739024907370458
+pooled-4,Wild-type keduanya,577.43630215719998,0.5739024907370458
+pooled-4,Wild-type keduanya,578,0.57329130597587741
+pooled-4,Wild-type keduanya,579,0.57268012121470901
+pooled-4,Wild-type keduanya,580,0.57206893645354062
+pooled-4,Wild-type keduanya,580.43857043920002,0.57145775169237267
+pooled-4,Wild-type keduanya,581,0.56962419740886749
+pooled-4,Wild-type keduanya,582,0.56840182788653082
+pooled-4,Wild-type keduanya,583,0.56656827360302597
+pooled-4,Wild-type keduanya,585,0.5659570888418578
+pooled-4,Wild-type keduanya,587,0.56534590408068919
+pooled-4,Wild-type keduanya,593,0.56473471931952102
+pooled-4,Wild-type keduanya,595,0.56412353455835251
+pooled-4,Wild-type keduanya,597,0.56289983925562304
+pooled-4,Wild-type keduanya,599,0.56228799160425791
+pooled-4,Wild-type keduanya,603,0.56228799160425791
+pooled-4,Wild-type keduanya,604,0.56228799160425791
+pooled-4,Wild-type keduanya,606,0.56167480949781912
+pooled-4,Wild-type keduanya,607,0.56106095724700189
+pooled-4,Wild-type keduanya,609,0.5604464326497981
+pooled-4,Wild-type keduanya,609.46049899160005,0.55983190805259453
+pooled-4,Wild-type keduanya,610,0.55921670815363567
+pooled-4,Wild-type keduanya,613,0.55860150825467703
+pooled-4,Wild-type keduanya,618,0.55860150825467703
+pooled-4,Wild-type keduanya,619,0.55798563007578594
+pooled-4,Wild-type keduanya,624,0.55736975189689386
+pooled-4,Wild-type keduanya,626,0.5555221173602195
+pooled-4,Wild-type keduanya,627,0.5555221173602195
+pooled-4,Wild-type keduanya,628,0.55428899390326003
+pooled-4,Wild-type keduanya,629,0.55367243217478068
+pooled-4,Wild-type keduanya,631,0.55305587044630067
+pooled-4,Wild-type keduanya,632,0.55243930871782099
+pooled-4,Wild-type keduanya,633,0.54935650007542236
+pooled-4,Wild-type keduanya,635,0.54873993834694279
+pooled-4,Wild-type keduanya,638,0.54812337661846311
+pooled-4,Wild-type keduanya,638.48242754399996,0.54812337661846311
+pooled-4,Wild-type keduanya,641.48469613040004,0.54812337661846311
+pooled-4,Wild-type keduanya,647,0.54812337661846311
+pooled-4,Wild-type keduanya,649,0.54750472720918708
+pooled-4,Wild-type keduanya,653,0.54750472720918708
+pooled-4,Wild-type keduanya,660,0.54626462590180536
+pooled-4,Wild-type keduanya,661,0.54564457524811394
+pooled-4,Wild-type keduanya,662,0.54564457524811394
+pooled-4,Wild-type keduanya,664,0.54502381918981146
+pooled-4,Wild-type keduanya,666,0.54502381918981146
+pooled-4,Wild-type keduanya,667,0.54440235531388259
+pooled-4,Wild-type keduanya,668,0.54440235531388259
+pooled-4,Wild-type keduanya,669,0.54315800707316519
+pooled-4,Wild-type keduanya,670,0.54253583295280661
+pooled-4,Wild-type keduanya,671.50738077680001,0.54253583295280661
+pooled-4,Wild-type keduanya,673,0.54191294451084016
+pooled-4,Wild-type keduanya,676,0.54128933928125356
+pooled-4,Wild-type keduanya,679,0.5406657340516664
+pooled-4,Wild-type keduanya,682,0.5406657340516664
+pooled-4,Wild-type keduanya,687,0.53941708339565786
+pooled-4,Wild-type keduanya,689,0.5387927580676537
+pooled-4,Wild-type keduanya,694,0.53816843273964943
+pooled-4,Wild-type keduanya,696,0.53754410741164516
+pooled-4,Wild-type keduanya,699.52855323519998,0.53754410741164516
+pooled-4,Wild-type keduanya,700,0.53691905612395707
+pooled-4,Wild-type keduanya,703,0.53629400483626943
+pooled-4,Wild-type keduanya,705,0.53504390226089338
+pooled-4,Wild-type keduanya,710,0.53441885097320529
+pooled-4,Wild-type keduanya,713,0.53379379968551766
+pooled-4,Wild-type keduanya,717,0.53316874839782968
+pooled-4,Wild-type keduanya,719,0.53191864582245385
+pooled-4,Wild-type keduanya,720,0.53129359453476588
+pooled-4,Wild-type keduanya,721,0.53066780702647975
+pooled-4,Wild-type keduanya,728,0.53004201951819407
+pooled-4,Wild-type keduanya,729,0.52941623200990773
+pooled-4,Wild-type keduanya,730,0.52879044450162205
+pooled-4,Wild-type keduanya,731.55275006960005,0.52753886948505002
+pooled-4,Wild-type keduanya,737,0.52691308197676401
+pooled-4,Wild-type keduanya,739,0.5256615069601922
+pooled-4,Wild-type keduanya,740,0.52503571945190608
+pooled-4,Wild-type keduanya,747,0.52503571945190608
+pooled-4,Wild-type keduanya,748,0.52440843663296721
+pooled-4,Wild-type keduanya,749,0.52440843663296721
+pooled-4,Wild-type keduanya,750,0.52378040257711955
+pooled-4,Wild-type keduanya,751,0.52252433446542379
+pooled-4,Wild-type keduanya,752,0.52189630040957613
+pooled-4,Wild-type keduanya,756,0.52126826635372792
+pooled-4,Wild-type keduanya,760,0.52064023229788026
+pooled-4,Wild-type keduanya,761.57543471600013,0.52001219824203226
+pooled-4,Wild-type keduanya,762,0.52001219824203226
+pooled-4,Wild-type keduanya,764,0.51938340477378309
+pooled-4,Wild-type keduanya,767,0.51875384913163325
+pooled-4,Wild-type keduanya,773,0.51812429348948297
+pooled-4,Wild-type keduanya,774,0.5174947378473328
+pooled-4,Wild-type keduanya,776,0.51686518220518274
+pooled-4,Wild-type keduanya,780,0.51623562656303268
+pooled-4,Wild-type keduanya,783,0.51560607092088306
+pooled-4,Wild-type keduanya,784,0.51560607092088306
+pooled-4,Wild-type keduanya,787,0.51497574565080895
+pooled-4,Wild-type keduanya,789,0.51434542038073439
+pooled-4,Wild-type keduanya,791,0.51434542038073439
+pooled-4,Wild-type keduanya,792.59887576080007,0.51308167241911107
+pooled-4,Wild-type keduanya,794,0.512449019308853
+pooled-4,Wild-type keduanya,796,0.51181636619859505
+pooled-4,Wild-type keduanya,802,0.51118371308833721
+pooled-4,Wild-type keduanya,803,0.51118371308833721
+pooled-4,Wild-type keduanya,806,0.51055027602131298
+pooled-4,Wild-type keduanya,809,0.5099168389542893
+pooled-4,Wild-type keduanya,810,0.50928340188726529
+pooled-4,Wild-type keduanya,814,0.50864996482024116
+pooled-4,Wild-type keduanya,815,0.50864996482024116
+pooled-4,Wild-type keduanya,816,0.50864996482024116
+pooled-4,Wild-type keduanya,818,0.50801494613756892
+pooled-4,Wild-type keduanya,822.62156040720004,0.50737992745489702
+pooled-4,Wild-type keduanya,824,0.50674490877222533
+pooled-4,Wild-type keduanya,826,0.50674490877222533
+pooled-4,Wild-type keduanya,839,0.50610909332834542
+pooled-4,Wild-type keduanya,841,0.50547247811661178
+pooled-4,Wild-type keduanya,843,0.50483586290487759
+pooled-4,Wild-type keduanya,845,0.50356263248141042
+pooled-4,Wild-type keduanya,846,0.50292521142763624
+pooled-4,Wild-type keduanya,849,0.50228779037386251
+pooled-4,Wild-type keduanya,850,0.50165036932008844
+pooled-4,Wild-type keduanya,854,0.5010129482663146
+pooled-4,Wild-type keduanya,854.64575724159999,0.50037552721254053
+pooled-4,Wild-type keduanya,855,0.49973810615876657
+pooled-4,Wild-type keduanya,860,0.49910068510499267
+pooled-4,Wild-type keduanya,861,0.49846326405121893
+pooled-4,Wild-type keduanya,864,0.49591357983612294
+pooled-4,Wild-type keduanya,865,0.4952761587823491
+pooled-4,Wild-type keduanya,868,0.49463873772857536
+pooled-4,Wild-type keduanya,870,0.49336389562102745
+pooled-4,Wild-type keduanya,873,0.49336389562102745
+pooled-4,Wild-type keduanya,878,0.49336389562102745
+pooled-4,Wild-type keduanya,880,0.49272482321737304
+pooled-4,Wild-type keduanya,882,0.49272482321737304
+pooled-4,Wild-type keduanya,888,0.49208492084955863
+pooled-4,Wild-type keduanya,895,0.4908051161139288
+pooled-4,Wild-type keduanya,896,0.4908051161139288
+pooled-4,Wild-type keduanya,906,0.4908051161139288
+pooled-4,Wild-type keduanya,908,0.49016354079874735
+pooled-4,Wild-type keduanya,911,0.48952196548356558
+pooled-4,Wild-type keduanya,915.69188293280001,0.48888039016838419
+pooled-4,Wild-type keduanya,920,0.48888039016838419
+pooled-4,Wild-type keduanya,921,0.4882371264971101
+pooled-4,Wild-type keduanya,927,0.4882371264971101
+pooled-4,Wild-type keduanya,935,0.4882371264971101
+pooled-4,Wild-type keduanya,938,0.48759216331811822
+pooled-4,Wild-type keduanya,939,0.48759216331811822
+pooled-4,Wild-type keduanya,943.71305508679995,0.48759216331811822
+pooled-4,Wild-type keduanya,945.71456757920009,0.48694548936146276
+pooled-4,Wild-type keduanya,953,0.48629881540480752
+pooled-4,Wild-type keduanya,954,0.48629881540480752
+pooled-4,Wild-type keduanya,956,0.48500374532383606
+pooled-4,Wild-type keduanya,959,0.48435621028335057
+pooled-4,Wild-type keduanya,962,0.48370867524286471
+pooled-4,Wild-type keduanya,963,0.48306114020237867
+pooled-4,Wild-type keduanya,970,0.48241360516189319
+pooled-4,Wild-type keduanya,972,0.48176607012140721
+pooled-4,Wild-type keduanya,973,0.48111853508092162
+pooled-4,Wild-type keduanya,973.73574003760007,0.48047012735170191
+pooled-4,Wild-type keduanya,979,0.47982171962248238
+pooled-4,Wild-type keduanya,981,0.47917331189326279
+pooled-4,Wild-type keduanya,982,0.47852490416404336
+pooled-4,Wild-type keduanya,983,0.47852490416404336
+pooled-4,Wild-type keduanya,987,0.47787561664143302
+pooled-4,Wild-type keduanya,991,0.47722632911882207
+pooled-4,Wild-type keduanya,998,0.47657704159621134
+pooled-4,Wild-type keduanya,1005,0.47592775407360077
+pooled-4,Wild-type keduanya,1006,0.4752784665509901
+pooled-4,Wild-type keduanya,1008,0.47462829081015445
+pooled-4,Wild-type keduanya,1009,0.47462829081015445
+pooled-4,Wild-type keduanya,1020,0.4739763288722284
+pooled-4,Wild-type keduanya,1021,0.4739763288722284
+pooled-4,Wild-type keduanya,1022,0.4739763288722284
+pooled-4,Wild-type keduanya,1023,0.47332256841861137
+pooled-4,Wild-type keduanya,1024,0.47266880796499472
+pooled-4,Wild-type keduanya,1026,0.47201414202598529
+pooled-4,Wild-type keduanya,1028,0.47201414202598529
+pooled-4,Wild-type keduanya,1035,0.47135856682872701
+pooled-4,Wild-type keduanya,1035.7826215184,0.47135856682872701
+pooled-4,Wild-type keduanya,1041,0.47135856682872701
+pooled-4,Wild-type keduanya,1044,0.47135856682872701
+pooled-4,Wild-type keduanya,1046,0.47135856682872701
+pooled-4,Wild-type keduanya,1051,0.47135856682872701
+pooled-4,Wild-type keduanya,1054,0.47069654636969777
+pooled-4,Wild-type keduanya,1057,0.47069654636969777
+pooled-4,Wild-type keduanya,1060,0.47003172073923233
+pooled-4,Wild-type keduanya,1065,0.46936689510876639
+pooled-4,Wild-type keduanya,1076,0.46936689510876639
+pooled-4,Wild-type keduanya,1090,0.46936689510876639
+pooled-4,Wild-type keduanya,1091,0.46869923238457167
+pooled-4,Wild-type keduanya,1097,0.46803156966037723
+pooled-4,Wild-type keduanya,1099,0.46736390693618257
+pooled-4,Wild-type keduanya,1100,0.46736390693618257
+pooled-4,Wild-type keduanya,1101,0.46669528904356999
+pooled-4,Wild-type keduanya,1104,0.46669528904356999
+pooled-4,Wild-type keduanya,1109,0.46669528904356999
+pooled-4,Wild-type keduanya,1110,0.46669528904356999
+pooled-4,Wild-type keduanya,1112,0.46669528904356999
+pooled-4,Wild-type keduanya,1113,0.46669528904356999
+pooled-4,Wild-type keduanya,1127.8521879499999,0.46669528904356999
+pooled-4,Wild-type keduanya,1130,0.46669528904356999
+pooled-4,Wild-type keduanya,1134,0.46601596547873214
+pooled-4,Wild-type keduanya,1135,0.46601596547873214
+pooled-4,Wild-type keduanya,1138,0.46601596547873214
+pooled-4,Wild-type keduanya,1140,0.46601596547873214
+pooled-4,Wild-type keduanya,1144,0.46533365806221871
+pooled-4,Wild-type keduanya,1146,0.46465034872585714
+pooled-4,Wild-type keduanya,1154,0.46465034872585714
+pooled-4,Wild-type keduanya,1157.8748725964001,0.46465034872585714
+pooled-4,Wild-type keduanya,1159,0.46465034872585714
+pooled-4,Wild-type keduanya,1161,0.46465034872585714
+pooled-4,Wild-type keduanya,1167,0.46465034872585714
+pooled-4,Wild-type keduanya,1168,0.46465034872585714
+pooled-4,Wild-type keduanya,1171,0.46465034872585714
+pooled-4,Wild-type keduanya,1174,0.46395684074268445
+pooled-4,Wild-type keduanya,1175,0.46326333275951115
+pooled-4,Wild-type keduanya,1177,0.46326333275951115
+pooled-4,Wild-type keduanya,1181,0.46326333275951115
+pooled-4,Wild-type keduanya,1186.8968011488,0.46326333275951115
+pooled-4,Wild-type keduanya,1188,0.46326333275951115
+pooled-4,Wild-type keduanya,1190,0.46256459470105044
+pooled-4,Wild-type keduanya,1197,0.46256459470105044
+pooled-4,Wild-type keduanya,1202,0.46256459470105044
+pooled-4,Wild-type keduanya,1204,0.46186267574095785
+pooled-4,Wild-type keduanya,1208,0.46116075678086493
+pooled-4,Wild-type keduanya,1209,0.46116075678086493
+pooled-4,Wild-type keduanya,1211,0.46116075678086493
+pooled-4,Wild-type keduanya,1216,0.46045669455677218
+pooled-4,Wild-type keduanya,1216.9194857952,0.46045669455677218
+pooled-4,Wild-type keduanya,1217,0.4597515541363178
+pooled-4,Wild-type keduanya,1219.9217543816001,0.4597515541363178
+pooled-4,Wild-type keduanya,1220,0.45904533055085511
+pooled-4,Wild-type keduanya,1221,0.45904533055085511
+pooled-4,Wild-type keduanya,1228,0.45904533055085511
+pooled-4,Wild-type keduanya,1244,0.45904533055085511
+pooled-4,Wild-type keduanya,1246,0.45904533055085511
+pooled-4,Wild-type keduanya,1248,0.45904533055085511
+pooled-4,Wild-type keduanya,1249.944439028,0.45904533055085511
+pooled-4,Wild-type keduanya,1250,0.45904533055085511
+pooled-4,Wild-type keduanya,1252,0.45904533055085511
+pooled-4,Wild-type keduanya,1253,0.45904533055085511
+pooled-4,Wild-type keduanya,1254,0.45904533055085511
+pooled-4,Wild-type keduanya,1259,0.45904533055085511
+pooled-4,Wild-type keduanya,1263,0.45904533055085511
+pooled-4,Wild-type keduanya,1268,0.45904533055085511
+pooled-4,Wild-type keduanya,1270,0.45832128428815649
+pooled-4,Wild-type keduanya,1273,0.45832128428815649
+pooled-4,Wild-type keduanya,1277.9656114864001,0.45832128428815649
+pooled-4,Wild-type keduanya,1287,0.45832128428815649
+pooled-4,Wild-type keduanya,1288,0.45759263359771402
+pooled-4,Wild-type keduanya,1294,0.45759263359771402
+pooled-4,Wild-type keduanya,1296,0.45759263359771402
+pooled-4,Wild-type keduanya,1300,0.45759263359771402
+pooled-4,Wild-type keduanya,1301,0.45759263359771402
+pooled-4,Wild-type keduanya,1306,0.45759263359771402
+pooled-4,Wild-type keduanya,1307,0.4568545809628789
+pooled-4,Wild-type keduanya,1309,0.45611652832804361
+pooled-4,Wild-type keduanya,1315,0.45537847569320888
+pooled-4,Wild-type keduanya,1316,0.45537847569320888
+pooled-4,Wild-type keduanya,1319,0.45537847569320888
+pooled-4,Wild-type keduanya,1321,0.45537847569320888
+pooled-4,Wild-type keduanya,1326,0.45537847569320888
+pooled-4,Wild-type keduanya,1332,0.45537847569320888
+pooled-4,Wild-type keduanya,1333,0.45463317540565862
+pooled-4,Wild-type keduanya,1334,0.45388665130811245
+pooled-4,Wild-type keduanya,1336,0.45388665130811245
+pooled-4,Wild-type keduanya,1337,0.45388665130811245
+pooled-4,Wild-type keduanya,1338,0.45388665130811245
+pooled-4,Wild-type keduanya,1340,0.45388665130811245
+pooled-4,Wild-type keduanya,1341,0.45388665130811245
+pooled-4,Wild-type keduanya,1345,0.45388665130811245
+pooled-4,Wild-type keduanya,1346,0.45388665130811245
+pooled-4,Wild-type keduanya,1347,0.45388665130811245
+pooled-4,Wild-type keduanya,1348,0.45388665130811245
+pooled-4,Wild-type keduanya,1351,0.45388665130811245
+pooled-4,Wild-type keduanya,1356,0.45388665130811245
+pooled-4,Wild-type keduanya,1357,0.45388665130811245
+pooled-4,Wild-type keduanya,1358,0.45312124380169044
+pooled-4,Wild-type keduanya,1360,0.45235583629526888
+pooled-4,Wild-type keduanya,1362,0.45159042878884681
+pooled-4,Wild-type keduanya,1368,0.45082502128242513
+pooled-4,Wild-type keduanya,1371,0.4500596137760034
+pooled-4,Wild-type keduanya,1372,0.4500596137760034
+pooled-4,Wild-type keduanya,1373,0.44852357413854288
+pooled-4,Wild-type keduanya,1380,0.44852357413854288
+pooled-4,Wild-type keduanya,1381,0.44852357413854288
+pooled-4,Wild-type keduanya,1382,0.44698225601435526
+pooled-4,Wild-type keduanya,1384,0.44698225601435526
+pooled-4,Wild-type keduanya,1386,0.44698225601435526
+pooled-4,Wild-type keduanya,1389,0.44698225601435526
+pooled-4,Wild-type keduanya,1391,0.44698225601435526
+pooled-4,Wild-type keduanya,1393,0.44698225601435526
+pooled-4,Wild-type keduanya,1395,0.44698225601435526
+pooled-4,Wild-type keduanya,1398,0.44698225601435526
+pooled-4,Wild-type keduanya,1401,0.44698225601435526
+pooled-4,Wild-type keduanya,1403,0.44698225601435526
+pooled-4,Wild-type keduanya,1409,0.44698225601435526
+pooled-4,Wild-type keduanya,1411,0.44698225601435526
+pooled-4,Wild-type keduanya,1412,0.44698225601435526
+pooled-4,Wild-type keduanya,1414,0.44698225601435526
+pooled-4,Wild-type keduanya,1415,0.44698225601435526
+pooled-4,Wild-type keduanya,1425,0.44618691392180299
+pooled-4,Wild-type keduanya,1432.0820593988001,0.44539157182925077
+pooled-4,Wild-type keduanya,1433,0.44539157182925077
+pooled-4,Wild-type keduanya,1435,0.44459480694225745
+pooled-4,Wild-type keduanya,1437,0.44459480694225745
+pooled-4,Wild-type keduanya,1439,0.44459480694225745
+pooled-4,Wild-type keduanya,1441,0.44459480694225745
+pooled-4,Wild-type keduanya,1442,0.44459480694225745
+pooled-4,Wild-type keduanya,1446,0.44378938156736236
+pooled-4,Wild-type keduanya,1454,0.44378938156736236
+pooled-4,Wild-type keduanya,1455,0.44378938156736236
+pooled-4,Wild-type keduanya,1457,0.44378938156736236
+pooled-4,Wild-type keduanya,1458,0.44378938156736236
+pooled-4,Wild-type keduanya,1459,0.44378938156736236
+pooled-4,Wild-type keduanya,1460,0.44378938156736236
+pooled-4,Wild-type keduanya,1467,0.44378938156736236
+pooled-4,Wild-type keduanya,1470,0.44378938156736236
+pooled-4,Wild-type keduanya,1471,0.44296754937927468
+pooled-4,Wild-type keduanya,1472,0.44214571719118678
+pooled-4,Wild-type keduanya,1477,0.44132235458934088
+pooled-4,Wild-type keduanya,1478,0.44132235458934088
+pooled-4,Wild-type keduanya,1483,0.44132235458934088
+pooled-4,Wild-type keduanya,1484,0.44049590823243179
+pooled-4,Wild-type keduanya,1485,0.44049590823243179
+pooled-4,Wild-type keduanya,1488,0.43966790840492714
+pooled-4,Wild-type keduanya,1491,0.43966790840492714
+pooled-4,Wild-type keduanya,1492,0.43966790840492714
+pooled-4,Wild-type keduanya,1496,0.43966790840492714
+pooled-4,Wild-type keduanya,1498,0.43966790840492714
+pooled-4,Wild-type keduanya,1499,0.43966790840492714
+pooled-4,Wild-type keduanya,1502,0.43966790840492714
+pooled-4,Wild-type keduanya,1507,0.43882884751102486
+pooled-4,Wild-type keduanya,1510,0.43882884751102486
+pooled-4,Wild-type keduanya,1511,0.43882884751102486
+pooled-4,Wild-type keduanya,1512,0.43882884751102486
+pooled-4,Wild-type keduanya,1513,0.43882884751102486
+pooled-4,Wild-type keduanya,1514,0.43882884751102486
+pooled-4,Wild-type keduanya,1515,0.43797840400809657
+pooled-4,Wild-type keduanya,1516,0.43797840400809657
+pooled-4,Wild-type keduanya,1520,0.43797840400809657
+pooled-4,Wild-type keduanya,1522,0.43797840400809657
+pooled-4,Wild-type keduanya,1523,0.43797840400809657
+pooled-4,Wild-type keduanya,1525,0.43797840400809657
+pooled-4,Wild-type keduanya,1526,0.43711793563087059
+pooled-4,Wild-type keduanya,1530,0.43711793563087059
+pooled-4,Wild-type keduanya,1535,0.43711793563087059
+pooled-4,Wild-type keduanya,1537,0.43625235556031433
+pooled-4,Wild-type keduanya,1540,0.43625235556031433
+pooled-4,Wild-type keduanya,1541,0.43625235556031433
+pooled-4,Wild-type keduanya,1542,0.43625235556031433
+pooled-4,Wild-type keduanya,1550,0.43625235556031433
+pooled-4,Wild-type keduanya,1553,0.43537985084919389
+pooled-4,Wild-type keduanya,1559,0.43537985084919389
+pooled-4,Wild-type keduanya,1565,0.43537985084919389
+pooled-4,Wild-type keduanya,1568,0.43537985084919389
+pooled-4,Wild-type keduanya,1571,0.43449851511872972
+pooled-4,Wild-type keduanya,1573,0.43449851511872972
+pooled-4,Wild-type keduanya,1578,0.43361538805548028
+pooled-4,Wild-type keduanya,1580,0.43361538805548028
+pooled-4,Wild-type keduanya,1581,0.43361538805548028
+pooled-4,Wild-type keduanya,1582.1954829352001,0.43361538805548028
+pooled-4,Wild-type keduanya,1583,0.43361538805548028
+pooled-4,Wild-type keduanya,1586,0.43361538805548028
+pooled-4,Wild-type keduanya,1589,0.43361538805548028
+pooled-4,Wild-type keduanya,1590,0.43361538805548028
+pooled-4,Wild-type keduanya,1591,0.43361538805548028
+pooled-4,Wild-type keduanya,1592,0.43271577106781334
+pooled-4,Wild-type keduanya,1593,0.43271577106781334
+pooled-4,Wild-type keduanya,1595,0.43271577106781334
+pooled-4,Wild-type keduanya,1600,0.43181050794842452
+pooled-4,Wild-type keduanya,1601,0.43181050794842452
+pooled-4,Wild-type keduanya,1602,0.43181050794842452
+pooled-4,Wild-type keduanya,1605,0.43090143319484903
+pooled-4,Wild-type keduanya,1606,0.43090143319484903
+pooled-4,Wild-type keduanya,1607,0.42998850642960584
+pooled-4,Wild-type keduanya,1608,0.42998850642960584
+pooled-4,Wild-type keduanya,1610,0.42998850642960584
+pooled-4,Wild-type keduanya,1611,0.42998850642960584
+pooled-4,Wild-type keduanya,1613,0.42998850642960584
+pooled-4,Wild-type keduanya,1624,0.42998850642960584
+pooled-4,Wild-type keduanya,1626,0.42998850642960584
+pooled-4,Wild-type keduanya,1629,0.42998850642960584
+pooled-4,Wild-type keduanya,1632,0.42998850642960584
+pooled-4,Wild-type keduanya,1633,0.42998850642960584
+pooled-4,Wild-type keduanya,1638,0.42998850642960584
+pooled-4,Wild-type keduanya,1640,0.42905171229795103
+pooled-4,Wild-type keduanya,1643.241608322,0.42811080942010443
+pooled-4,Wild-type keduanya,1644,0.42716990654225828
+pooled-4,Wild-type keduanya,1645,0.42716990654225828
+pooled-4,Wild-type keduanya,1646,0.42716990654225828
+pooled-4,Wild-type keduanya,1648,0.42716990654225828
+pooled-4,Wild-type keduanya,1650,0.42716990654225828
+pooled-4,Wild-type keduanya,1654,0.42716990654225828
+pooled-4,Wild-type keduanya,1655,0.42716990654225828
+pooled-4,Wild-type keduanya,1656,0.42716990654225828
+pooled-4,Wild-type keduanya,1659,0.42716990654225828
+pooled-4,Wild-type keduanya,1661,0.42716990654225828
+pooled-4,Wild-type keduanya,1669,0.42620564038753522
+pooled-4,Wild-type keduanya,1671,0.42620564038753522
+pooled-4,Wild-type keduanya,1674.2650490624001,0.42620564038753522
+pooled-4,Wild-type keduanya,1678,0.42620564038753522
+pooled-4,Wild-type keduanya,1680,0.42620564038753522
+pooled-4,Wild-type keduanya,1683,0.42620564038753522
+pooled-4,Wild-type keduanya,1685,0.42620564038753522
+pooled-4,Wild-type keduanya,1688,0.42620564038753522
+pooled-4,Wild-type keduanya,1691,0.42522585730618462
+pooled-4,Wild-type keduanya,1692,0.42522585730618462
+pooled-4,Wild-type keduanya,1693,0.42522585730618462
+pooled-4,Wild-type keduanya,1696,0.42522585730618462
+pooled-4,Wild-type keduanya,1705,0.42423695996361221
+pooled-4,Wild-type keduanya,1707,0.42423695996361221
+pooled-4,Wild-type keduanya,1707.2900022952001,0.42324343078336962
+pooled-4,Wild-type keduanya,1710,0.42324343078336962
+pooled-4,Wild-type keduanya,1713,0.42324343078336962
+pooled-4,Wild-type keduanya,1719,0.42324343078336962
+pooled-4,Wild-type keduanya,1720,0.42324343078336962
+pooled-4,Wild-type keduanya,1721,0.42324343078336962
+pooled-4,Wild-type keduanya,1724,0.42324343078336962
+pooled-4,Wild-type keduanya,1727,0.42324343078336962
+pooled-4,Wild-type keduanya,1734,0.42324343078336962
+pooled-4,Wild-type keduanya,1740,0.42324343078336962
+pooled-4,Wild-type keduanya,1744,0.42222110365587384
+pooled-4,Wild-type keduanya,1747,0.42222110365587384
+pooled-4,Wild-type keduanya,1749,0.42119629515185442
+pooled-4,Wild-type keduanya,1755,0.42017148664783566
+pooled-4,Wild-type keduanya,1756,0.42017148664783566
+pooled-4,Wild-type keduanya,1757,0.42017148664783566
+pooled-4,Wild-type keduanya,1759,0.41913912427277966
+pooled-4,Wild-type keduanya,1764,0.41913912427277966
+pooled-4,Wild-type keduanya,1765,0.41913912427277966
+pooled-4,Wild-type keduanya,1774,0.41913912427277966
+pooled-4,Wild-type keduanya,1779,0.41913912427277966
+pooled-4,Wild-type keduanya,1780,0.41913912427277966
+pooled-4,Wild-type keduanya,1781,0.41913912427277966
+pooled-4,Wild-type keduanya,1782,0.41913912427277966
+pooled-4,Wild-type keduanya,1783,0.41913912427277966
+pooled-4,Wild-type keduanya,1790,0.41913912427277966
+pooled-4,Wild-type keduanya,1792,0.41913912427277966
+pooled-4,Wild-type keduanya,1793,0.41913912427277966
+pooled-4,Wild-type keduanya,1799.3595687268,0.41913912427277966
+pooled-4,Wild-type keduanya,1800,0.41807261250618216
+pooled-4,Wild-type keduanya,1801,0.41807261250618216
+pooled-4,Wild-type keduanya,1805,0.41807261250618216
+pooled-4,Wild-type keduanya,1807,0.41699787571310737
+pooled-4,Wild-type keduanya,1810,0.41699787571310737
+pooled-4,Wild-type keduanya,1812,0.41591757033561239
+pooled-4,Wild-type keduanya,1816,0.41591757033561239
+pooled-4,Wild-type keduanya,1820,0.41591757033561239
+pooled-4,Wild-type keduanya,1822,0.41591757033561239
+pooled-4,Wild-type keduanya,1827,0.41591757033561239
+pooled-4,Wild-type keduanya,1829,0.41482592316937711
+pooled-4,Wild-type keduanya,1830,0.41482592316937711
+pooled-4,Wild-type keduanya,1833,0.41482592316937711
+pooled-4,Wild-type keduanya,1846,0.41482592316937711
+pooled-4,Wild-type keduanya,1848,0.41482592316937711
+pooled-4,Wild-type keduanya,1853,0.41482592316937711
+pooled-4,Wild-type keduanya,1856,0.41482592316937711
+pooled-4,Wild-type keduanya,1859,0.41369251900771231
+pooled-4,Wild-type keduanya,1863,0.41369251900771231
+pooled-4,Wild-type keduanya,1864,0.41369251900771231
+pooled-4,Wild-type keduanya,1867,0.41369251900771231
+pooled-4,Wild-type keduanya,1868,0.41369251900771231
+pooled-4,Wild-type keduanya,1874,0.41369251900771231
+pooled-4,Wild-type keduanya,1877,0.41369251900771231
+pooled-4,Wild-type keduanya,1882,0.41369251900771231
+pooled-4,Wild-type keduanya,1886.425354384,0.41369251900771231
+pooled-4,Wild-type keduanya,1887,0.41369251900771231
+pooled-4,Wild-type keduanya,1888,0.41369251900771231
+pooled-4,Wild-type keduanya,1889,0.41369251900771231
+pooled-4,Wild-type keduanya,1891,0.41369251900771231
+pooled-4,Wild-type keduanya,1893,0.41369251900771231
+pooled-4,Wild-type keduanya,1898,0.41369251900771231
+pooled-4,Wild-type keduanya,1902,0.41250032154659511
+pooled-4,Wild-type keduanya,1905,0.41250032154659511
+pooled-4,Wild-type keduanya,1908,0.41250032154659511
+pooled-4,Wild-type keduanya,1910,0.41250032154659511
+pooled-4,Wild-type keduanya,1911,0.41250032154659511
+pooled-4,Wild-type keduanya,1919,0.41250032154659511
+pooled-4,Wild-type keduanya,1923,0.41129064318428848
+pooled-4,Wild-type keduanya,1925,0.41129064318428848
+pooled-4,Wild-type keduanya,1926,0.41129064318428848
+pooled-4,Wild-type keduanya,1929,0.41129064318428848
+pooled-4,Wild-type keduanya,1932,0.41129064318428848
+pooled-4,Wild-type keduanya,1936,0.41129064318428848
+pooled-4,Wild-type keduanya,1937,0.41129064318428848
+pooled-4,Wild-type keduanya,1938,0.41129064318428848
+pooled-4,Wild-type keduanya,1940,0.41129064318428848
+pooled-4,Wild-type keduanya,1942,0.41129064318428848
+pooled-4,Wild-type keduanya,1944,0.41129064318428848
+pooled-4,Wild-type keduanya,1945,0.41129064318428848
+pooled-4,Wild-type keduanya,1947,0.41129064318428848
+pooled-4,Wild-type keduanya,1950,0.41129064318428848
+pooled-4,Wild-type keduanya,1951,0.41129064318428848
+pooled-4,Wild-type keduanya,1953,0.41129064318428848
+pooled-4,Wild-type keduanya,1957,0.41129064318428848
+pooled-4,Wild-type keduanya,1958,0.41129064318428848
+pooled-4,Wild-type keduanya,1962,0.41129064318428848
+pooled-4,Wild-type keduanya,1973,0.41129064318428848
+pooled-4,Wild-type keduanya,1974,0.41129064318428848
+pooled-4,Wild-type keduanya,1978,0.41129064318428848
+pooled-4,Wild-type keduanya,1979,0.41129064318428848
+pooled-4,Wild-type keduanya,1980,0.40998495860275097
+pooled-4,Wild-type keduanya,1985,0.40998495860275097
+pooled-4,Wild-type keduanya,1988,0.40998495860275097
+pooled-4,Wild-type keduanya,1992,0.40998495860275097
+pooled-4,Wild-type keduanya,1993,0.40998495860275097
+pooled-4,Wild-type keduanya,1994,0.40998495860275097
+pooled-4,Wild-type keduanya,1996,0.40998495860275097
+pooled-4,Wild-type keduanya,1998,0.40998495860275097
+pooled-4,Wild-type keduanya,1999,0.40998495860275097
+pooled-4,Wild-type keduanya,2004,0.40998495860275097
+pooled-4,Wild-type keduanya,2009,0.40998495860275097
+pooled-4,Wild-type keduanya,2015,0.40998495860275097
+pooled-4,Wild-type keduanya,2016,0.40998495860275097
+pooled-4,Wild-type keduanya,2019,0.40998495860275097
+pooled-4,Wild-type keduanya,2027,0.40998495860275097
+pooled-4,Wild-type keduanya,2028,0.40998495860275097
+pooled-4,Wild-type keduanya,2029,0.40998495860275097
+pooled-4,Wild-type keduanya,2031,0.40998495860275097
+pooled-4,Wild-type keduanya,2033,0.40998495860275097
+pooled-4,Wild-type keduanya,2034,0.40998495860275097
+pooled-4,Wild-type keduanya,2039,0.40998495860275097
+pooled-4,Wild-type keduanya,2040,0.40998495860275097
+pooled-4,Wild-type keduanya,2048,0.40998495860275097
+pooled-4,Wild-type keduanya,2065,0.40857121736618984
+pooled-4,Wild-type keduanya,2071,0.40857121736618984
+pooled-4,Wild-type keduanya,2075,0.40857121736618984
+pooled-4,Wild-type keduanya,2081,0.40857121736618984
+pooled-4,Wild-type keduanya,2083,0.40857121736618984
+pooled-4,Wild-type keduanya,2095,0.40857121736618984
+pooled-4,Wild-type keduanya,2098,0.40857121736618984
+pooled-4,Wild-type keduanya,2104,0.40857121736618984
+pooled-4,Wild-type keduanya,2115,0.40857121736618984
+pooled-4,Wild-type keduanya,2131,0.40710680440071967
+pooled-4,Wild-type keduanya,2133,0.40710680440071967
+pooled-4,Wild-type keduanya,2135,0.40710680440071967
+pooled-4,Wild-type keduanya,2143,0.40710680440071967
+pooled-4,Wild-type keduanya,2144,0.40710680440071967
+pooled-4,Wild-type keduanya,2159,0.40710680440071967
+pooled-4,Wild-type keduanya,2163,0.40710680440071967
+pooled-4,Wild-type keduanya,2169,0.40710680440071967
+pooled-4,Wild-type keduanya,2173,0.40710680440071967
+pooled-4,Wild-type keduanya,2177,0.40710680440071967
+pooled-4,Wild-type keduanya,2178,0.40710680440071967
+pooled-4,Wild-type keduanya,2180,0.40557055230864147
+pooled-4,Wild-type keduanya,2181,0.40557055230864147
+pooled-4,Wild-type keduanya,2182,0.40557055230864147
+pooled-4,Wild-type keduanya,2187,0.40401664214653921
+pooled-4,Wild-type keduanya,2188,0.40246273198443705
+pooled-4,Wild-type keduanya,2190,0.40246273198443705
+pooled-4,Wild-type keduanya,2197,0.40246273198443705
+pooled-4,Wild-type keduanya,2206,0.40246273198443705
+pooled-4,Wild-type keduanya,2209,0.40246273198443705
+pooled-4,Wild-type keduanya,2211,0.40246273198443705
+pooled-4,Wild-type keduanya,2223,0.4008719701979373
+pooled-4,Wild-type keduanya,2224,0.4008719701979373
+pooled-4,Wild-type keduanya,2227,0.4008719701979373
+pooled-4,Wild-type keduanya,2245,0.4008719701979373
+pooled-4,Wild-type keduanya,2247,0.4008719701979373
+pooled-4,Wild-type keduanya,2252,0.4008719701979373
+pooled-4,Wild-type keduanya,2254,0.4008719701979373
+pooled-4,Wild-type keduanya,2256,0.39922905228728978
+pooled-4,Wild-type keduanya,2257,0.39922905228728978
+pooled-4,Wild-type keduanya,2261,0.39922905228728978
+pooled-4,Wild-type keduanya,2262,0.39757250020311025
+pooled-4,Wild-type keduanya,2272,0.39757250020311025
+pooled-4,Wild-type keduanya,2289,0.39757250020311025
+pooled-4,Wild-type keduanya,2290,0.39757250020311025
+pooled-4,Wild-type keduanya,2294,0.39757250020311025
+pooled-4,Wild-type keduanya,2298,0.39757250020311025
+pooled-4,Wild-type keduanya,2304,0.39757250020311025
+pooled-4,Wild-type keduanya,2313,0.39757250020311025
+pooled-4,Wild-type keduanya,2314,0.39757250020311025
+pooled-4,Wild-type keduanya,2318,0.39757250020311025
+pooled-4,Wild-type keduanya,2321,0.39757250020311025
+pooled-4,Wild-type keduanya,2322,0.39757250020311025
+pooled-4,Wild-type keduanya,2328,0.39757250020311025
+pooled-4,Wild-type keduanya,2332,0.39757250020311025
+pooled-4,Wild-type keduanya,2334,0.39757250020311025
+pooled-4,Wild-type keduanya,2343,0.39757250020311025
+pooled-4,Wild-type keduanya,2352,0.39757250020311025
+pooled-4,Wild-type keduanya,2353,0.39757250020311025
+pooled-4,Wild-type keduanya,2355,0.39757250020311025
+pooled-4,Wild-type keduanya,2358,0.39757250020311025
+pooled-4,Wild-type keduanya,2359,0.39757250020311025
+pooled-4,Wild-type keduanya,2367,0.39757250020311025
+pooled-4,Wild-type keduanya,2370,0.39757250020311025
+pooled-4,Wild-type keduanya,2372,0.39757250020311025
+pooled-4,Wild-type keduanya,2373,0.39757250020311025
+pooled-4,Wild-type keduanya,2374,0.39757250020311025
+pooled-4,Wild-type keduanya,2375,0.39757250020311025
+pooled-4,Wild-type keduanya,2379,0.39757250020311025
+pooled-4,Wild-type keduanya,2380,0.39757250020311025
+pooled-4,Wild-type keduanya,2381,0.39567023943658813
+pooled-4,Wild-type keduanya,2383,0.39567023943658813
+pooled-4,Wild-type keduanya,2385,0.39567023943658813
+pooled-4,Wild-type keduanya,2386,0.39567023943658813
+pooled-4,Wild-type keduanya,2389,0.39567023943658813
+pooled-4,Wild-type keduanya,2392,0.39567023943658813
+pooled-4,Wild-type keduanya,2394,0.39567023943658813
+pooled-4,Wild-type keduanya,2403,0.39567023943658813
+pooled-4,Wild-type keduanya,2408,0.39567023943658813
+pooled-4,Wild-type keduanya,2414,0.39567023943658813
+pooled-4,Wild-type keduanya,2419,0.39567023943658813
+pooled-4,Wild-type keduanya,2423,0.39567023943658813
+pooled-4,Wild-type keduanya,2424,0.39567023943658813
+pooled-4,Wild-type keduanya,2426,0.39567023943658813
+pooled-4,Wild-type keduanya,2427,0.39567023943658813
+pooled-4,Wild-type keduanya,2433,0.39567023943658813
+pooled-4,Wild-type keduanya,2438,0.39567023943658813
+pooled-4,Wild-type keduanya,2439,0.39567023943658813
+pooled-4,Wild-type keduanya,2440,0.39567023943658813
+pooled-4,Wild-type keduanya,2443,0.3935543558032375
+pooled-4,Wild-type keduanya,2446,0.3935543558032375
+pooled-4,Wild-type keduanya,2453,0.3935543558032375
+pooled-4,Wild-type keduanya,2455,0.3935543558032375
+pooled-4,Wild-type keduanya,2462,0.3935543558032375
+pooled-4,Wild-type keduanya,2470,0.3935543558032375
+pooled-4,Wild-type keduanya,2479,0.3935543558032375
+pooled-4,Wild-type keduanya,2487,0.3935543558032375
+pooled-4,Wild-type keduanya,2497,0.3935543558032375
+pooled-4,Wild-type keduanya,2501,0.3935543558032375
+pooled-4,Wild-type keduanya,2505,0.3935543558032375
+pooled-4,Wild-type keduanya,2510,0.3935543558032375
+pooled-4,Wild-type keduanya,2516,0.3935543558032375
+pooled-4,Wild-type keduanya,2525,0.3935543558032375
+pooled-4,Wild-type keduanya,2531,0.39121177035202792
+pooled-4,Wild-type keduanya,2535,0.39121177035202792
+pooled-4,Wild-type keduanya,2542,0.39121177035202792
+pooled-4,Wild-type keduanya,2555,0.39121177035202792
+pooled-4,Wild-type keduanya,2562,0.39121177035202792
+pooled-4,Wild-type keduanya,2571,0.39121177035202792
+pooled-4,Wild-type keduanya,2573,0.39121177035202792
+pooled-4,Wild-type keduanya,2575,0.39121177035202792
+pooled-4,Wild-type keduanya,2578,0.39121177035202792
+pooled-4,Wild-type keduanya,2587,0.39121177035202792
+pooled-4,Wild-type keduanya,2596,0.39121177035202792
+pooled-4,Wild-type keduanya,2599,0.39121177035202792
+pooled-4,Wild-type keduanya,2603,0.39121177035202792
+pooled-4,Wild-type keduanya,2614,0.39121177035202792
+pooled-4,Wild-type keduanya,2617,0.39121177035202792
+pooled-4,Wild-type keduanya,2618,0.39121177035202792
+pooled-4,Wild-type keduanya,2630,0.38862096392585549
+pooled-4,Wild-type keduanya,2645,0.38862096392585549
+pooled-4,Wild-type keduanya,2649,0.38862096392585549
+pooled-4,Wild-type keduanya,2651,0.38862096392585549
+pooled-4,Wild-type keduanya,2662,0.38862096392585549
+pooled-4,Wild-type keduanya,2680,0.38862096392585549
+pooled-4,Wild-type keduanya,2688,0.38862096392585549
+pooled-4,Wild-type keduanya,2689,0.38862096392585549
+pooled-4,Wild-type keduanya,2694,0.38862096392585549
+pooled-4,Wild-type keduanya,2695,0.38862096392585549
+pooled-4,Wild-type keduanya,2697,0.38862096392585549
+pooled-4,Wild-type keduanya,2706,0.38862096392585549
+pooled-4,Wild-type keduanya,2709,0.38862096392585549
+pooled-4,Wild-type keduanya,2714,0.38862096392585549
+pooled-4,Wild-type keduanya,2716,0.38862096392585549
+pooled-4,Wild-type keduanya,2718,0.38862096392585549
+pooled-4,Wild-type keduanya,2722,0.38862096392585549
+pooled-4,Wild-type keduanya,2727,0.38862096392585549
+pooled-4,Wild-type keduanya,2729,0.38862096392585549
+pooled-4,Wild-type keduanya,2733,0.38862096392585549
+pooled-4,Wild-type keduanya,2742,0.38862096392585549
+pooled-4,Wild-type keduanya,2743,0.38862096392585549
+pooled-4,Wild-type keduanya,2756,0.38862096392585549
+pooled-4,Wild-type keduanya,2759,0.38862096392585549
+pooled-4,Wild-type keduanya,2769,0.38862096392585549
+pooled-4,Wild-type keduanya,2776,0.38862096392585549
+pooled-4,Wild-type keduanya,2777,0.38862096392585549
+pooled-4,Wild-type keduanya,2778,0.38862096392585549
+pooled-4,Wild-type keduanya,2780,0.38862096392585549
+pooled-4,Wild-type keduanya,2782,0.38862096392585549
+pooled-4,Wild-type keduanya,2783,0.38862096392585549
+pooled-4,Wild-type keduanya,2785,0.38862096392585549
+pooled-4,Wild-type keduanya,2788,0.38862096392585549
+pooled-4,Wild-type keduanya,2801,0.38862096392585549
+pooled-4,Wild-type keduanya,2808,0.38862096392585549
+pooled-4,Wild-type keduanya,2810,0.38862096392585549
+pooled-4,Wild-type keduanya,2812,0.38862096392585549
+pooled-4,Wild-type keduanya,2813,0.38862096392585549
+pooled-4,Wild-type keduanya,2833,0.38862096392585549
+pooled-4,Wild-type keduanya,2834,0.38862096392585549
+pooled-4,Wild-type keduanya,2847,0.38862096392585549
+pooled-4,Wild-type keduanya,2863.1633627036003,0.38862096392585549
+pooled-4,Wild-type keduanya,2867,0.38862096392585549
+pooled-4,Wild-type keduanya,2870,0.38862096392585549
+pooled-4,Wild-type keduanya,2884,0.38862096392585549
+pooled-4,Wild-type keduanya,2904,0.38862096392585549
+pooled-4,Wild-type keduanya,2910,0.38862096392585549
+pooled-4,Wild-type keduanya,2918,0.38862096392585549
+pooled-4,Wild-type keduanya,2928,0.38862096392585549
+pooled-4,Wild-type keduanya,2958,0.38862096392585549
+pooled-4,Wild-type keduanya,2972,0.38453021693716227
+pooled-4,Wild-type keduanya,2976,0.38453021693716227
+pooled-4,Wild-type keduanya,2985,0.38453021693716227
+pooled-4,Wild-type keduanya,2990,0.38453021693716227
+pooled-4,Wild-type keduanya,3022,0.38453021693716227
+pooled-4,Wild-type keduanya,3023,0.38453021693716227
+pooled-4,Wild-type keduanya,3025,0.38453021693716227
+pooled-4,Wild-type keduanya,3041,0.38453021693716227
+pooled-4,Wild-type keduanya,3042,0.38453021693716227
+pooled-4,Wild-type keduanya,3048,0.38453021693716227
+pooled-4,Wild-type keduanya,3060,0.38453021693716227
+pooled-4,Wild-type keduanya,3070,0.38453021693716227
+pooled-4,Wild-type keduanya,3078,0.38453021693716227
+pooled-4,Wild-type keduanya,3080,0.38453021693716227
+pooled-4,Wild-type keduanya,3081,0.38453021693716227
+pooled-4,Wild-type keduanya,3098,0.38453021693716227
+pooled-4,Wild-type keduanya,3104,0.37960034236104495
+pooled-4,Wild-type keduanya,3108,0.37960034236104495
+pooled-4,Wild-type keduanya,3123,0.37960034236104495
+pooled-4,Wild-type keduanya,3129,0.37960034236104495
+pooled-4,Wild-type keduanya,3131,0.37960034236104495
+pooled-4,Wild-type keduanya,3132,0.37960034236104495
+pooled-4,Wild-type keduanya,3156,0.37960034236104495
+pooled-4,Wild-type keduanya,3169,0.37960034236104495
+pooled-4,Wild-type keduanya,3205,0.37960034236104495
+pooled-4,Wild-type keduanya,3218,0.37960034236104495
+pooled-4,Wild-type keduanya,3222,0.37960034236104495
+pooled-4,Wild-type keduanya,3241,0.37960034236104495
+pooled-4,Wild-type keduanya,3242,0.37960034236104495
+pooled-4,Wild-type keduanya,3246,0.37960034236104495
+pooled-4,Wild-type keduanya,3257,0.37960034236104495
+pooled-4,Wild-type keduanya,3259,0.37960034236104495
+pooled-4,Wild-type keduanya,3270,0.37960034236104495
+pooled-4,Wild-type keduanya,3347,0.37960034236104495
+pooled-4,Wild-type keduanya,3379,0.37960034236104495
+pooled-4,Wild-type keduanya,3407,0.37960034236104495
+pooled-4,Wild-type keduanya,3416,0.37960034236104495
+pooled-4,Wild-type keduanya,3443,0.37960034236104495
+pooled-4,Wild-type keduanya,3445,0.37960034236104495
+pooled-4,Wild-type keduanya,3448,0.37960034236104495
+pooled-4,Wild-type keduanya,3475,0.37960034236104495
+pooled-4,Wild-type keduanya,3502,0.37960034236104495
+pooled-4,Wild-type keduanya,3505,0.37960034236104495
+pooled-4,Wild-type keduanya,3507,0.37960034236104495
+pooled-4,Wild-type keduanya,3523,0.37960034236104495
+pooled-4,Wild-type keduanya,3554,0.37169200189518969
+pooled-4,Wild-type keduanya,3615,0.37169200189518969
+pooled-4,Wild-type keduanya,3618,0.37169200189518969
+pooled-4,Wild-type keduanya,3632,0.37169200189518969
+pooled-4,Wild-type keduanya,3644,0.37169200189518969
+pooled-4,Wild-type keduanya,3651,0.37169200189518969
+pooled-4,Wild-type keduanya,3700,0.37169200189518969
+pooled-4,Wild-type keduanya,3720,0.37169200189518969
+pooled-4,Wild-type keduanya,3731,0.37169200189518969
+pooled-4,Wild-type keduanya,3770,0.37169200189518969
+pooled-4,Wild-type keduanya,3798,0.37169200189518969
+pooled-4,Wild-type keduanya,3820,0.37169200189518969
+pooled-4,Wild-type keduanya,3970,0.37169200189518969
+pooled-4,Wild-type keduanya,3972,0.37169200189518969
+pooled-4,Wild-type keduanya,3978,0.37169200189518969
+pooled-4,Wild-type keduanya,3990,0.37169200189518969
+pooled-4,Wild-type keduanya,4032,0.37169200189518969
+pooled-4,Wild-type keduanya,4044,0.37169200189518969
+pooled-4,Wild-type keduanya,4061,0.37169200189518969
+pooled-4,Wild-type keduanya,4079,0.37169200189518969
+pooled-4,Wild-type keduanya,4091,0.37169200189518969
+pooled-4,Wild-type keduanya,4117,0.37169200189518969
+pooled-4,Wild-type keduanya,4128,0.37169200189518969
+pooled-4,Wild-type keduanya,4141,0.37169200189518969
+pooled-4,Wild-type keduanya,4216,0.37169200189518969
+pooled-4,Wild-type keduanya,4260,0.37169200189518969
+pooled-4,Wild-type keduanya,4279,0.37169200189518969
+pooled-4,Wild-type keduanya,4313,0.37169200189518969
+pooled-4,Wild-type keduanya,4347,0.37169200189518969
+pooled-4,Wild-type keduanya,4349,0.37169200189518969
+pooled-4,Wild-type keduanya,4395,0.37169200189518969
+pooled-4,Wild-type keduanya,4407,0.37169200189518969
+pooled-4,Wild-type keduanya,4446,0.37169200189518969
+pooled-4,Wild-type keduanya,4488,0.37169200189518969
+pooled-4,Wild-type keduanya,4515,0.37169200189518969
+pooled-4,Wild-type keduanya,4537,0.37169200189518969
+pooled-4,Wild-type keduanya,4557,0.37169200189518969
+pooled-4,Wild-type keduanya,4587,0.37169200189518969
+pooled-4,Wild-type keduanya,4922,0.37169200189518969
+pooled-4,Wild-type keduanya,4961,0.37169200189518969
+pooled-4,Wild-type keduanya,5077,0.37169200189518969
+pooled-4,Wild-type keduanya,5154,0.37169200189518969
+pooled-4,Wild-type keduanya,5184,0.37169200189518969
+pooled-4,Wild-type keduanya,5248,0.24779466793012642
+pooled-4,Wild-type keduanya,5344,0.24779466793012642
+pooled-4,Wild-type keduanya,5384,0.24779466793012642
+pooled-4,RUNX1 saja,0,1
+pooled-4,RUNX1 saja,0,1
+pooled-4,RUNX1 saja,2,0.97674418604651181
+pooled-4,RUNX1 saja,5,0.97093023255814015
+pooled-4,RUNX1 saja,17,0.96511627906976816
+pooled-4,RUNX1 saja,20,0.95930232558139528
+pooled-4,RUNX1 saja,26,0.94186046511627897
+pooled-4,RUNX1 saja,31,0.93604651162790742
+pooled-4,RUNX1 saja,32,0.93023255813953487
+pooled-4,RUNX1 saja,36,0.9244186046511631
+pooled-4,RUNX1 saja,37,0.918604651162791
+pooled-4,RUNX1 saja,41,0.91279069767441856
+pooled-4,RUNX1 saja,48,0.90693947525342877
+pooled-4,RUNX1 saja,59,0.9010882528324391
+pooled-4,RUNX1 saja,59.044613198800008,0.9010882528324391
+pooled-4,RUNX1 saja,61.046125508560003,0.8893093214228649
+pooled-4,RUNX1 saja,68,0.88341985571807746
+pooled-4,RUNX1 saja,70,0.87753039001329058
+pooled-4,RUNX1 saja,71,0.87164092430850304
+pooled-4,RUNX1 saja,82,0.86575145860371594
+pooled-4,RUNX1 saja,85,0.85986199289892895
+pooled-4,RUNX1 saja,87,0.85397252719414163
+pooled-4,RUNX1 saja,91,0.84808306148935464
+pooled-4,RUNX1 saja,99,0.8421935957845671
+pooled-4,RUNX1 saja,104,0.83041466437499323
+pooled-4,RUNX1 saja,118,0.82452519867020546
+pooled-4,RUNX1 saja,122.09225104756001,0.81863573296541847
+pooled-4,RUNX1 saja,160,0.81274626726063182
+pooled-4,RUNX1 saja,163,0.80685680155584438
+pooled-4,RUNX1 saja,170,0.80096733585105739
+pooled-4,RUNX1 saja,173,0.79507787014627007
+pooled-4,RUNX1 saja,177,0.78918840444148253
+pooled-4,RUNX1 saja,180,0.78329893873669554
+pooled-4,RUNX1 saja,192,0.78329893873669554
+pooled-4,RUNX1 saja,197,0.77736485586747806
+pooled-4,RUNX1 saja,206,0.77143077299826079
+pooled-4,RUNX1 saja,210,0.76549669012904342
+pooled-4,RUNX1 saja,211,0.75956260725982594
+pooled-4,RUNX1 saja,220,0.75362852439060868
+pooled-4,RUNX1 saja,223,0.74769444152139142
+pooled-4,RUNX1 saja,224,0.74176035865217427
+pooled-4,RUNX1 saja,225,0.73582627578295678
+pooled-4,RUNX1 saja,238,0.72989219291373886
+pooled-4,RUNX1 saja,245,0.71802402717530467
+pooled-4,RUNX1 saja,247,0.71208994430608696
+pooled-4,RUNX1 saja,252,0.70615586143686981
+pooled-4,RUNX1 saja,267,0.70022177856765255
+pooled-4,RUNX1 saja,269,0.69428769569843496
+pooled-4,RUNX1 saja,274.20718677196004,0.68835361282921737
+pooled-4,RUNX1 saja,283,0.68241952996000022
+pooled-4,RUNX1 saja,290,0.67648544709078284
+pooled-4,RUNX1 saja,297,0.67055136422156547
+pooled-4,RUNX1 saja,305,0.66461728135234766
+pooled-4,RUNX1 saja,305.23062754279999,0.65868319848313039
+pooled-4,RUNX1 saja,320,0.65274911561391336
+pooled-4,RUNX1 saja,324,0.65274911561391336
+pooled-4,RUNX1 saja,332,0.64676059161745569
+pooled-4,RUNX1 saja,335.25331218920002,0.64077206762099737
+pooled-4,RUNX1 saja,342,0.63478354362453959
+pooled-4,RUNX1 saja,363,0.6287950196280816
+pooled-4,RUNX1 saja,367,0.62280649563162382
+pooled-4,RUNX1 saja,372,0.61681797163516605
+pooled-4,RUNX1 saja,381,0.61082944763870783
+pooled-4,RUNX1 saja,384,0.60484092364225028
+pooled-4,RUNX1 saja,386,0.59885239964579251
+pooled-4,RUNX1 saja,391,0.59286387564933418
+pooled-4,RUNX1 saja,393,0.58687535165287663
+pooled-4,RUNX1 saja,407,0.57489830365996042
+pooled-4,RUNX1 saja,412,0.56890977966350254
+pooled-4,RUNX1 saja,414,0.56292125566704465
+pooled-4,RUNX1 saja,415,0.55693273167058699
+pooled-4,RUNX1 saja,420,0.55094420767412888
+pooled-4,RUNX1 saja,432,0.54495568367767078
+pooled-4,RUNX1 saja,434,0.538967159681213
+pooled-4,RUNX1 saja,459,0.53297863568475501
+pooled-4,RUNX1 saja,470,0.52699011168829735
+pooled-4,RUNX1 saja,484,0.52100158769183924
+pooled-4,RUNX1 saja,488,0.51501306369538113
+pooled-4,RUNX1 saja,489.36976040600001,0.50902453969892347
+pooled-4,RUNX1 saja,496,0.50902453969892347
+pooled-4,RUNX1 saja,534,0.50296472375012713
+pooled-4,RUNX1 saja,536,0.49690490780133034
+pooled-4,RUNX1 saja,541,0.4847852759037366
+pooled-4,RUNX1 saja,555,0.47872545995494009
+pooled-4,RUNX1 saja,577.43630215719998,0.46660582805734679
+pooled-4,RUNX1 saja,579,0.46054601210854995
+pooled-4,RUNX1 saja,581,0.45448619615975311
+pooled-4,RUNX1 saja,605,0.45448619615975311
+pooled-4,RUNX1 saja,610,0.44834449080624261
+pooled-4,RUNX1 saja,616,0.44220278545273256
+pooled-4,RUNX1 saja,639,0.4360610800992224
+pooled-4,RUNX1 saja,656,0.42991937474571235
+pooled-4,RUNX1 saja,666,0.42377766939220213
+pooled-4,RUNX1 saja,668,0.41763596403869196
+pooled-4,RUNX1 saja,669,0.41149425868518152
+pooled-4,RUNX1 saja,671.50738077680001,0.40535255333167136
+pooled-4,RUNX1 saja,684,0.3992108479781612
+pooled-4,RUNX1 saja,699.52855323519998,0.3992108479781612
+pooled-4,RUNX1 saja,701,0.39287416785152379
+pooled-4,RUNX1 saja,753,0.38653748772488633
+pooled-4,RUNX1 saja,758,0.3802008075982487
+pooled-4,RUNX1 saja,765,0.37386412747161141
+pooled-4,RUNX1 saja,772,0.36752744734497378
+pooled-4,RUNX1 saja,801,0.36119076721833643
+pooled-4,RUNX1 saja,809,0.35485408709169902
+pooled-4,RUNX1 saja,815,0.3485174069650615
+pooled-4,RUNX1 saja,876,0.34218072683842399
+pooled-4,RUNX1 saja,882.66692969999997,0.34218072683842399
+pooled-4,RUNX1 saja,893,0.33572448670939709
+pooled-4,RUNX1 saja,895,0.32926824658037018
+pooled-4,RUNX1 saja,922,0.32281200645134328
+pooled-4,RUNX1 saja,944,0.31635576632231643
+pooled-4,RUNX1 saja,965,0.30989952619328964
+pooled-4,RUNX1 saja,1021,0.30989952619328964
+pooled-4,RUNX1 saja,1031,0.30989952619328964
+pooled-4,RUNX1 saja,1064,0.30989952619328964
+pooled-4,RUNX1 saja,1092,0.30301287005566102
+pooled-4,RUNX1 saja,1130,0.30301287005566102
+pooled-4,RUNX1 saja,1177,0.29596605912413404
+pooled-4,RUNX1 saja,1184,0.28891924819260706
+pooled-4,RUNX1 saja,1237,0.27482562632955299
+pooled-4,RUNX1 saja,1256,0.27482562632955299
+pooled-4,RUNX1 saja,1284,0.27482562632955299
+pooled-4,RUNX1 saja,1314,0.27482562632955299
+pooled-4,RUNX1 saja,1352,0.26719158115373204
+pooled-4,RUNX1 saja,1428,0.26719158115373204
+pooled-4,RUNX1 saja,1430,0.26719158115373204
+pooled-4,RUNX1 saja,1496,0.26719158115373204
+pooled-4,RUNX1 saja,1512,0.26719158115373204
+pooled-4,RUNX1 saja,1515,0.26719158115373204
+pooled-4,RUNX1 saja,1532,0.25828519511527431
+pooled-4,RUNX1 saja,1541,0.25828519511527431
+pooled-4,RUNX1 saja,1558,0.25828519511527431
+pooled-4,RUNX1 saja,1582,0.25828519511527431
+pooled-4,RUNX1 saja,1593,0.25828519511527431
+pooled-4,RUNX1 saja,1658,0.25828519511527431
+pooled-4,RUNX1 saja,1762,0.25828519511527431
+pooled-4,RUNX1 saja,1789,0.25828519511527431
+pooled-4,RUNX1 saja,1796,0.25828519511527431
+pooled-4,RUNX1 saja,1800,0.24598590010978502
+pooled-4,RUNX1 saja,1805,0.24598590010978502
+pooled-4,RUNX1 saja,1826,0.24598590010978502
+pooled-4,RUNX1 saja,1832,0.24598590010978502
+pooled-4,RUNX1 saja,1914,0.24598590010978502
+pooled-4,RUNX1 saja,1968,0.23061178135292348
+pooled-4,RUNX1 saja,1996,0.23061178135292348
+pooled-4,RUNX1 saja,2084,0.23061178135292348
+pooled-4,RUNX1 saja,2115,0.23061178135292348
+pooled-4,RUNX1 saja,2175,0.23061178135292348
+pooled-4,RUNX1 saja,2180,0.23061178135292348
+pooled-4,RUNX1 saja,2415,0.23061178135292348
+pooled-4,RUNX1 saja,2485,0.23061178135292348
+pooled-4,RUNX1 saja,2555,0.23061178135292348
+pooled-4,RUNX1 saja,2738,0.23061178135292348
+pooled-4,RUNX1 saja,2823,0.23061178135292348
+pooled-4,RUNX1 saja,3289,0.23061178135292348
+pooled-4,RUNX1 saja,3356,0.23061178135292348
+pooled-4,RUNX1 saja,3547,0.1537411875686156
+pooled-4,RUNX1 saja,4411,0.1537411875686156
+pooled-4,RUNX1 saja,4866,0.1537411875686156
+pooled-4,ASXL1 saja,0,1
+pooled-4,ASXL1 saja,0,1
+pooled-4,ASXL1 saja,7,0.98734177215189867
+pooled-4,ASXL1 saja,8,0.97468354430379767
+pooled-4,ASXL1 saja,15,0.96202531645569622
+pooled-4,ASXL1 saja,34,0.94936708860759467
+pooled-4,ASXL1 saja,45,0.93670886075949411
+pooled-4,ASXL1 saja,47,0.93670886075949411
+pooled-4,ASXL1 saja,63,0.92387723252991216
+pooled-4,ASXL1 saja,64,0.91104560430032999
+pooled-4,ASXL1 saja,71,0.89821397607074827
+pooled-4,ASXL1 saja,79,0.8853823478411661
+pooled-4,ASXL1 saja,100,0.8853823478411661
+pooled-4,ASXL1 saja,102,0.87236201919644252
+pooled-4,ASXL1 saja,116,0.85934169055171949
+pooled-4,ASXL1 saja,122,0.85934169055171949
+pooled-4,ASXL1 saja,129,0.84612104915861608
+pooled-4,ASXL1 saja,146,0.83290040776551288
+pooled-4,ASXL1 saja,153,0.81967976637240969
+pooled-4,ASXL1 saja,162,0.80645912497930627
+pooled-4,ASXL1 saja,168,0.79323848358620264
+pooled-4,ASXL1 saja,169,0.78001784219309966
+pooled-4,ASXL1 saja,210,0.76679720079999591
+pooled-4,ASXL1 saja,212,0.76679720079999591
+pooled-4,ASXL1 saja,218,0.75334461832982069
+pooled-4,ASXL1 saja,237,0.73989203585964525
+pooled-4,ASXL1 saja,257,0.7264394533894698
+pooled-4,ASXL1 saja,273,0.71298687091929447
+pooled-4,ASXL1 saja,277,0.69953428844911913
+pooled-4,ASXL1 saja,289,0.68608170597894358
+pooled-4,ASXL1 saja,307,0.67262912350876813
+pooled-4,ASXL1 saja,317,0.6591765410385928
+pooled-4,ASXL1 saja,323,0.64572395856841769
+pooled-4,ASXL1 saja,329,0.63227137609824202
+pooled-4,ASXL1 saja,342,0.6188187936280668
+pooled-4,ASXL1 saja,351,0.60536621115789135
+pooled-4,ASXL1 saja,363,0.59191362868771591
+pooled-4,ASXL1 saja,366.27675323400001,0.57846104621754069
+pooled-4,ASXL1 saja,371,0.55155588127719002
+pooled-4,ASXL1 saja,376,0.53810329880701457
+pooled-4,ASXL1 saja,386,0.5111981338666638
+pooled-4,ASXL1 saja,396,0.49774555139648846
+pooled-4,ASXL1 saja,407,0.48429296892631307
+pooled-4,ASXL1 saja,450,0.47084038645613768
+pooled-4,ASXL1 saja,480,0.45738780398596246
+pooled-4,ASXL1 saja,489,0.44393522151578702
+pooled-4,ASXL1 saja,556,0.43048263904561168
+pooled-4,ASXL1 saja,577.43630215719998,0.41703005657543629
+pooled-4,ASXL1 saja,604,0.40357747410526096
+pooled-4,ASXL1 saja,675,0.39012489163508562
+pooled-4,ASXL1 saja,716,0.37667230916491018
+pooled-4,ASXL1 saja,732,0.36321972669473485
+pooled-4,ASXL1 saja,863,0.34976714422455951
+pooled-4,ASXL1 saja,1016,0.34976714422455951
+pooled-4,ASXL1 saja,1073,0.34976714422455951
+pooled-4,ASXL1 saja,1156,0.34976714422455951
+pooled-4,ASXL1 saja,1202,0.34976714422455951
+pooled-4,ASXL1 saja,1209,0.33386863766889763
+pooled-4,ASXL1 saja,1216.9194857952,0.33386863766889763
+pooled-4,ASXL1 saja,1225,0.33386863766889763
+pooled-4,ASXL1 saja,1239,0.3162966041073767
+pooled-4,ASXL1 saja,1268,0.29872457054585588
+pooled-4,ASXL1 saja,1319,0.29872457054585588
+pooled-4,ASXL1 saja,1408,0.29872457054585588
+pooled-4,ASXL1 saja,1442,0.29872457054585588
+pooled-4,ASXL1 saja,1496,0.29872457054585588
+pooled-4,ASXL1 saja,1501,0.29872457054585588
+pooled-4,ASXL1 saja,1563,0.29872457054585588
+pooled-4,ASXL1 saja,1758,0.29872457054585588
+pooled-4,ASXL1 saja,2026,0.29872457054585588
+pooled-4,ASXL1 saja,2135,0.29872457054585588
+pooled-4,ASXL1 saja,2281,0.29872457054585588
+pooled-4,ASXL1 saja,2426,0.29872457054585588
+pooled-4,ASXL1 saja,3265,0.29872457054585588
+pooled-4,ASXL1 saja,3296,0.29872457054585588
+pooled-4,ASXL1 saja,3787,0.22404342790939194
+pooled-4,ASXL1 saja,4076,0.14936228527292791
+pooled-4,ASXL1 saja,4566,0.14936228527292791
+pooled-4,ASXL1 saja,4885,0.14936228527292791
+pooled-4,Double-mutant,0,1
+pooled-4,Double-mutant,0,1
+pooled-4,Double-mutant,27,0.97674418604651181
+pooled-4,Double-mutant,31,0.9534883720930234
+pooled-4,Double-mutant,42,0.90697674418604646
+pooled-4,Double-mutant,54,0.88372093023255804
+pooled-4,Double-mutant,57,0.86046511627906974
+pooled-4,Double-mutant,58,0.83720930232558133
+pooled-4,Double-mutant,75,0.81395348837209291
+pooled-4,Double-mutant,80,0.79001367989056059
+pooled-4,Double-mutant,90.068054060960009,0.7660738714090285
+pooled-4,Double-mutant,99,0.7421340629274964
+pooled-4,Double-mutant,131,0.7181942544459643
+pooled-4,Double-mutant,135,0.6942544459644322
+pooled-4,Double-mutant,155,0.67031463748289988
+pooled-4,Double-mutant,173,0.64637482900136778
+pooled-4,Double-mutant,177,0.64637482900136778
+pooled-4,Double-mutant,181.13686424636001,0.62151425865516119
+pooled-4,Double-mutant,226,0.59665368830895493
+pooled-4,Double-mutant,249,0.57179311796274834
+pooled-4,Double-mutant,299,0.54693254761654209
+pooled-4,Double-mutant,302,0.5220719772703355
+pooled-4,Double-mutant,379,0.49721140692412896
+pooled-4,Double-mutant,380,0.44749026623171606
+pooled-4,Double-mutant,486,0.42262969588550975
+pooled-4,Double-mutant,512,0.39776912553930321
+pooled-4,Double-mutant,518,0.37290855519309679
+pooled-4,Double-mutant,607,0.34804798484689026
+pooled-4,Double-mutant,621,0.32318741450068389
+pooled-4,Double-mutant,634,0.29832684415447747
+pooled-4,Double-mutant,702,0.27346627380827099
+pooled-4,Double-mutant,799,0.24860570346206456
+pooled-4,Double-mutant,822.62156040720004,0.22374513311585811
+pooled-4,Double-mutant,857,0.19888456276965158
+pooled-4,Double-mutant,1358,0.19888456276965158
+pooled-4,Double-mutant,1386,0.19888456276965158
+pooled-4,Double-mutant,1444,0.16573713564137632
+pooled-4,Double-mutant,1539,0.16573713564137632
+pooled-4,Double-mutant,1763,0.16573713564137632
+pooled-4,Double-mutant,1771,0.11049142376091754
+pooled-4,Double-mutant,1885,0.11049142376091754
+pooled-4,Double-mutant,2340,0
+pooled-4,Either-gene,0,1
+pooled-4,Either-gene,0,1
+pooled-4,Either-gene,2,0.98639455782312935
+pooled-4,Either-gene,5,0.98299319727891188
+pooled-4,Either-gene,7,0.97959183673469419
+pooled-4,Either-gene,8,0.97619047619047661
+pooled-4,Either-gene,15,0.97278911564625847
+pooled-4,Either-gene,17,0.96938775510204123
+pooled-4,Either-gene,20,0.96598639455782354
+pooled-4,Either-gene,26,0.95578231292516991
+pooled-4,Either-gene,27,0.95238095238095222
+pooled-4,Either-gene,31,0.94557823129251706
+pooled-4,Either-gene,32,0.94217687074829948
+pooled-4,Either-gene,34,0.93877551020408145
+pooled-4,Either-gene,36,0.93537414965986443
+pooled-4,Either-gene,37,0.93197278911564663
+pooled-4,Either-gene,41,0.92857142857142871
+pooled-4,Either-gene,42,0.92174369747899165
+pooled-4,Either-gene,45,0.91832983193277284
+pooled-4,Either-gene,47,0.91832983193277284
+pooled-4,Either-gene,48,0.91490322808227775
+pooled-4,Either-gene,54,0.91147662423178222
+pooled-4,Either-gene,57,0.90805002038128657
+pooled-4,Either-gene,58,0.90462341653079115
+pooled-4,Either-gene,59,0.90119681268029606
+pooled-4,Either-gene,59.044613198800008,0.90119681268029606
+pooled-4,Either-gene,61.046125508560003,0.89431744769800381
+pooled-4,Either-gene,63,0.89087776520685746
+pooled-4,Either-gene,64,0.88743808271571156
+pooled-4,Either-gene,68,0.88399840022456566
+pooled-4,Either-gene,70,0.88055871773341909
+pooled-4,Either-gene,71,0.87367935275112696
+pooled-4,Either-gene,75,0.87023967025998084
+pooled-4,Either-gene,79,0.86678633823513929
+pooled-4,Either-gene,80,0.86333300621029807
+pooled-4,Either-gene,82,0.85987967418545708
+pooled-4,Either-gene,85,0.85642634216061631
+pooled-4,Either-gene,87,0.85297301013577509
+pooled-4,Either-gene,90.068054060960009,0.84951967811093332
+pooled-4,Either-gene,91,0.84606634608609288
+pooled-4,Either-gene,99,0.83915968203640989
+pooled-4,Either-gene,100,0.83915968203640989
+pooled-4,Either-gene,102,0.83569208004452344
+pooled-4,Either-gene,104,0.82875687606075199
+pooled-4,Either-gene,116,0.82528927406886587
+pooled-4,Either-gene,118,0.82182167207697987
+pooled-4,Either-gene,122,0.82182167207697987
+pooled-4,Either-gene,122.09225104756001,0.81833937685631442
+pooled-4,Either-gene,129,0.81485708163564941
+pooled-4,Either-gene,131,0.81137478641498373
+pooled-4,Either-gene,135,0.80789249119431883
+pooled-4,Either-gene,146,0.80441019597365349
+pooled-4,Either-gene,153,0.8009279007529887
+pooled-4,Either-gene,155,0.79744560553232369
+pooled-4,Either-gene,160,0.79396331031165845
+pooled-4,Either-gene,162,0.79048101509099322
+pooled-4,Either-gene,163,0.78699871987032821
+pooled-4,Either-gene,168,0.78351642464966276
+pooled-4,Either-gene,169,0.7800341294289973
+pooled-4,Either-gene,170,0.77655183420833251
+pooled-4,Either-gene,173,0.76958724376700183
+pooled-4,Either-gene,177,0.76610494854633726
+pooled-4,Either-gene,180,0.76260675243425324
+pooled-4,Either-gene,181.13686424636001,0.75910855632216978
+pooled-4,Either-gene,192,0.75910855632216978
+pooled-4,Either-gene,197,0.7555941648577148
+pooled-4,Either-gene,206,0.75207977339326038
+pooled-4,Either-gene,210,0.74505099046435153
+pooled-4,Either-gene,211,0.74153659899989721
+pooled-4,Either-gene,212,0.74153659899989721
+pooled-4,Either-gene,218,0.73800547233799307
+pooled-4,Either-gene,220,0.73447434567608871
+pooled-4,Either-gene,223,0.73094321901418435
+pooled-4,Either-gene,224,0.72741209235228044
+pooled-4,Either-gene,225,0.72388096569037619
+pooled-4,Either-gene,226,0.72034983902847149
+pooled-4,Either-gene,237,0.71681871236656736
+pooled-4,Either-gene,238,0.71328758570466344
+pooled-4,Either-gene,245,0.70622533238085439
+pooled-4,Either-gene,247,0.70269420571895025
+pooled-4,Either-gene,249,0.69916307905704611
+pooled-4,Either-gene,252,0.69563195239514186
+pooled-4,Either-gene,257,0.69210082573323728
+pooled-4,Either-gene,267,0.68856969907133325
+pooled-4,Either-gene,269,0.68503857240942911
+pooled-4,Either-gene,273,0.68150744574752475
+pooled-4,Either-gene,274.20718677196004,0.67797631908562039
+pooled-4,Either-gene,277,0.67444519242371614
+pooled-4,Either-gene,283,0.6709140657618119
+pooled-4,Either-gene,289,0.66738293909990776
+pooled-4,Either-gene,290,0.6638518124380034
+pooled-4,Either-gene,297,0.66032068577609926
+pooled-4,Either-gene,299,0.65678955911419512
+pooled-4,Either-gene,302,0.65325843245229032
+pooled-4,Either-gene,305,0.6497273057903864
+pooled-4,Either-gene,305.23062754279999,0.64619617912848226
+pooled-4,Either-gene,307,0.64266505246657757
+pooled-4,Either-gene,317,0.63913392580467365
+pooled-4,Either-gene,320,0.63560279914276918
+pooled-4,Either-gene,323,0.63207167248086482
+pooled-4,Either-gene,324,0.63207167248086482
+pooled-4,Either-gene,329,0.62852070802872506
+pooled-4,Either-gene,332,0.6249697435765853
+pooled-4,Either-gene,335.25331218920002,0.6214187791244461
+pooled-4,Either-gene,342,0.61431685022016669
+pooled-4,Either-gene,351,0.6107658857680266
+pooled-4,Either-gene,363,0.60366395686374763
+pooled-4,Either-gene,366.27675323400001,0.60011299241160776
+pooled-4,Either-gene,367,0.59656202795946789
+pooled-4,Either-gene,371,0.58946009905518892
+pooled-4,Either-gene,372,0.58590913460304872
+pooled-4,Either-gene,376,0.5823581701509094
+pooled-4,Either-gene,379,0.57880720569876953
+pooled-4,Either-gene,380,0.57170527679449024
+pooled-4,Either-gene,381,0.56815431234235036
+pooled-4,Either-gene,384,0.56460334789021083
+pooled-4,Either-gene,386,0.55395045453379177
+pooled-4,Either-gene,391,0.55039949008165212
+pooled-4,Either-gene,393,0.54684852562951258
+pooled-4,Either-gene,396,0.5432975611773726
+pooled-4,Either-gene,407,0.53264466782095343
+pooled-4,Either-gene,412,0.52909370336881389
+pooled-4,Either-gene,414,0.52554273891667402
+pooled-4,Either-gene,415,0.52199177446453437
+pooled-4,Either-gene,420,0.51844081001239473
+pooled-4,Either-gene,432,0.51488984556025508
+pooled-4,Either-gene,434,0.51133888110811554
+pooled-4,Either-gene,450,0.50778791665597556
+pooled-4,Either-gene,459,0.50423695220383613
+pooled-4,Either-gene,470,0.50068598775169648
+pooled-4,Either-gene,480,0.49713502329955644
+pooled-4,Either-gene,484,0.49358405884741685
+pooled-4,Either-gene,486,0.49003309439527748
+pooled-4,Either-gene,488,0.48648212994313766
+pooled-4,Either-gene,489,0.48293116549099807
+pooled-4,Either-gene,489.36976040600001,0.47938020103885831
+pooled-4,Either-gene,496,0.47938020103885831
+pooled-4,Either-gene,512,0.47580273685200125
+pooled-4,Either-gene,518,0.47222527266514402
+pooled-4,Either-gene,534,0.4686478084782868
+pooled-4,Either-gene,536,0.46507034429142974
+pooled-4,Either-gene,541,0.4579154159177154
+pooled-4,Either-gene,555,0.45433795173085834
+pooled-4,Either-gene,556,0.45076048754400122
+pooled-4,Either-gene,577.43630215719998,0.44002809498342954
+pooled-4,Either-gene,579,0.4364506307965727
+pooled-4,Either-gene,581,0.43287316660971559
+pooled-4,Either-gene,604,0.42929570242285825
+pooled-4,Either-gene,605,0.42929570242285825
+pooled-4,Either-gene,607,0.42568817551174182
+pooled-4,Either-gene,610,0.42208064860062527
+pooled-4,Either-gene,616,0.41847312168950868
+pooled-4,Either-gene,621,0.41486559477839235
+pooled-4,Either-gene,634,0.41125806786727592
+pooled-4,Either-gene,639,0.40765054095615949
+pooled-4,Either-gene,656,0.40404301404504278
+pooled-4,Either-gene,666,0.4004354871339264
+pooled-4,Either-gene,668,0.39682796022281014
+pooled-4,Either-gene,669,0.39322043331169348
+pooled-4,Either-gene,671.50738077680001,0.38961290640057722
+pooled-4,Either-gene,675,0.38600537948946051
+pooled-4,Either-gene,684,0.38239785257834413
+pooled-4,Either-gene,699.52855323519998,0.38239785257834413
+pooled-4,Either-gene,701,0.3787209501497063
+pooled-4,Either-gene,702,0.3750440477210682
+pooled-4,Either-gene,716,0.37136714529243048
+pooled-4,Either-gene,732,0.36769024286379265
+pooled-4,Either-gene,753,0.36401334043515454
+pooled-4,Either-gene,758,0.36033643800651677
+pooled-4,Either-gene,765,0.35665953557787872
+pooled-4,Either-gene,772,0.35298263314924072
+pooled-4,Either-gene,799,0.34930573072060284
+pooled-4,Either-gene,801,0.3456288282919649
+pooled-4,Either-gene,809,0.34195192586332712
+pooled-4,Either-gene,815,0.33827502343468913
+pooled-4,Either-gene,822.62156040720004,0.33459812100605107
+pooled-4,Either-gene,857,0.33092121857741325
+pooled-4,Either-gene,863,0.32724431614877525
+pooled-4,Either-gene,876,0.32356741372013753
+pooled-4,Either-gene,882.66692969999997,0.32356741372013753
+pooled-4,Either-gene,893,0.3198482480451933
+pooled-4,Either-gene,895,0.31612908237024939
+pooled-4,Either-gene,922,0.3124099166953051
+pooled-4,Either-gene,944,0.3086907510203612
+pooled-4,Either-gene,965,0.30497158534541707
+pooled-4,Either-gene,1016,0.30497158534541707
+pooled-4,Either-gene,1021,0.30497158534541707
+pooled-4,Either-gene,1031,0.30497158534541707
+pooled-4,Either-gene,1064,0.30497158534541707
+pooled-4,Either-gene,1073,0.30497158534541707
+pooled-4,Either-gene,1092,0.30101091540586611
+pooled-4,Either-gene,1130,0.30101091540586611
+pooled-4,Either-gene,1156,0.30101091540586611
+pooled-4,Either-gene,1177,0.29694320033281368
+pooled-4,Either-gene,1184,0.29287548525976148
+pooled-4,Either-gene,1202,0.29287548525976148
+pooled-4,Either-gene,1209,0.28875047842511703
+pooled-4,Either-gene,1216.9194857952,0.28875047842511703
+pooled-4,Either-gene,1225,0.28875047842511703
+pooled-4,Either-gene,1237,0.28025781729496635
+pooled-4,Either-gene,1239,0.27601148672989112
+pooled-4,Either-gene,1256,0.27601148672989112
+pooled-4,Either-gene,1268,0.27169880724973666
+pooled-4,Either-gene,1284,0.27169880724973666
+pooled-4,Either-gene,1314,0.27169880724973666
+pooled-4,Either-gene,1319,0.27169880724973666
+pooled-4,Either-gene,1352,0.2671704937955745
+pooled-4,Either-gene,1358,0.2671704937955745
+pooled-4,Either-gene,1386,0.2671704937955745
+pooled-4,Either-gene,1408,0.2671704937955745
+pooled-4,Either-gene,1428,0.2671704937955745
+pooled-4,Either-gene,1430,0.2671704937955745
+pooled-4,Either-gene,1442,0.2671704937955745
+pooled-4,Either-gene,1444,0.26212954108245046
+pooled-4,Either-gene,1496,0.26212954108245046
+pooled-4,Either-gene,1501,0.26212954108245046
+pooled-4,Either-gene,1512,0.26212954108245046
+pooled-4,Either-gene,1515,0.26212954108245046
+pooled-4,Either-gene,1532,0.25655231680410051
+pooled-4,Either-gene,1539,0.25655231680410051
+pooled-4,Either-gene,1541,0.25655231680410051
+pooled-4,Either-gene,1558,0.25655231680410051
+pooled-4,Either-gene,1563,0.25655231680410051
+pooled-4,Either-gene,1582,0.25655231680410051
+pooled-4,Either-gene,1593,0.25655231680410051
+pooled-4,Either-gene,1658,0.25655231680410051
+pooled-4,Either-gene,1758,0.25655231680410051
+pooled-4,Either-gene,1762,0.25655231680410051
+pooled-4,Either-gene,1763,0.25655231680410051
+pooled-4,Either-gene,1771,0.24942586355954216
+pooled-4,Either-gene,1789,0.24942586355954216
+pooled-4,Either-gene,1796,0.24942586355954216
+pooled-4,Either-gene,1800,0.24186750405773785
+pooled-4,Either-gene,1805,0.24186750405773785
+pooled-4,Either-gene,1826,0.24186750405773785
+pooled-4,Either-gene,1832,0.24186750405773785
+pooled-4,Either-gene,1885,0.24186750405773785
+pooled-4,Either-gene,1914,0.24186750405773785
+pooled-4,Either-gene,1968,0.23290944835189573
+pooled-4,Either-gene,1996,0.23290944835189573
+pooled-4,Either-gene,2026,0.23290944835189573
+pooled-4,Either-gene,2084,0.23290944835189573
+pooled-4,Either-gene,2115,0.23290944835189573
+pooled-4,Either-gene,2135,0.23290944835189573
+pooled-4,Either-gene,2175,0.23290944835189573
+pooled-4,Either-gene,2180,0.23290944835189573
+pooled-4,Either-gene,2281,0.23290944835189573
+pooled-4,Either-gene,2340,0.21997003455456823
+pooled-4,Either-gene,2415,0.21997003455456823
+pooled-4,Either-gene,2426,0.21997003455456823
+pooled-4,Either-gene,2485,0.21997003455456823
+pooled-4,Either-gene,2555,0.21997003455456823
+pooled-4,Either-gene,2738,0.21997003455456823
+pooled-4,Either-gene,2823,0.21997003455456823
+pooled-4,Either-gene,3265,0.21997003455456823
+pooled-4,Either-gene,3289,0.21997003455456823
+pooled-4,Either-gene,3296,0.21997003455456823
+pooled-4,Either-gene,3356,0.21997003455456823
+pooled-4,Either-gene,3547,0.18854574390391562
+pooled-4,Either-gene,3787,0.15712145325326302
+pooled-4,Either-gene,4076,0.12569716260261043
+pooled-4,Either-gene,4411,0.12569716260261043
+pooled-4,Either-gene,4566,0.12569716260261043
+pooled-4,Either-gene,4866,0.12569716260261043
+pooled-4,Either-gene,4885,0.12569716260261043
+pooled-4,Tidak ada keduanya,0,1
+pooled-4,Tidak ada keduanya,0,1
+pooled-4,Tidak ada keduanya,1,0.99719101123595522
+pooled-4,Tidak ada keduanya,2,0.99662921348314581
+pooled-4,Tidak ada keduanya,3,0.99438202247190988
+pooled-4,Tidak ada keduanya,4,0.99101123595505625
+pooled-4,Tidak ada keduanya,5,0.98932584269662882
+pooled-4,Tidak ada keduanya,6,0.98876404494381986
+pooled-4,Tidak ada keduanya,7,0.98764044943820195
+pooled-4,Tidak ada keduanya,8,0.98651685393258448
+pooled-4,Tidak ada keduanya,9,0.98595505617977486
+pooled-4,Tidak ada keduanya,10,0.98426966292134865
+pooled-4,Tidak ada keduanya,13,0.98370786516853936
+pooled-4,Tidak ada keduanya,14,0.98145939004815419
+pooled-4,Tidak ada keduanya,15,0.97977303370786539
+pooled-4,Tidak ada keduanya,16,0.97583820224719175
+pooled-4,Tidak ada keduanya,17,0.97471396468699845
+pooled-4,Tidak ada keduanya,18,0.97415184590690218
+pooled-4,Tidak ada keduanya,19,0.97190337078651756
+pooled-4,Tidak ada keduanya,20,0.97134092670620131
+pooled-4,Tidak ada keduanya,21,0.96796626222430393
+pooled-4,Tidak ada keduanya,22,0.96458963572817302
+pooled-4,Tidak ada keduanya,23,0.96233855139741831
+pooled-4,Tidak ada keduanya,24,0.95839684872931952
+pooled-4,Tidak ada keduanya,25,0.9561444472046905
+pooled-4,Tidak ada keduanya,26,0.95332894529890566
+pooled-4,Tidak ada keduanya,27,0.95220274453659104
+pooled-4,Tidak ada keduanya,28,0.95051344339312061
+pooled-4,Tidak ada keduanya,28.021172367080002,0.94995000922394879
+pooled-4,Tidak ada keduanya,29,0.94769493501807622
+pooled-4,Tidak ada keduanya,30,0.94769493501807622
+pooled-4,Tidak ada keduanya,30.022684676840001,0.94600161470535782
+pooled-4,Tidak ada keduanya,31,0.94487206053854511
+pooled-4,Tidak ada keduanya,31.023440831720002,0.9403511415886
+pooled-4,Tidak ada keduanya,32,0.93865477753281734
+pooled-4,Tidak ada keduanya,33,0.93639295879177453
+pooled-4,Tidak ada keduanya,34,0.93582682036445175
+pooled-4,Tidak ada keduanya,35,0.93526033923832375
+pooled-4,Tidak ada keduanya,36,0.93355780221301099
+pooled-4,Tidak ada keduanya,37,0.93355780221301099
+pooled-4,Tidak ada keduanya,38,0.93185319271414357
+pooled-4,Tidak ada keduanya,39,0.93128498954785499
+pooled-4,Tidak ada keduanya,40,0.92901217688269855
+pooled-4,Tidak ada keduanya,41,0.92844397371640952
+pooled-4,Tidak ada keduanya,42,0.92787577055012016
+pooled-4,Tidak ada keduanya,43,0.92673936421754166
+pooled-4,Tidak ada keduanya,44,0.92617116105125297
+pooled-4,Tidak ada keduanya,45,0.92503475471867436
+pooled-4,Tidak ada keduanya,46,0.92389764991877421
+pooled-4,Tidak ada keduanya,48,0.92389764991877421
+pooled-4,Tidak ada keduanya,49,0.92162203994360459
+pooled-4,Tidak ada keduanya,50,0.92105313744981265
+pooled-4,Tidak ada keduanya,51,0.92048423495601972
+pooled-4,Tidak ada keduanya,52,0.92048423495601972
+pooled-4,Tidak ada keduanya,54,0.91820721767721736
+pooled-4,Tidak ada keduanya,55,0.91763796335751624
+pooled-4,Tidak ada keduanya,57,0.91706870903781545
+pooled-4,Tidak ada keduanya,58,0.91649945471811534
+pooled-4,Tidak ada keduanya,59.044613198800008,0.91649945471811534
+pooled-4,Tidak ada keduanya,60,0.91592984660455523
+pooled-4,Tidak ada keduanya,61,0.91479063037743491
+pooled-4,Tidak ada keduanya,61.046125508560003,0.91422102226387492
+pooled-4,Tidak ada keduanya,62.04688169388001,0.91365105903303645
+pooled-4,Tidak ada keduanya,63,0.91251113257136096
+pooled-4,Tidak ada keduanya,64,0.91137120610968547
+pooled-4,Tidak ada keduanya,65,0.90966131641717241
+pooled-4,Tidak ada keduanya,67,0.90909135318633416
+pooled-4,Tidak ada keduanya,68,0.90795142672465878
+pooled-4,Tidak ada keduanya,70,0.90681078422877359
+pooled-4,Tidak ada keduanya,71,0.90509982048494586
+pooled-4,Tidak ada keduanya,73,0.90395845879454906
+pooled-4,Tidak ada keduanya,76,0.90281709710415137
+pooled-4,Tidak ada keduanya,77,0.90224641625895352
+pooled-4,Tidak ada keduanya,78,0.9016757354137549
+pooled-4,Tidak ada keduanya,80,0.89996369287815892
+pooled-4,Tidak ada keduanya,81,0.89882233118776178
+pooled-4,Tidak ada keduanya,82,0.89882233118776178
+pooled-4,Tidak ada keduanya,83,0.89882233118776178
+pooled-4,Tidak ada keduanya,88,0.89825092474708323
+pooled-4,Tidak ada keduanya,89,0.89767951830640447
+pooled-4,Tidak ada keduanya,89.06729790608,0.89710811186572548
+pooled-4,Tidak ada keduanya,90,0.89653670542504649
+pooled-4,Tidak ada keduanya,90.068054060960009,0.89653670542504649
+pooled-4,Tidak ada keduanya,91,0.895964934566995
+pooled-4,Tidak ada keduanya,92.069566370719997,0.89539316370894306
+pooled-4,Tidak ada keduanya,94,0.89367785113478848
+pooled-4,Tidak ada keduanya,95,0.89310608027673677
+pooled-4,Tidak ada keduanya,97,0.89196180599066777
+pooled-4,Tidak ada keduanya,98,0.89024539456156426
+pooled-4,Tidak ada keduanya,99,0.89024539456156426
+pooled-4,Tidak ada keduanya,100,0.88967288948467582
+pooled-4,Tidak ada keduanya,101,0.88910038440778716
+pooled-4,Tidak ada keduanya,104,0.88852787933089916
+pooled-4,Tidak ada keduanya,105,0.88795463553778209
+pooled-4,Tidak ada keduanya,106,0.88738139174466568
+pooled-4,Tidak ada keduanya,109,0.88623490415843165
+pooled-4,Tidak ada keduanya,110,0.88566166036531502
+pooled-4,Tidak ada keduanya,111,0.88508841657219894
+pooled-4,Tidak ada keduanya,112,0.88394192898596502
+pooled-4,Tidak ada keduanya,113,0.88336868519284817
+pooled-4,Tidak ada keduanya,114,0.88164895381349795
+pooled-4,Tidak ada keduanya,115,0.88107571002038187
+pooled-4,Tidak ada keduanya,116,0.88050246622726513
+pooled-4,Tidak ada keduanya,117,0.87935523174358177
+pooled-4,Tidak ada keduanya,118,0.87820799725989807
+pooled-4,Tidak ada keduanya,119,0.87763438001805594
+pooled-4,Tidak ada keduanya,120,0.87706038761778293
+pooled-4,Tidak ada keduanya,122,0.87648639521750937
+pooled-4,Tidak ada keduanya,122.09225104756001,0.87591202667542745
+pooled-4,Tidak ada keduanya,123.09300720243999,0.87533765813334519
+pooled-4,Tidak ada keduanya,125,0.87304018396501615
+pooled-4,Tidak ada keduanya,127,0.87189144688085107
+pooled-4,Tidak ada keduanya,128,0.86959397271252215
+pooled-4,Tidak ada keduanya,131,0.86901960417044
+pooled-4,Tidak ada keduanya,133,0.86844523562835751
+pooled-4,Tidak ada keduanya,134,0.86729649854419355
+pooled-4,Tidak ada keduanya,135,0.86557339291794688
+pooled-4,Tidak ada keduanya,136,0.86385028729170021
+pooled-4,Tidak ada keduanya,137,0.86270155020753525
+pooled-4,Tidak ada keduanya,138,0.86212718166545299
+pooled-4,Tidak ada keduanya,139,0.86155281312337095
+pooled-4,Tidak ada keduanya,140,0.85982970749712451
+pooled-4,Tidak ada keduanya,141,0.85868097041295943
+pooled-4,Tidak ada keduanya,142,0.85753223332879513
+pooled-4,Tidak ada keduanya,143,0.85753223332879513
+pooled-4,Tidak ada keduanya,144,0.85695747982120207
+pooled-4,Tidak ada keduanya,145,0.85638272631360957
+pooled-4,Tidak ada keduanya,151,0.85580758680634683
+pooled-4,Tidak ada keduanya,151.11417956952002,0.85523244729908465
+pooled-4,Tidak ada keduanya,152,0.85465730779182247
+pooled-4,Tidak ada keduanya,153,0.85408216828456029
+pooled-4,Tidak ada keduanya,153.11569187928001,0.8523555870818289
+pooled-4,Tidak ada keduanya,154,0.85062783927017693
+pooled-4,Tidak ada keduanya,155,0.84890009145852419
+pooled-4,Tidak ada keduanya,157,0.8483241755213069
+pooled-4,Tidak ada keduanya,158,0.84717156115239234
+pooled-4,Tidak ada keduanya,159,0.84659525396793489
+pooled-4,Tidak ada keduanya,161,0.84601894678347733
+pooled-4,Tidak ada keduanya,162,0.84486633241456266
+pooled-4,Tidak ada keduanya,164,0.84428963184636174
+pooled-4,Tidak ada keduanya,165,0.84371293127816094
+pooled-4,Tidak ada keduanya,166,0.84371293127816094
+pooled-4,Tidak ada keduanya,167,0.84140455116522528
+pooled-4,Tidak ada keduanya,168,0.84082745613699095
+pooled-4,Tidak ada keduanya,169,0.83909617105228895
+pooled-4,Tidak ada keduanya,170,0.83794198099582073
+pooled-4,Tidak ada keduanya,171,0.83678779093935285
+pooled-4,Tidak ada keduanya,172,0.83621069591111863
+pooled-4,Tidak ada keduanya,175,0.83563360088288441
+pooled-4,Tidak ada keduanya,176,0.83505650585465074
+pooled-4,Tidak ada keduanya,177,0.83505650585465074
+pooled-4,Tidak ada keduanya,178,0.83447901172888683
+pooled-4,Tidak ada keduanya,179,0.83216903522583063
+pooled-4,Tidak ada keduanya,181,0.83101404697430292
+pooled-4,Tidak ada keduanya,182,0.82985825553205739
+pooled-4,Tidak ada keduanya,183,0.82928035981093517
+pooled-4,Tidak ada keduanya,184,0.82870246408981219
+pooled-4,Tidak ada keduanya,184.139132711,0.82696877692644422
+pooled-4,Tidak ada keduanya,186,0.82639088120532178
+pooled-4,Tidak ada keduanya,187,0.82581298548419924
+pooled-4,Tidak ada keduanya,192,0.82523508976307647
+pooled-4,Tidak ada keduanya,193,0.82465719404195414
+pooled-4,Tidak ada keduanya,195,0.82350140259970916
+pooled-4,Tidak ada keduanya,197,0.82292269465691237
+pooled-4,Tidak ada keduanya,198,0.82118657082852242
+pooled-4,Tidak ada keduanya,199,0.82002915494292916
+pooled-4,Tidak ada keduanya,200,0.81945044700013225
+pooled-4,Tidak ada keduanya,201,0.81771432317174242
+pooled-4,Tidak ada keduanya,202,0.81713520537912832
+pooled-4,Tidak ada keduanya,203,0.81655608758651366
+pooled-4,Tidak ada keduanya,206,0.81597696979389855
+pooled-4,Tidak ada keduanya,207,0.81539785200128412
+pooled-4,Tidak ada keduanya,208,0.81308138083082593
+pooled-4,Tidak ada keduanya,209,0.81134402745298217
+pooled-4,Tidak ada keduanya,210,0.81076490966036774
+pooled-4,Tidak ada keduanya,211,0.81018579186775375
+pooled-4,Tidak ada keduanya,212.16030510852002,0.80786600434629985
+pooled-4,Tidak ada keduanya,214,0.80670527732856057
+pooled-4,Tidak ada keduanya,214.16181741828001,0.80554371465422081
+pooled-4,Tidak ada keduanya,215,0.80438215197988205
+pooled-4,Tidak ada keduanya,215.16257357316002,0.80380095100301852
+pooled-4,Tidak ada keduanya,216,0.80321975002615453
+pooled-4,Tidak ada keduanya,217,0.80263854904929033
+pooled-4,Tidak ada keduanya,218,0.80089494611869805
+pooled-4,Tidak ada keduanya,220,0.8003137451418334
+pooled-4,Tidak ada keduanya,223,0.79973254416496964
+pooled-4,Tidak ada keduanya,224,0.79915134318810532
+pooled-4,Tidak ada keduanya,225,0.79915134318810532
+pooled-4,Tidak ada keduanya,226,0.79798809523586633
+pooled-4,Tidak ada keduanya,228,0.79624322330750819
+pooled-4,Tidak ada keduanya,229,0.79507997535526909
+pooled-4,Tidak ada keduanya,231,0.79449835137915015
+pooled-4,Tidak ada keduanya,233,0.79391672740303065
+pooled-4,Tidak ada keduanya,234,0.79333467701637161
+pooled-4,Tidak ada keduanya,235,0.79275262662971202
+pooled-4,Tidak ada keduanya,236,0.79217057624305298
+pooled-4,Tidak ada keduanya,237,0.79100647546973457
+pooled-4,Tidak ada keduanya,238,0.78926032430975734
+pooled-4,Tidak ada keduanya,239,0.78809622353643938
+pooled-4,Tidak ada keduanya,240,0.7863487817991085
+pooled-4,Tidak ada keduanya,242,0.78460134006177662
+pooled-4,Tidak ada keduanya,242.18298978536001,0.78401885948266659
+pooled-4,Tidak ada keduanya,243,0.783436378903556
+pooled-4,Tidak ada keduanya,243.18374594024002,0.7816889371662249
+pooled-4,Tidak ada keduanya,244,0.78110602222426662
+pooled-4,Tidak ada keduanya,245.18525825000003,0.7799401923403495
+pooled-4,Tidak ada keduanya,246,0.77935684141114914
+pooled-4,Tidak ada keduanya,247,0.77877349048194966
+pooled-4,Tidak ada keduanya,248,0.77819013955274929
+pooled-4,Tidak ada keduanya,249,0.77702343769434978
+pooled-4,Tidak ada keduanya,250,0.77527338490674991
+pooled-4,Tidak ada keduanya,251,0.77469003397754954
+pooled-4,Tidak ada keduanya,252,0.77293998118994978
+pooled-4,Tidak ada keduanya,254,0.77235663026074997
+pooled-4,Tidak ada keduanya,255,0.77177327933155015
+pooled-4,Tidak ada keduanya,256,0.77118992840234968
+pooled-4,Tidak ada keduanya,259,0.77060657747314987
+pooled-4,Tidak ada keduanya,260,0.77002322654394995
+pooled-4,Tidak ada keduanya,262,0.7688565246855501
+pooled-4,Tidak ada keduanya,263,0.7688565246855501
+pooled-4,Tidak ada keduanya,264,0.76710514308034394
+pooled-4,Tidak ada keduanya,265,0.76652134921194193
+pooled-4,Tidak ada keduanya,266,0.7659375553435398
+pooled-4,Tidak ada keduanya,269,0.76535376147513801
+pooled-4,Tidak ada keduanya,271,0.76360237986993185
+pooled-4,Tidak ada keduanya,272,0.76068341052792121
+pooled-4,Tidak ada keduanya,273,0.75834823505431292
+pooled-4,Tidak ada keduanya,273.20643061708,0.75718064731750878
+pooled-4,Tidak ada keduanya,274,0.75659640299087483
+pooled-4,Tidak ada keduanya,275.20794292684002,0.75601215866424076
+pooled-4,Tidak ada keduanya,276,0.75425942568433946
+pooled-4,Tidak ada keduanya,277,0.7519224483778042
+pooled-4,Tidak ada keduanya,278,0.75075395972453651
+pooled-4,Tidak ada keduanya,279,0.75016971539790234
+pooled-4,Tidak ada keduanya,282,0.74783091659697376
+pooled-4,Tidak ada keduanya,283,0.74607681749627697
+pooled-4,Tidak ada keduanya,285,0.74490741809581262
+pooled-4,Tidak ada keduanya,287,0.74432271839558073
+pooled-4,Tidak ada keduanya,288,0.74256724028615695
+pooled-4,Tidak ada keduanya,289,0.74256724028615695
+pooled-4,Tidak ada keduanya,290,0.74139599858223537
+pooled-4,Tidak ada keduanya,291,0.73846789432243254
+pooled-4,Tidak ada keduanya,292,0.73788227347047164
+pooled-4,Tidak ada keduanya,293,0.73671103176654984
+pooled-4,Tidak ada keduanya,295,0.7349527715475368
+pooled-4,Tidak ada keduanya,297,0.7349527715475368
+pooled-4,Tidak ada keduanya,300,0.7343662170610662
+pooled-4,Tidak ada keduanya,301,0.73377966257459604
+pooled-4,Tidak ada keduanya,302,0.73260655360165472
+pooled-4,Tidak ada keduanya,303.22911529392002,0.73201999911518445
+pooled-4,Tidak ada keduanya,304.2298714488,0.73026033565577264
+pooled-4,Tidak ada keduanya,305,0.72908722668283199
+pooled-4,Tidak ada keduanya,306,0.72850067219636139
+pooled-4,Tidak ada keduanya,306.23138363680005,0.72791222254192123
+pooled-4,Tidak ada keduanya,307,0.72732377288748162
+pooled-4,Tidak ada keduanya,308,0.72614687357860264
+pooled-4,Tidak ada keduanya,310,0.72555842392416259
+pooled-4,Tidak ada keduanya,311,0.72379307496084333
+pooled-4,Tidak ada keduanya,312,0.72261617565196401
+pooled-4,Tidak ada keduanya,313,0.72202772599752429
+pooled-4,Tidak ada keduanya,314,0.72026237703420537
+pooled-4,Tidak ada keduanya,315,0.71967392737976554
+pooled-4,Tidak ada keduanya,316,0.71790857841644673
+pooled-4,Tidak ada keduanya,317,0.71673071364463958
+pooled-4,Tidak ada keduanya,319,0.71614178125873651
+pooled-4,Tidak ada keduanya,320,0.71496391648692925
+pooled-4,Tidak ada keduanya,321,0.71378605171512188
+pooled-4,Tidak ada keduanya,322,0.71319711932921814
+pooled-4,Tidak ada keduanya,323,0.71201925455741122
+pooled-4,Tidak ada keduanya,325,0.71143032217150792
+pooled-4,Tidak ada keduanya,326,0.71084138978560429
+pooled-4,Tidak ada keduanya,327,0.71025245739970089
+pooled-4,Tidak ada keduanya,328,0.70789477289380975
+pooled-4,Tidak ada keduanya,329,0.707305351767337
+pooled-4,Tidak ada keduanya,330,0.70612650951439149
+pooled-4,Tidak ada keduanya,331,0.70553708838791851
+pooled-4,Tidak ada keduanya,333,0.70494766726144575
+pooled-4,Tidak ada keduanya,335,0.70200056162908187
+pooled-4,Tidak ada keduanya,335.25331218920002,0.70141064519073826
+pooled-4,Tidak ada keduanya,340,0.70082072875239487
+pooled-4,Tidak ada keduanya,342,0.69964089587570732
+pooled-4,Tidak ada keduanya,343,0.69846106299901944
+pooled-4,Tidak ada keduanya,345,0.69787114656067584
+pooled-4,Tidak ada keduanya,347,0.69728073103905064
+pooled-4,Tidak ada keduanya,349,0.69669031551742555
+pooled-4,Tidak ada keduanya,350,0.69609989999580102
+pooled-4,Tidak ada keduanya,351,0.69491906895255073
+pooled-4,Tidak ada keduanya,352,0.69373823790930111
+pooled-4,Tidak ada keduanya,353,0.69314782238767636
+pooled-4,Tidak ada keduanya,355,0.69137657582280121
+pooled-4,Tidak ada keduanya,356,0.69019574477955115
+pooled-4,Tidak ada keduanya,357,0.68901491373630153
+pooled-4,Tidak ada keduanya,358,0.68783408269305146
+pooled-4,Tidak ada keduanya,360,0.68724366717142649
+pooled-4,Tidak ada keduanya,361,0.68606283612817665
+pooled-4,Tidak ada keduanya,362,0.68488200508492703
+pooled-4,Tidak ada keduanya,363,0.68429158956330194
+pooled-4,Tidak ada keduanya,364,0.68311075852005232
+pooled-4,Tidak ada keduanya,365.27599714000002,0.68074909643355241
+pooled-4,Tidak ada keduanya,366,0.68015868091192777
+pooled-4,Tidak ada keduanya,366.27675323400001,0.67956826539030268
+pooled-4,Tidak ada keduanya,367,0.67897784986867782
+pooled-4,Tidak ada keduanya,368,0.67779701882542742
+pooled-4,Tidak ada keduanya,369,0.67661618778217814
+pooled-4,Tidak ada keduanya,370,0.67602577226055327
+pooled-4,Tidak ada keduanya,371,0.67543535673892796
+pooled-4,Tidak ada keduanya,373,0.67484494121730287
+pooled-4,Tidak ada keduanya,375,0.67425400869434537
+pooled-4,Tidak ada keduanya,376,0.6736630761713881
+pooled-4,Tidak ada keduanya,378,0.67307214364843038
+pooled-4,Tidak ada keduanya,379,0.67248069185260584
+pooled-4,Tidak ada keduanya,381,0.6718892400567813
+pooled-4,Tidak ada keduanya,386,0.67129778826095665
+pooled-4,Tidak ada keduanya,388,0.67011488466930735
+pooled-4,Tidak ada keduanya,389,0.6695234328734827
+pooled-4,Tidak ada keduanya,390,0.66893198107765817
+pooled-4,Tidak ada keduanya,393,0.66774907748600842
+pooled-4,Tidak ada keduanya,393.29716929400001,0.66774907748600842
+pooled-4,Tidak ada keduanya,394,0.66715710135348527
+pooled-4,Tidak ada keduanya,395,0.66656512522096223
+pooled-4,Tidak ada keduanya,396,0.66597314908843908
+pooled-4,Tidak ada keduanya,396.29943788040003,0.66597314908843908
+pooled-4,Tidak ada keduanya,397,0.66478814348507886
+pooled-4,Tidak ada keduanya,398,0.66478814348507886
+pooled-4,Tidak ada keduanya,399,0.66360102180028413
+pooled-4,Tidak ada keduanya,400,0.66241390011548928
+pooled-4,Tidak ada keduanya,402,0.66063321758829729
+pooled-4,Tidak ada keduanya,403,0.65885093372789738
+pooled-4,Tidak ada keduanya,405,0.65706864986749725
+pooled-4,Tidak ada keduanya,406,0.65647455524736364
+pooled-4,Tidak ada keduanya,410,0.65588046062723027
+pooled-4,Tidak ada keduanya,412,0.65528636600709733
+pooled-4,Tidak ada keduanya,413,0.6546922713869634
+pooled-4,Tidak ada keduanya,414,0.65409817676683024
+pooled-4,Tidak ada keduanya,415,0.65409817676683024
+pooled-4,Tidak ada keduanya,416,0.65350354206067862
+pooled-4,Tidak ada keduanya,420,0.65231427264837527
+pooled-4,Tidak ada keduanya,421,0.65171963794222398
+pooled-4,Tidak ada keduanya,422,0.65112500323607225
+pooled-4,Tidak ada keduanya,423,0.65053036852992041
+pooled-4,Tidak ada keduanya,424,0.64934109911761717
+pooled-4,Tidak ada keduanya,425,0.64814745739129809
+pooled-4,Tidak ada keduanya,426,0.64635699480181952
+pooled-4,Tidak ada keduanya,427,0.64516335307550032
+pooled-4,Tidak ada keduanya,427.3228786208,0.64456597960043005
+pooled-4,Tidak ada keduanya,428,0.64456597960043005
+pooled-4,Tidak ada keduanya,430,0.64396805197556906
+pooled-4,Tidak ada keduanya,432,0.64396805197556906
+pooled-4,Tidak ada keduanya,433,0.6433695686558889
+pooled-4,Tidak ada keduanya,434,0.6427710853362093
+pooled-4,Tidak ada keduanya,435,0.64217204425015506
+pooled-4,Tidak ada keduanya,436,0.64157300316410082
+pooled-4,Tidak ada keduanya,437,0.63977587990593832
+pooled-4,Tidak ada keduanya,438,0.63737746985943033
+pooled-4,Tidak ada keduanya,439,0.63557866232454963
+pooled-4,Tidak ada keduanya,445,0.6349790598129228
+pooled-4,Tidak ada keduanya,447,0.63437945730129586
+pooled-4,Tidak ada keduanya,449,0.63318025227804198
+pooled-4,Tidak ada keduanya,452,0.63198104725478821
+pooled-4,Tidak ada keduanya,453,0.63018053145064346
+pooled-4,Tidak ada keduanya,454,0.62958035951592861
+pooled-4,Tidak ada keduanya,455,0.62898018758121366
+pooled-4,Tidak ada keduanya,455.34405107920003,0.62837829266486778
+pooled-4,Tidak ada keduanya,456.34480717320002,0.62777639774852245
+pooled-4,Tidak ada keduanya,457,0.62657260791583125
+pooled-4,Tidak ada keduanya,457.34556326720002,0.62597071299948537
+pooled-4,Tidak ada keduanya,458,0.62476576456252786
+pooled-4,Tidak ada keduanya,458.34631936120002,0.62416329034404883
+pooled-4,Tidak ada keduanya,459,0.62356081612557002
+pooled-4,Tidak ada keduanya,460,0.62235586768861251
+pooled-4,Tidak ada keduanya,462,0.6205484450331763
+pooled-4,Tidak ada keduanya,464,0.61994597081469727
+pooled-4,Tidak ada keduanya,467,0.61934349659621823
+pooled-4,Tidak ada keduanya,468,0.61874102237773942
+pooled-4,Tidak ada keduanya,470,0.61753607394078225
+pooled-4,Tidak ada keduanya,472,0.61693359972230322
+pooled-4,Tidak ada keduanya,475,0.6157286512853456
+pooled-4,Tidak ada keduanya,476,0.61512617706686668
+pooled-4,Tidak ada keduanya,478,0.61512617706686668
+pooled-4,Tidak ada keduanya,479,0.61452311218738953
+pooled-4,Tidak ada keduanya,481,0.61392004730791205
+pooled-4,Tidak ada keduanya,483,0.6133169824284348
+pooled-4,Tidak ada keduanya,484,0.61211085266948007
+pooled-4,Tidak ada keduanya,485.36673572559999,0.61150778779000303
+pooled-4,Tidak ada keduanya,486,0.61090472291052544
+pooled-4,Tidak ada keduanya,486.36749181960005,0.61030165803104841
+pooled-4,Tidak ada keduanya,487.36824791360004,0.61030165803104841
+pooled-4,Tidak ada keduanya,489.36976040600001,0.60969799664822799
+pooled-4,Tidak ada keduanya,493,0.60969799664822799
+pooled-4,Tidak ada keduanya,494,0.60909373698851754
+pooled-4,Tidak ada keduanya,495,0.60788521766909587
+pooled-4,Tidak ada keduanya,497,0.60728095800938497
+pooled-4,Tidak ada keduanya,500,0.60667669834967397
+pooled-4,Tidak ada keduanya,501,0.6054681790302523
+pooled-4,Tidak ada keduanya,504,0.60486391937054151
+pooled-4,Tidak ada keduanya,507,0.60425905545117131
+pooled-4,Tidak ada keduanya,509,0.60304932761242991
+pooled-4,Tidak ada keduanya,510,0.60244446369305937
+pooled-4,Tidak ada keduanya,511,0.60183959977368895
+pooled-4,Tidak ada keduanya,514,0.60123473585431852
+pooled-4,Tidak ada keduanya,515,0.59881284366558019
+pooled-4,Tidak ada keduanya,517,0.59820737061839557
+pooled-4,Tidak ada keduanya,517.39093286439993,0.59760189757121085
+pooled-4,Tidak ada keduanya,518,0.59639095147684151
+pooled-4,Tidak ada keduanya,518.3916889584001,0.59578547842965679
+pooled-4,Tidak ada keduanya,519,0.59518000538247218
+pooled-4,Tidak ada keduanya,521,0.59457453233528756
+pooled-4,Tidak ada keduanya,523,0.59336235184122965
+pooled-4,Tidak ada keduanya,527,0.59215017134717174
+pooled-4,Tidak ada keduanya,529,0.59093799085311438
+pooled-4,Tidak ada keduanya,531,0.58972456582056187
+pooled-4,Tidak ada keduanya,533,0.58911785330428568
+pooled-4,Tidak ada keduanya,534,0.58790442827173306
+pooled-4,Tidak ada keduanya,535,0.58729771575545642
+pooled-4,Tidak ada keduanya,536,0.58729771575545642
+pooled-4,Tidak ada keduanya,537,0.58669037582189321
+pooled-4,Tidak ada keduanya,539,0.58608303588833055
+pooled-4,Tidak ada keduanya,540,0.58608303588833055
+pooled-4,Tidak ada keduanya,542,0.58486709597984854
+pooled-4,Tidak ada keduanya,545,0.58425912602560759
+pooled-4,Tidak ada keduanya,546,0.58243521616288441
+pooled-4,Tidak ada keduanya,547,0.58121927625440228
+pooled-4,Tidak ada keduanya,548,0.58061130630016156
+pooled-4,Tidak ada keduanya,550,0.58000333634592072
+pooled-4,Tidak ada keduanya,552,0.58000333634592072
+pooled-4,Tidak ada keduanya,554,0.57939472843789763
+pooled-4,Tidak ada keduanya,555,0.57939472843789763
+pooled-4,Tidak ada keduanya,559,0.57817623268934282
+pooled-4,Tidak ada keduanya,560,0.57817623268934282
+pooled-4,Tidak ada keduanya,561,0.5775656981247288
+pooled-4,Tidak ada keduanya,564,0.57695516356011534
+pooled-4,Tidak ada keduanya,568,0.5763446289955011
+pooled-4,Tidak ada keduanya,569,0.57573409443088741
+pooled-4,Tidak ada keduanya,573,0.5751235598662735
+pooled-4,Tidak ada keduanya,575,0.57451302530165937
+pooled-4,Tidak ada keduanya,576,0.5739024907370458
+pooled-4,Tidak ada keduanya,577.43630215719998,0.5739024907370458
+pooled-4,Tidak ada keduanya,578,0.57329130597587741
+pooled-4,Tidak ada keduanya,579,0.57268012121470901
+pooled-4,Tidak ada keduanya,580,0.57206893645354062
+pooled-4,Tidak ada keduanya,580.43857043920002,0.57145775169237267
+pooled-4,Tidak ada keduanya,581,0.56962419740886749
+pooled-4,Tidak ada keduanya,582,0.56840182788653082
+pooled-4,Tidak ada keduanya,583,0.56656827360302597
+pooled-4,Tidak ada keduanya,585,0.5659570888418578
+pooled-4,Tidak ada keduanya,587,0.56534590408068919
+pooled-4,Tidak ada keduanya,593,0.56473471931952102
+pooled-4,Tidak ada keduanya,595,0.56412353455835251
+pooled-4,Tidak ada keduanya,597,0.56289983925562304
+pooled-4,Tidak ada keduanya,599,0.56228799160425791
+pooled-4,Tidak ada keduanya,603,0.56228799160425791
+pooled-4,Tidak ada keduanya,604,0.56228799160425791
+pooled-4,Tidak ada keduanya,606,0.56167480949781912
+pooled-4,Tidak ada keduanya,607,0.56106095724700189
+pooled-4,Tidak ada keduanya,609,0.5604464326497981
+pooled-4,Tidak ada keduanya,609.46049899160005,0.55983190805259453
+pooled-4,Tidak ada keduanya,610,0.55921670815363567
+pooled-4,Tidak ada keduanya,613,0.55860150825467703
+pooled-4,Tidak ada keduanya,618,0.55860150825467703
+pooled-4,Tidak ada keduanya,619,0.55798563007578594
+pooled-4,Tidak ada keduanya,624,0.55736975189689386
+pooled-4,Tidak ada keduanya,626,0.5555221173602195
+pooled-4,Tidak ada keduanya,627,0.5555221173602195
+pooled-4,Tidak ada keduanya,628,0.55428899390326003
+pooled-4,Tidak ada keduanya,629,0.55367243217478068
+pooled-4,Tidak ada keduanya,631,0.55305587044630067
+pooled-4,Tidak ada keduanya,632,0.55243930871782099
+pooled-4,Tidak ada keduanya,633,0.54935650007542236
+pooled-4,Tidak ada keduanya,635,0.54873993834694279
+pooled-4,Tidak ada keduanya,638,0.54812337661846311
+pooled-4,Tidak ada keduanya,638.48242754399996,0.54812337661846311
+pooled-4,Tidak ada keduanya,641.48469613040004,0.54812337661846311
+pooled-4,Tidak ada keduanya,647,0.54812337661846311
+pooled-4,Tidak ada keduanya,649,0.54750472720918708
+pooled-4,Tidak ada keduanya,653,0.54750472720918708
+pooled-4,Tidak ada keduanya,660,0.54626462590180536
+pooled-4,Tidak ada keduanya,661,0.54564457524811394
+pooled-4,Tidak ada keduanya,662,0.54564457524811394
+pooled-4,Tidak ada keduanya,664,0.54502381918981146
+pooled-4,Tidak ada keduanya,666,0.54502381918981146
+pooled-4,Tidak ada keduanya,667,0.54440235531388259
+pooled-4,Tidak ada keduanya,668,0.54440235531388259
+pooled-4,Tidak ada keduanya,669,0.54315800707316519
+pooled-4,Tidak ada keduanya,670,0.54253583295280661
+pooled-4,Tidak ada keduanya,671.50738077680001,0.54253583295280661
+pooled-4,Tidak ada keduanya,673,0.54191294451084016
+pooled-4,Tidak ada keduanya,676,0.54128933928125356
+pooled-4,Tidak ada keduanya,679,0.5406657340516664
+pooled-4,Tidak ada keduanya,682,0.5406657340516664
+pooled-4,Tidak ada keduanya,687,0.53941708339565786
+pooled-4,Tidak ada keduanya,689,0.5387927580676537
+pooled-4,Tidak ada keduanya,694,0.53816843273964943
+pooled-4,Tidak ada keduanya,696,0.53754410741164516
+pooled-4,Tidak ada keduanya,699.52855323519998,0.53754410741164516
+pooled-4,Tidak ada keduanya,700,0.53691905612395707
+pooled-4,Tidak ada keduanya,703,0.53629400483626943
+pooled-4,Tidak ada keduanya,705,0.53504390226089338
+pooled-4,Tidak ada keduanya,710,0.53441885097320529
+pooled-4,Tidak ada keduanya,713,0.53379379968551766
+pooled-4,Tidak ada keduanya,717,0.53316874839782968
+pooled-4,Tidak ada keduanya,719,0.53191864582245385
+pooled-4,Tidak ada keduanya,720,0.53129359453476588
+pooled-4,Tidak ada keduanya,721,0.53066780702647975
+pooled-4,Tidak ada keduanya,728,0.53004201951819407
+pooled-4,Tidak ada keduanya,729,0.52941623200990773
+pooled-4,Tidak ada keduanya,730,0.52879044450162205
+pooled-4,Tidak ada keduanya,731.55275006960005,0.52753886948505002
+pooled-4,Tidak ada keduanya,737,0.52691308197676401
+pooled-4,Tidak ada keduanya,739,0.5256615069601922
+pooled-4,Tidak ada keduanya,740,0.52503571945190608
+pooled-4,Tidak ada keduanya,747,0.52503571945190608
+pooled-4,Tidak ada keduanya,748,0.52440843663296721
+pooled-4,Tidak ada keduanya,749,0.52440843663296721
+pooled-4,Tidak ada keduanya,750,0.52378040257711955
+pooled-4,Tidak ada keduanya,751,0.52252433446542379
+pooled-4,Tidak ada keduanya,752,0.52189630040957613
+pooled-4,Tidak ada keduanya,756,0.52126826635372792
+pooled-4,Tidak ada keduanya,760,0.52064023229788026
+pooled-4,Tidak ada keduanya,761.57543471600013,0.52001219824203226
+pooled-4,Tidak ada keduanya,762,0.52001219824203226
+pooled-4,Tidak ada keduanya,764,0.51938340477378309
+pooled-4,Tidak ada keduanya,767,0.51875384913163325
+pooled-4,Tidak ada keduanya,773,0.51812429348948297
+pooled-4,Tidak ada keduanya,774,0.5174947378473328
+pooled-4,Tidak ada keduanya,776,0.51686518220518274
+pooled-4,Tidak ada keduanya,780,0.51623562656303268
+pooled-4,Tidak ada keduanya,783,0.51560607092088306
+pooled-4,Tidak ada keduanya,784,0.51560607092088306
+pooled-4,Tidak ada keduanya,787,0.51497574565080895
+pooled-4,Tidak ada keduanya,789,0.51434542038073439
+pooled-4,Tidak ada keduanya,791,0.51434542038073439
+pooled-4,Tidak ada keduanya,792.59887576080007,0.51308167241911107
+pooled-4,Tidak ada keduanya,794,0.512449019308853
+pooled-4,Tidak ada keduanya,796,0.51181636619859505
+pooled-4,Tidak ada keduanya,802,0.51118371308833721
+pooled-4,Tidak ada keduanya,803,0.51118371308833721
+pooled-4,Tidak ada keduanya,806,0.51055027602131298
+pooled-4,Tidak ada keduanya,809,0.5099168389542893
+pooled-4,Tidak ada keduanya,810,0.50928340188726529
+pooled-4,Tidak ada keduanya,814,0.50864996482024116
+pooled-4,Tidak ada keduanya,815,0.50864996482024116
+pooled-4,Tidak ada keduanya,816,0.50864996482024116
+pooled-4,Tidak ada keduanya,818,0.50801494613756892
+pooled-4,Tidak ada keduanya,822.62156040720004,0.50737992745489702
+pooled-4,Tidak ada keduanya,824,0.50674490877222533
+pooled-4,Tidak ada keduanya,826,0.50674490877222533
+pooled-4,Tidak ada keduanya,839,0.50610909332834542
+pooled-4,Tidak ada keduanya,841,0.50547247811661178
+pooled-4,Tidak ada keduanya,843,0.50483586290487759
+pooled-4,Tidak ada keduanya,845,0.50356263248141042
+pooled-4,Tidak ada keduanya,846,0.50292521142763624
+pooled-4,Tidak ada keduanya,849,0.50228779037386251
+pooled-4,Tidak ada keduanya,850,0.50165036932008844
+pooled-4,Tidak ada keduanya,854,0.5010129482663146
+pooled-4,Tidak ada keduanya,854.64575724159999,0.50037552721254053
+pooled-4,Tidak ada keduanya,855,0.49973810615876657
+pooled-4,Tidak ada keduanya,860,0.49910068510499267
+pooled-4,Tidak ada keduanya,861,0.49846326405121893
+pooled-4,Tidak ada keduanya,864,0.49591357983612294
+pooled-4,Tidak ada keduanya,865,0.4952761587823491
+pooled-4,Tidak ada keduanya,868,0.49463873772857536
+pooled-4,Tidak ada keduanya,870,0.49336389562102745
+pooled-4,Tidak ada keduanya,873,0.49336389562102745
+pooled-4,Tidak ada keduanya,878,0.49336389562102745
+pooled-4,Tidak ada keduanya,880,0.49272482321737304
+pooled-4,Tidak ada keduanya,882,0.49272482321737304
+pooled-4,Tidak ada keduanya,888,0.49208492084955863
+pooled-4,Tidak ada keduanya,895,0.4908051161139288
+pooled-4,Tidak ada keduanya,896,0.4908051161139288
+pooled-4,Tidak ada keduanya,906,0.4908051161139288
+pooled-4,Tidak ada keduanya,908,0.49016354079874735
+pooled-4,Tidak ada keduanya,911,0.48952196548356558
+pooled-4,Tidak ada keduanya,915.69188293280001,0.48888039016838419
+pooled-4,Tidak ada keduanya,920,0.48888039016838419
+pooled-4,Tidak ada keduanya,921,0.4882371264971101
+pooled-4,Tidak ada keduanya,927,0.4882371264971101
+pooled-4,Tidak ada keduanya,935,0.4882371264971101
+pooled-4,Tidak ada keduanya,938,0.48759216331811822
+pooled-4,Tidak ada keduanya,939,0.48759216331811822
+pooled-4,Tidak ada keduanya,943.71305508679995,0.48759216331811822
+pooled-4,Tidak ada keduanya,945.71456757920009,0.48694548936146276
+pooled-4,Tidak ada keduanya,953,0.48629881540480752
+pooled-4,Tidak ada keduanya,954,0.48629881540480752
+pooled-4,Tidak ada keduanya,956,0.48500374532383606
+pooled-4,Tidak ada keduanya,959,0.48435621028335057
+pooled-4,Tidak ada keduanya,962,0.48370867524286471
+pooled-4,Tidak ada keduanya,963,0.48306114020237867
+pooled-4,Tidak ada keduanya,970,0.48241360516189319
+pooled-4,Tidak ada keduanya,972,0.48176607012140721
+pooled-4,Tidak ada keduanya,973,0.48111853508092162
+pooled-4,Tidak ada keduanya,973.73574003760007,0.48047012735170191
+pooled-4,Tidak ada keduanya,979,0.47982171962248238
+pooled-4,Tidak ada keduanya,981,0.47917331189326279
+pooled-4,Tidak ada keduanya,982,0.47852490416404336
+pooled-4,Tidak ada keduanya,983,0.47852490416404336
+pooled-4,Tidak ada keduanya,987,0.47787561664143302
+pooled-4,Tidak ada keduanya,991,0.47722632911882207
+pooled-4,Tidak ada keduanya,998,0.47657704159621134
+pooled-4,Tidak ada keduanya,1005,0.47592775407360077
+pooled-4,Tidak ada keduanya,1006,0.4752784665509901
+pooled-4,Tidak ada keduanya,1008,0.47462829081015445
+pooled-4,Tidak ada keduanya,1009,0.47462829081015445
+pooled-4,Tidak ada keduanya,1020,0.4739763288722284
+pooled-4,Tidak ada keduanya,1021,0.4739763288722284
+pooled-4,Tidak ada keduanya,1022,0.4739763288722284
+pooled-4,Tidak ada keduanya,1023,0.47332256841861137
+pooled-4,Tidak ada keduanya,1024,0.47266880796499472
+pooled-4,Tidak ada keduanya,1026,0.47201414202598529
+pooled-4,Tidak ada keduanya,1028,0.47201414202598529
+pooled-4,Tidak ada keduanya,1035,0.47135856682872701
+pooled-4,Tidak ada keduanya,1035.7826215184,0.47135856682872701
+pooled-4,Tidak ada keduanya,1041,0.47135856682872701
+pooled-4,Tidak ada keduanya,1044,0.47135856682872701
+pooled-4,Tidak ada keduanya,1046,0.47135856682872701
+pooled-4,Tidak ada keduanya,1051,0.47135856682872701
+pooled-4,Tidak ada keduanya,1054,0.47069654636969777
+pooled-4,Tidak ada keduanya,1057,0.47069654636969777
+pooled-4,Tidak ada keduanya,1060,0.47003172073923233
+pooled-4,Tidak ada keduanya,1065,0.46936689510876639
+pooled-4,Tidak ada keduanya,1076,0.46936689510876639
+pooled-4,Tidak ada keduanya,1090,0.46936689510876639
+pooled-4,Tidak ada keduanya,1091,0.46869923238457167
+pooled-4,Tidak ada keduanya,1097,0.46803156966037723
+pooled-4,Tidak ada keduanya,1099,0.46736390693618257
+pooled-4,Tidak ada keduanya,1100,0.46736390693618257
+pooled-4,Tidak ada keduanya,1101,0.46669528904356999
+pooled-4,Tidak ada keduanya,1104,0.46669528904356999
+pooled-4,Tidak ada keduanya,1109,0.46669528904356999
+pooled-4,Tidak ada keduanya,1110,0.46669528904356999
+pooled-4,Tidak ada keduanya,1112,0.46669528904356999
+pooled-4,Tidak ada keduanya,1113,0.46669528904356999
+pooled-4,Tidak ada keduanya,1127.8521879499999,0.46669528904356999
+pooled-4,Tidak ada keduanya,1130,0.46669528904356999
+pooled-4,Tidak ada keduanya,1134,0.46601596547873214
+pooled-4,Tidak ada keduanya,1135,0.46601596547873214
+pooled-4,Tidak ada keduanya,1138,0.46601596547873214
+pooled-4,Tidak ada keduanya,1140,0.46601596547873214
+pooled-4,Tidak ada keduanya,1144,0.46533365806221871
+pooled-4,Tidak ada keduanya,1146,0.46465034872585714
+pooled-4,Tidak ada keduanya,1154,0.46465034872585714
+pooled-4,Tidak ada keduanya,1157.8748725964001,0.46465034872585714
+pooled-4,Tidak ada keduanya,1159,0.46465034872585714
+pooled-4,Tidak ada keduanya,1161,0.46465034872585714
+pooled-4,Tidak ada keduanya,1167,0.46465034872585714
+pooled-4,Tidak ada keduanya,1168,0.46465034872585714
+pooled-4,Tidak ada keduanya,1171,0.46465034872585714
+pooled-4,Tidak ada keduanya,1174,0.46395684074268445
+pooled-4,Tidak ada keduanya,1175,0.46326333275951115
+pooled-4,Tidak ada keduanya,1177,0.46326333275951115
+pooled-4,Tidak ada keduanya,1181,0.46326333275951115
+pooled-4,Tidak ada keduanya,1186.8968011488,0.46326333275951115
+pooled-4,Tidak ada keduanya,1188,0.46326333275951115
+pooled-4,Tidak ada keduanya,1190,0.46256459470105044
+pooled-4,Tidak ada keduanya,1197,0.46256459470105044
+pooled-4,Tidak ada keduanya,1202,0.46256459470105044
+pooled-4,Tidak ada keduanya,1204,0.46186267574095785
+pooled-4,Tidak ada keduanya,1208,0.46116075678086493
+pooled-4,Tidak ada keduanya,1209,0.46116075678086493
+pooled-4,Tidak ada keduanya,1211,0.46116075678086493
+pooled-4,Tidak ada keduanya,1216,0.46045669455677218
+pooled-4,Tidak ada keduanya,1216.9194857952,0.46045669455677218
+pooled-4,Tidak ada keduanya,1217,0.4597515541363178
+pooled-4,Tidak ada keduanya,1219.9217543816001,0.4597515541363178
+pooled-4,Tidak ada keduanya,1220,0.45904533055085511
+pooled-4,Tidak ada keduanya,1221,0.45904533055085511
+pooled-4,Tidak ada keduanya,1228,0.45904533055085511
+pooled-4,Tidak ada keduanya,1244,0.45904533055085511
+pooled-4,Tidak ada keduanya,1246,0.45904533055085511
+pooled-4,Tidak ada keduanya,1248,0.45904533055085511
+pooled-4,Tidak ada keduanya,1249.944439028,0.45904533055085511
+pooled-4,Tidak ada keduanya,1250,0.45904533055085511
+pooled-4,Tidak ada keduanya,1252,0.45904533055085511
+pooled-4,Tidak ada keduanya,1253,0.45904533055085511
+pooled-4,Tidak ada keduanya,1254,0.45904533055085511
+pooled-4,Tidak ada keduanya,1259,0.45904533055085511
+pooled-4,Tidak ada keduanya,1263,0.45904533055085511
+pooled-4,Tidak ada keduanya,1268,0.45904533055085511
+pooled-4,Tidak ada keduanya,1270,0.45832128428815649
+pooled-4,Tidak ada keduanya,1273,0.45832128428815649
+pooled-4,Tidak ada keduanya,1277.9656114864001,0.45832128428815649
+pooled-4,Tidak ada keduanya,1287,0.45832128428815649
+pooled-4,Tidak ada keduanya,1288,0.45759263359771402
+pooled-4,Tidak ada keduanya,1294,0.45759263359771402
+pooled-4,Tidak ada keduanya,1296,0.45759263359771402
+pooled-4,Tidak ada keduanya,1300,0.45759263359771402
+pooled-4,Tidak ada keduanya,1301,0.45759263359771402
+pooled-4,Tidak ada keduanya,1306,0.45759263359771402
+pooled-4,Tidak ada keduanya,1307,0.4568545809628789
+pooled-4,Tidak ada keduanya,1309,0.45611652832804361
+pooled-4,Tidak ada keduanya,1315,0.45537847569320888
+pooled-4,Tidak ada keduanya,1316,0.45537847569320888
+pooled-4,Tidak ada keduanya,1319,0.45537847569320888
+pooled-4,Tidak ada keduanya,1321,0.45537847569320888
+pooled-4,Tidak ada keduanya,1326,0.45537847569320888
+pooled-4,Tidak ada keduanya,1332,0.45537847569320888
+pooled-4,Tidak ada keduanya,1333,0.45463317540565862
+pooled-4,Tidak ada keduanya,1334,0.45388665130811245
+pooled-4,Tidak ada keduanya,1336,0.45388665130811245
+pooled-4,Tidak ada keduanya,1337,0.45388665130811245
+pooled-4,Tidak ada keduanya,1338,0.45388665130811245
+pooled-4,Tidak ada keduanya,1340,0.45388665130811245
+pooled-4,Tidak ada keduanya,1341,0.45388665130811245
+pooled-4,Tidak ada keduanya,1345,0.45388665130811245
+pooled-4,Tidak ada keduanya,1346,0.45388665130811245
+pooled-4,Tidak ada keduanya,1347,0.45388665130811245
+pooled-4,Tidak ada keduanya,1348,0.45388665130811245
+pooled-4,Tidak ada keduanya,1351,0.45388665130811245
+pooled-4,Tidak ada keduanya,1356,0.45388665130811245
+pooled-4,Tidak ada keduanya,1357,0.45388665130811245
+pooled-4,Tidak ada keduanya,1358,0.45312124380169044
+pooled-4,Tidak ada keduanya,1360,0.45235583629526888
+pooled-4,Tidak ada keduanya,1362,0.45159042878884681
+pooled-4,Tidak ada keduanya,1368,0.45082502128242513
+pooled-4,Tidak ada keduanya,1371,0.4500596137760034
+pooled-4,Tidak ada keduanya,1372,0.4500596137760034
+pooled-4,Tidak ada keduanya,1373,0.44852357413854288
+pooled-4,Tidak ada keduanya,1380,0.44852357413854288
+pooled-4,Tidak ada keduanya,1381,0.44852357413854288
+pooled-4,Tidak ada keduanya,1382,0.44698225601435526
+pooled-4,Tidak ada keduanya,1384,0.44698225601435526
+pooled-4,Tidak ada keduanya,1386,0.44698225601435526
+pooled-4,Tidak ada keduanya,1389,0.44698225601435526
+pooled-4,Tidak ada keduanya,1391,0.44698225601435526
+pooled-4,Tidak ada keduanya,1393,0.44698225601435526
+pooled-4,Tidak ada keduanya,1395,0.44698225601435526
+pooled-4,Tidak ada keduanya,1398,0.44698225601435526
+pooled-4,Tidak ada keduanya,1401,0.44698225601435526
+pooled-4,Tidak ada keduanya,1403,0.44698225601435526
+pooled-4,Tidak ada keduanya,1409,0.44698225601435526
+pooled-4,Tidak ada keduanya,1411,0.44698225601435526
+pooled-4,Tidak ada keduanya,1412,0.44698225601435526
+pooled-4,Tidak ada keduanya,1414,0.44698225601435526
+pooled-4,Tidak ada keduanya,1415,0.44698225601435526
+pooled-4,Tidak ada keduanya,1425,0.44618691392180299
+pooled-4,Tidak ada keduanya,1432.0820593988001,0.44539157182925077
+pooled-4,Tidak ada keduanya,1433,0.44539157182925077
+pooled-4,Tidak ada keduanya,1435,0.44459480694225745
+pooled-4,Tidak ada keduanya,1437,0.44459480694225745
+pooled-4,Tidak ada keduanya,1439,0.44459480694225745
+pooled-4,Tidak ada keduanya,1441,0.44459480694225745
+pooled-4,Tidak ada keduanya,1442,0.44459480694225745
+pooled-4,Tidak ada keduanya,1446,0.44378938156736236
+pooled-4,Tidak ada keduanya,1454,0.44378938156736236
+pooled-4,Tidak ada keduanya,1455,0.44378938156736236
+pooled-4,Tidak ada keduanya,1457,0.44378938156736236
+pooled-4,Tidak ada keduanya,1458,0.44378938156736236
+pooled-4,Tidak ada keduanya,1459,0.44378938156736236
+pooled-4,Tidak ada keduanya,1460,0.44378938156736236
+pooled-4,Tidak ada keduanya,1467,0.44378938156736236
+pooled-4,Tidak ada keduanya,1470,0.44378938156736236
+pooled-4,Tidak ada keduanya,1471,0.44296754937927468
+pooled-4,Tidak ada keduanya,1472,0.44214571719118678
+pooled-4,Tidak ada keduanya,1477,0.44132235458934088
+pooled-4,Tidak ada keduanya,1478,0.44132235458934088
+pooled-4,Tidak ada keduanya,1483,0.44132235458934088
+pooled-4,Tidak ada keduanya,1484,0.44049590823243179
+pooled-4,Tidak ada keduanya,1485,0.44049590823243179
+pooled-4,Tidak ada keduanya,1488,0.43966790840492714
+pooled-4,Tidak ada keduanya,1491,0.43966790840492714
+pooled-4,Tidak ada keduanya,1492,0.43966790840492714
+pooled-4,Tidak ada keduanya,1496,0.43966790840492714
+pooled-4,Tidak ada keduanya,1498,0.43966790840492714
+pooled-4,Tidak ada keduanya,1499,0.43966790840492714
+pooled-4,Tidak ada keduanya,1502,0.43966790840492714
+pooled-4,Tidak ada keduanya,1507,0.43882884751102486
+pooled-4,Tidak ada keduanya,1510,0.43882884751102486
+pooled-4,Tidak ada keduanya,1511,0.43882884751102486
+pooled-4,Tidak ada keduanya,1512,0.43882884751102486
+pooled-4,Tidak ada keduanya,1513,0.43882884751102486
+pooled-4,Tidak ada keduanya,1514,0.43882884751102486
+pooled-4,Tidak ada keduanya,1515,0.43797840400809657
+pooled-4,Tidak ada keduanya,1516,0.43797840400809657
+pooled-4,Tidak ada keduanya,1520,0.43797840400809657
+pooled-4,Tidak ada keduanya,1522,0.43797840400809657
+pooled-4,Tidak ada keduanya,1523,0.43797840400809657
+pooled-4,Tidak ada keduanya,1525,0.43797840400809657
+pooled-4,Tidak ada keduanya,1526,0.43711793563087059
+pooled-4,Tidak ada keduanya,1530,0.43711793563087059
+pooled-4,Tidak ada keduanya,1535,0.43711793563087059
+pooled-4,Tidak ada keduanya,1537,0.43625235556031433
+pooled-4,Tidak ada keduanya,1540,0.43625235556031433
+pooled-4,Tidak ada keduanya,1541,0.43625235556031433
+pooled-4,Tidak ada keduanya,1542,0.43625235556031433
+pooled-4,Tidak ada keduanya,1550,0.43625235556031433
+pooled-4,Tidak ada keduanya,1553,0.43537985084919389
+pooled-4,Tidak ada keduanya,1559,0.43537985084919389
+pooled-4,Tidak ada keduanya,1565,0.43537985084919389
+pooled-4,Tidak ada keduanya,1568,0.43537985084919389
+pooled-4,Tidak ada keduanya,1571,0.43449851511872972
+pooled-4,Tidak ada keduanya,1573,0.43449851511872972
+pooled-4,Tidak ada keduanya,1578,0.43361538805548028
+pooled-4,Tidak ada keduanya,1580,0.43361538805548028
+pooled-4,Tidak ada keduanya,1581,0.43361538805548028
+pooled-4,Tidak ada keduanya,1582.1954829352001,0.43361538805548028
+pooled-4,Tidak ada keduanya,1583,0.43361538805548028
+pooled-4,Tidak ada keduanya,1586,0.43361538805548028
+pooled-4,Tidak ada keduanya,1589,0.43361538805548028
+pooled-4,Tidak ada keduanya,1590,0.43361538805548028
+pooled-4,Tidak ada keduanya,1591,0.43361538805548028
+pooled-4,Tidak ada keduanya,1592,0.43271577106781334
+pooled-4,Tidak ada keduanya,1593,0.43271577106781334
+pooled-4,Tidak ada keduanya,1595,0.43271577106781334
+pooled-4,Tidak ada keduanya,1600,0.43181050794842452
+pooled-4,Tidak ada keduanya,1601,0.43181050794842452
+pooled-4,Tidak ada keduanya,1602,0.43181050794842452
+pooled-4,Tidak ada keduanya,1605,0.43090143319484903
+pooled-4,Tidak ada keduanya,1606,0.43090143319484903
+pooled-4,Tidak ada keduanya,1607,0.42998850642960584
+pooled-4,Tidak ada keduanya,1608,0.42998850642960584
+pooled-4,Tidak ada keduanya,1610,0.42998850642960584
+pooled-4,Tidak ada keduanya,1611,0.42998850642960584
+pooled-4,Tidak ada keduanya,1613,0.42998850642960584
+pooled-4,Tidak ada keduanya,1624,0.42998850642960584
+pooled-4,Tidak ada keduanya,1626,0.42998850642960584
+pooled-4,Tidak ada keduanya,1629,0.42998850642960584
+pooled-4,Tidak ada keduanya,1632,0.42998850642960584
+pooled-4,Tidak ada keduanya,1633,0.42998850642960584
+pooled-4,Tidak ada keduanya,1638,0.42998850642960584
+pooled-4,Tidak ada keduanya,1640,0.42905171229795103
+pooled-4,Tidak ada keduanya,1643.241608322,0.42811080942010443
+pooled-4,Tidak ada keduanya,1644,0.42716990654225828
+pooled-4,Tidak ada keduanya,1645,0.42716990654225828
+pooled-4,Tidak ada keduanya,1646,0.42716990654225828
+pooled-4,Tidak ada keduanya,1648,0.42716990654225828
+pooled-4,Tidak ada keduanya,1650,0.42716990654225828
+pooled-4,Tidak ada keduanya,1654,0.42716990654225828
+pooled-4,Tidak ada keduanya,1655,0.42716990654225828
+pooled-4,Tidak ada keduanya,1656,0.42716990654225828
+pooled-4,Tidak ada keduanya,1659,0.42716990654225828
+pooled-4,Tidak ada keduanya,1661,0.42716990654225828
+pooled-4,Tidak ada keduanya,1669,0.42620564038753522
+pooled-4,Tidak ada keduanya,1671,0.42620564038753522
+pooled-4,Tidak ada keduanya,1674.2650490624001,0.42620564038753522
+pooled-4,Tidak ada keduanya,1678,0.42620564038753522
+pooled-4,Tidak ada keduanya,1680,0.42620564038753522
+pooled-4,Tidak ada keduanya,1683,0.42620564038753522
+pooled-4,Tidak ada keduanya,1685,0.42620564038753522
+pooled-4,Tidak ada keduanya,1688,0.42620564038753522
+pooled-4,Tidak ada keduanya,1691,0.42522585730618462
+pooled-4,Tidak ada keduanya,1692,0.42522585730618462
+pooled-4,Tidak ada keduanya,1693,0.42522585730618462
+pooled-4,Tidak ada keduanya,1696,0.42522585730618462
+pooled-4,Tidak ada keduanya,1705,0.42423695996361221
+pooled-4,Tidak ada keduanya,1707,0.42423695996361221
+pooled-4,Tidak ada keduanya,1707.2900022952001,0.42324343078336962
+pooled-4,Tidak ada keduanya,1710,0.42324343078336962
+pooled-4,Tidak ada keduanya,1713,0.42324343078336962
+pooled-4,Tidak ada keduanya,1719,0.42324343078336962
+pooled-4,Tidak ada keduanya,1720,0.42324343078336962
+pooled-4,Tidak ada keduanya,1721,0.42324343078336962
+pooled-4,Tidak ada keduanya,1724,0.42324343078336962
+pooled-4,Tidak ada keduanya,1727,0.42324343078336962
+pooled-4,Tidak ada keduanya,1734,0.42324343078336962
+pooled-4,Tidak ada keduanya,1740,0.42324343078336962
+pooled-4,Tidak ada keduanya,1744,0.42222110365587384
+pooled-4,Tidak ada keduanya,1747,0.42222110365587384
+pooled-4,Tidak ada keduanya,1749,0.42119629515185442
+pooled-4,Tidak ada keduanya,1755,0.42017148664783566
+pooled-4,Tidak ada keduanya,1756,0.42017148664783566
+pooled-4,Tidak ada keduanya,1757,0.42017148664783566
+pooled-4,Tidak ada keduanya,1759,0.41913912427277966
+pooled-4,Tidak ada keduanya,1764,0.41913912427277966
+pooled-4,Tidak ada keduanya,1765,0.41913912427277966
+pooled-4,Tidak ada keduanya,1774,0.41913912427277966
+pooled-4,Tidak ada keduanya,1779,0.41913912427277966
+pooled-4,Tidak ada keduanya,1780,0.41913912427277966
+pooled-4,Tidak ada keduanya,1781,0.41913912427277966
+pooled-4,Tidak ada keduanya,1782,0.41913912427277966
+pooled-4,Tidak ada keduanya,1783,0.41913912427277966
+pooled-4,Tidak ada keduanya,1790,0.41913912427277966
+pooled-4,Tidak ada keduanya,1792,0.41913912427277966
+pooled-4,Tidak ada keduanya,1793,0.41913912427277966
+pooled-4,Tidak ada keduanya,1799.3595687268,0.41913912427277966
+pooled-4,Tidak ada keduanya,1800,0.41807261250618216
+pooled-4,Tidak ada keduanya,1801,0.41807261250618216
+pooled-4,Tidak ada keduanya,1805,0.41807261250618216
+pooled-4,Tidak ada keduanya,1807,0.41699787571310737
+pooled-4,Tidak ada keduanya,1810,0.41699787571310737
+pooled-4,Tidak ada keduanya,1812,0.41591757033561239
+pooled-4,Tidak ada keduanya,1816,0.41591757033561239
+pooled-4,Tidak ada keduanya,1820,0.41591757033561239
+pooled-4,Tidak ada keduanya,1822,0.41591757033561239
+pooled-4,Tidak ada keduanya,1827,0.41591757033561239
+pooled-4,Tidak ada keduanya,1829,0.41482592316937711
+pooled-4,Tidak ada keduanya,1830,0.41482592316937711
+pooled-4,Tidak ada keduanya,1833,0.41482592316937711
+pooled-4,Tidak ada keduanya,1846,0.41482592316937711
+pooled-4,Tidak ada keduanya,1848,0.41482592316937711
+pooled-4,Tidak ada keduanya,1853,0.41482592316937711
+pooled-4,Tidak ada keduanya,1856,0.41482592316937711
+pooled-4,Tidak ada keduanya,1859,0.41369251900771231
+pooled-4,Tidak ada keduanya,1863,0.41369251900771231
+pooled-4,Tidak ada keduanya,1864,0.41369251900771231
+pooled-4,Tidak ada keduanya,1867,0.41369251900771231
+pooled-4,Tidak ada keduanya,1868,0.41369251900771231
+pooled-4,Tidak ada keduanya,1874,0.41369251900771231
+pooled-4,Tidak ada keduanya,1877,0.41369251900771231
+pooled-4,Tidak ada keduanya,1882,0.41369251900771231
+pooled-4,Tidak ada keduanya,1886.425354384,0.41369251900771231
+pooled-4,Tidak ada keduanya,1887,0.41369251900771231
+pooled-4,Tidak ada keduanya,1888,0.41369251900771231
+pooled-4,Tidak ada keduanya,1889,0.41369251900771231
+pooled-4,Tidak ada keduanya,1891,0.41369251900771231
+pooled-4,Tidak ada keduanya,1893,0.41369251900771231
+pooled-4,Tidak ada keduanya,1898,0.41369251900771231
+pooled-4,Tidak ada keduanya,1902,0.41250032154659511
+pooled-4,Tidak ada keduanya,1905,0.41250032154659511
+pooled-4,Tidak ada keduanya,1908,0.41250032154659511
+pooled-4,Tidak ada keduanya,1910,0.41250032154659511
+pooled-4,Tidak ada keduanya,1911,0.41250032154659511
+pooled-4,Tidak ada keduanya,1919,0.41250032154659511
+pooled-4,Tidak ada keduanya,1923,0.41129064318428848
+pooled-4,Tidak ada keduanya,1925,0.41129064318428848
+pooled-4,Tidak ada keduanya,1926,0.41129064318428848
+pooled-4,Tidak ada keduanya,1929,0.41129064318428848
+pooled-4,Tidak ada keduanya,1932,0.41129064318428848
+pooled-4,Tidak ada keduanya,1936,0.41129064318428848
+pooled-4,Tidak ada keduanya,1937,0.41129064318428848
+pooled-4,Tidak ada keduanya,1938,0.41129064318428848
+pooled-4,Tidak ada keduanya,1940,0.41129064318428848
+pooled-4,Tidak ada keduanya,1942,0.41129064318428848
+pooled-4,Tidak ada keduanya,1944,0.41129064318428848
+pooled-4,Tidak ada keduanya,1945,0.41129064318428848
+pooled-4,Tidak ada keduanya,1947,0.41129064318428848
+pooled-4,Tidak ada keduanya,1950,0.41129064318428848
+pooled-4,Tidak ada keduanya,1951,0.41129064318428848
+pooled-4,Tidak ada keduanya,1953,0.41129064318428848
+pooled-4,Tidak ada keduanya,1957,0.41129064318428848
+pooled-4,Tidak ada keduanya,1958,0.41129064318428848
+pooled-4,Tidak ada keduanya,1962,0.41129064318428848
+pooled-4,Tidak ada keduanya,1973,0.41129064318428848
+pooled-4,Tidak ada keduanya,1974,0.41129064318428848
+pooled-4,Tidak ada keduanya,1978,0.41129064318428848
+pooled-4,Tidak ada keduanya,1979,0.41129064318428848
+pooled-4,Tidak ada keduanya,1980,0.40998495860275097
+pooled-4,Tidak ada keduanya,1985,0.40998495860275097
+pooled-4,Tidak ada keduanya,1988,0.40998495860275097
+pooled-4,Tidak ada keduanya,1992,0.40998495860275097
+pooled-4,Tidak ada keduanya,1993,0.40998495860275097
+pooled-4,Tidak ada keduanya,1994,0.40998495860275097
+pooled-4,Tidak ada keduanya,1996,0.40998495860275097
+pooled-4,Tidak ada keduanya,1998,0.40998495860275097
+pooled-4,Tidak ada keduanya,1999,0.40998495860275097
+pooled-4,Tidak ada keduanya,2004,0.40998495860275097
+pooled-4,Tidak ada keduanya,2009,0.40998495860275097
+pooled-4,Tidak ada keduanya,2015,0.40998495860275097
+pooled-4,Tidak ada keduanya,2016,0.40998495860275097
+pooled-4,Tidak ada keduanya,2019,0.40998495860275097
+pooled-4,Tidak ada keduanya,2027,0.40998495860275097
+pooled-4,Tidak ada keduanya,2028,0.40998495860275097
+pooled-4,Tidak ada keduanya,2029,0.40998495860275097
+pooled-4,Tidak ada keduanya,2031,0.40998495860275097
+pooled-4,Tidak ada keduanya,2033,0.40998495860275097
+pooled-4,Tidak ada keduanya,2034,0.40998495860275097
+pooled-4,Tidak ada keduanya,2039,0.40998495860275097
+pooled-4,Tidak ada keduanya,2040,0.40998495860275097
+pooled-4,Tidak ada keduanya,2048,0.40998495860275097
+pooled-4,Tidak ada keduanya,2065,0.40857121736618984
+pooled-4,Tidak ada keduanya,2071,0.40857121736618984
+pooled-4,Tidak ada keduanya,2075,0.40857121736618984
+pooled-4,Tidak ada keduanya,2081,0.40857121736618984
+pooled-4,Tidak ada keduanya,2083,0.40857121736618984
+pooled-4,Tidak ada keduanya,2095,0.40857121736618984
+pooled-4,Tidak ada keduanya,2098,0.40857121736618984
+pooled-4,Tidak ada keduanya,2104,0.40857121736618984
+pooled-4,Tidak ada keduanya,2115,0.40857121736618984
+pooled-4,Tidak ada keduanya,2131,0.40710680440071967
+pooled-4,Tidak ada keduanya,2133,0.40710680440071967
+pooled-4,Tidak ada keduanya,2135,0.40710680440071967
+pooled-4,Tidak ada keduanya,2143,0.40710680440071967
+pooled-4,Tidak ada keduanya,2144,0.40710680440071967
+pooled-4,Tidak ada keduanya,2159,0.40710680440071967
+pooled-4,Tidak ada keduanya,2163,0.40710680440071967
+pooled-4,Tidak ada keduanya,2169,0.40710680440071967
+pooled-4,Tidak ada keduanya,2173,0.40710680440071967
+pooled-4,Tidak ada keduanya,2177,0.40710680440071967
+pooled-4,Tidak ada keduanya,2178,0.40710680440071967
+pooled-4,Tidak ada keduanya,2180,0.40557055230864147
+pooled-4,Tidak ada keduanya,2181,0.40557055230864147
+pooled-4,Tidak ada keduanya,2182,0.40557055230864147
+pooled-4,Tidak ada keduanya,2187,0.40401664214653921
+pooled-4,Tidak ada keduanya,2188,0.40246273198443705
+pooled-4,Tidak ada keduanya,2190,0.40246273198443705
+pooled-4,Tidak ada keduanya,2197,0.40246273198443705
+pooled-4,Tidak ada keduanya,2206,0.40246273198443705
+pooled-4,Tidak ada keduanya,2209,0.40246273198443705
+pooled-4,Tidak ada keduanya,2211,0.40246273198443705
+pooled-4,Tidak ada keduanya,2223,0.4008719701979373
+pooled-4,Tidak ada keduanya,2224,0.4008719701979373
+pooled-4,Tidak ada keduanya,2227,0.4008719701979373
+pooled-4,Tidak ada keduanya,2245,0.4008719701979373
+pooled-4,Tidak ada keduanya,2247,0.4008719701979373
+pooled-4,Tidak ada keduanya,2252,0.4008719701979373
+pooled-4,Tidak ada keduanya,2254,0.4008719701979373
+pooled-4,Tidak ada keduanya,2256,0.39922905228728978
+pooled-4,Tidak ada keduanya,2257,0.39922905228728978
+pooled-4,Tidak ada keduanya,2261,0.39922905228728978
+pooled-4,Tidak ada keduanya,2262,0.39757250020311025
+pooled-4,Tidak ada keduanya,2272,0.39757250020311025
+pooled-4,Tidak ada keduanya,2289,0.39757250020311025
+pooled-4,Tidak ada keduanya,2290,0.39757250020311025
+pooled-4,Tidak ada keduanya,2294,0.39757250020311025
+pooled-4,Tidak ada keduanya,2298,0.39757250020311025
+pooled-4,Tidak ada keduanya,2304,0.39757250020311025
+pooled-4,Tidak ada keduanya,2313,0.39757250020311025
+pooled-4,Tidak ada keduanya,2314,0.39757250020311025
+pooled-4,Tidak ada keduanya,2318,0.39757250020311025
+pooled-4,Tidak ada keduanya,2321,0.39757250020311025
+pooled-4,Tidak ada keduanya,2322,0.39757250020311025
+pooled-4,Tidak ada keduanya,2328,0.39757250020311025
+pooled-4,Tidak ada keduanya,2332,0.39757250020311025
+pooled-4,Tidak ada keduanya,2334,0.39757250020311025
+pooled-4,Tidak ada keduanya,2343,0.39757250020311025
+pooled-4,Tidak ada keduanya,2352,0.39757250020311025
+pooled-4,Tidak ada keduanya,2353,0.39757250020311025
+pooled-4,Tidak ada keduanya,2355,0.39757250020311025
+pooled-4,Tidak ada keduanya,2358,0.39757250020311025
+pooled-4,Tidak ada keduanya,2359,0.39757250020311025
+pooled-4,Tidak ada keduanya,2367,0.39757250020311025
+pooled-4,Tidak ada keduanya,2370,0.39757250020311025
+pooled-4,Tidak ada keduanya,2372,0.39757250020311025
+pooled-4,Tidak ada keduanya,2373,0.39757250020311025
+pooled-4,Tidak ada keduanya,2374,0.39757250020311025
+pooled-4,Tidak ada keduanya,2375,0.39757250020311025
+pooled-4,Tidak ada keduanya,2379,0.39757250020311025
+pooled-4,Tidak ada keduanya,2380,0.39757250020311025
+pooled-4,Tidak ada keduanya,2381,0.39567023943658813
+pooled-4,Tidak ada keduanya,2383,0.39567023943658813
+pooled-4,Tidak ada keduanya,2385,0.39567023943658813
+pooled-4,Tidak ada keduanya,2386,0.39567023943658813
+pooled-4,Tidak ada keduanya,2389,0.39567023943658813
+pooled-4,Tidak ada keduanya,2392,0.39567023943658813
+pooled-4,Tidak ada keduanya,2394,0.39567023943658813
+pooled-4,Tidak ada keduanya,2403,0.39567023943658813
+pooled-4,Tidak ada keduanya,2408,0.39567023943658813
+pooled-4,Tidak ada keduanya,2414,0.39567023943658813
+pooled-4,Tidak ada keduanya,2419,0.39567023943658813
+pooled-4,Tidak ada keduanya,2423,0.39567023943658813
+pooled-4,Tidak ada keduanya,2424,0.39567023943658813
+pooled-4,Tidak ada keduanya,2426,0.39567023943658813
+pooled-4,Tidak ada keduanya,2427,0.39567023943658813
+pooled-4,Tidak ada keduanya,2433,0.39567023943658813
+pooled-4,Tidak ada keduanya,2438,0.39567023943658813
+pooled-4,Tidak ada keduanya,2439,0.39567023943658813
+pooled-4,Tidak ada keduanya,2440,0.39567023943658813
+pooled-4,Tidak ada keduanya,2443,0.3935543558032375
+pooled-4,Tidak ada keduanya,2446,0.3935543558032375
+pooled-4,Tidak ada keduanya,2453,0.3935543558032375
+pooled-4,Tidak ada keduanya,2455,0.3935543558032375
+pooled-4,Tidak ada keduanya,2462,0.3935543558032375
+pooled-4,Tidak ada keduanya,2470,0.3935543558032375
+pooled-4,Tidak ada keduanya,2479,0.3935543558032375
+pooled-4,Tidak ada keduanya,2487,0.3935543558032375
+pooled-4,Tidak ada keduanya,2497,0.3935543558032375
+pooled-4,Tidak ada keduanya,2501,0.3935543558032375
+pooled-4,Tidak ada keduanya,2505,0.3935543558032375
+pooled-4,Tidak ada keduanya,2510,0.3935543558032375
+pooled-4,Tidak ada keduanya,2516,0.3935543558032375
+pooled-4,Tidak ada keduanya,2525,0.3935543558032375
+pooled-4,Tidak ada keduanya,2531,0.39121177035202792
+pooled-4,Tidak ada keduanya,2535,0.39121177035202792
+pooled-4,Tidak ada keduanya,2542,0.39121177035202792
+pooled-4,Tidak ada keduanya,2555,0.39121177035202792
+pooled-4,Tidak ada keduanya,2562,0.39121177035202792
+pooled-4,Tidak ada keduanya,2571,0.39121177035202792
+pooled-4,Tidak ada keduanya,2573,0.39121177035202792
+pooled-4,Tidak ada keduanya,2575,0.39121177035202792
+pooled-4,Tidak ada keduanya,2578,0.39121177035202792
+pooled-4,Tidak ada keduanya,2587,0.39121177035202792
+pooled-4,Tidak ada keduanya,2596,0.39121177035202792
+pooled-4,Tidak ada keduanya,2599,0.39121177035202792
+pooled-4,Tidak ada keduanya,2603,0.39121177035202792
+pooled-4,Tidak ada keduanya,2614,0.39121177035202792
+pooled-4,Tidak ada keduanya,2617,0.39121177035202792
+pooled-4,Tidak ada keduanya,2618,0.39121177035202792
+pooled-4,Tidak ada keduanya,2630,0.38862096392585549
+pooled-4,Tidak ada keduanya,2645,0.38862096392585549
+pooled-4,Tidak ada keduanya,2649,0.38862096392585549
+pooled-4,Tidak ada keduanya,2651,0.38862096392585549
+pooled-4,Tidak ada keduanya,2662,0.38862096392585549
+pooled-4,Tidak ada keduanya,2680,0.38862096392585549
+pooled-4,Tidak ada keduanya,2688,0.38862096392585549
+pooled-4,Tidak ada keduanya,2689,0.38862096392585549
+pooled-4,Tidak ada keduanya,2694,0.38862096392585549
+pooled-4,Tidak ada keduanya,2695,0.38862096392585549
+pooled-4,Tidak ada keduanya,2697,0.38862096392585549
+pooled-4,Tidak ada keduanya,2706,0.38862096392585549
+pooled-4,Tidak ada keduanya,2709,0.38862096392585549
+pooled-4,Tidak ada keduanya,2714,0.38862096392585549
+pooled-4,Tidak ada keduanya,2716,0.38862096392585549
+pooled-4,Tidak ada keduanya,2718,0.38862096392585549
+pooled-4,Tidak ada keduanya,2722,0.38862096392585549
+pooled-4,Tidak ada keduanya,2727,0.38862096392585549
+pooled-4,Tidak ada keduanya,2729,0.38862096392585549
+pooled-4,Tidak ada keduanya,2733,0.38862096392585549
+pooled-4,Tidak ada keduanya,2742,0.38862096392585549
+pooled-4,Tidak ada keduanya,2743,0.38862096392585549
+pooled-4,Tidak ada keduanya,2756,0.38862096392585549
+pooled-4,Tidak ada keduanya,2759,0.38862096392585549
+pooled-4,Tidak ada keduanya,2769,0.38862096392585549
+pooled-4,Tidak ada keduanya,2776,0.38862096392585549
+pooled-4,Tidak ada keduanya,2777,0.38862096392585549
+pooled-4,Tidak ada keduanya,2778,0.38862096392585549
+pooled-4,Tidak ada keduanya,2780,0.38862096392585549
+pooled-4,Tidak ada keduanya,2782,0.38862096392585549
+pooled-4,Tidak ada keduanya,2783,0.38862096392585549
+pooled-4,Tidak ada keduanya,2785,0.38862096392585549
+pooled-4,Tidak ada keduanya,2788,0.38862096392585549
+pooled-4,Tidak ada keduanya,2801,0.38862096392585549
+pooled-4,Tidak ada keduanya,2808,0.38862096392585549
+pooled-4,Tidak ada keduanya,2810,0.38862096392585549
+pooled-4,Tidak ada keduanya,2812,0.38862096392585549
+pooled-4,Tidak ada keduanya,2813,0.38862096392585549
+pooled-4,Tidak ada keduanya,2833,0.38862096392585549
+pooled-4,Tidak ada keduanya,2834,0.38862096392585549
+pooled-4,Tidak ada keduanya,2847,0.38862096392585549
+pooled-4,Tidak ada keduanya,2863.1633627036003,0.38862096392585549
+pooled-4,Tidak ada keduanya,2867,0.38862096392585549
+pooled-4,Tidak ada keduanya,2870,0.38862096392585549
+pooled-4,Tidak ada keduanya,2884,0.38862096392585549
+pooled-4,Tidak ada keduanya,2904,0.38862096392585549
+pooled-4,Tidak ada keduanya,2910,0.38862096392585549
+pooled-4,Tidak ada keduanya,2918,0.38862096392585549
+pooled-4,Tidak ada keduanya,2928,0.38862096392585549
+pooled-4,Tidak ada keduanya,2958,0.38862096392585549
+pooled-4,Tidak ada keduanya,2972,0.38453021693716227
+pooled-4,Tidak ada keduanya,2976,0.38453021693716227
+pooled-4,Tidak ada keduanya,2985,0.38453021693716227
+pooled-4,Tidak ada keduanya,2990,0.38453021693716227
+pooled-4,Tidak ada keduanya,3022,0.38453021693716227
+pooled-4,Tidak ada keduanya,3023,0.38453021693716227
+pooled-4,Tidak ada keduanya,3025,0.38453021693716227
+pooled-4,Tidak ada keduanya,3041,0.38453021693716227
+pooled-4,Tidak ada keduanya,3042,0.38453021693716227
+pooled-4,Tidak ada keduanya,3048,0.38453021693716227
+pooled-4,Tidak ada keduanya,3060,0.38453021693716227
+pooled-4,Tidak ada keduanya,3070,0.38453021693716227
+pooled-4,Tidak ada keduanya,3078,0.38453021693716227
+pooled-4,Tidak ada keduanya,3080,0.38453021693716227
+pooled-4,Tidak ada keduanya,3081,0.38453021693716227
+pooled-4,Tidak ada keduanya,3098,0.38453021693716227
+pooled-4,Tidak ada keduanya,3104,0.37960034236104495
+pooled-4,Tidak ada keduanya,3108,0.37960034236104495
+pooled-4,Tidak ada keduanya,3123,0.37960034236104495
+pooled-4,Tidak ada keduanya,3129,0.37960034236104495
+pooled-4,Tidak ada keduanya,3131,0.37960034236104495
+pooled-4,Tidak ada keduanya,3132,0.37960034236104495
+pooled-4,Tidak ada keduanya,3156,0.37960034236104495
+pooled-4,Tidak ada keduanya,3169,0.37960034236104495
+pooled-4,Tidak ada keduanya,3205,0.37960034236104495
+pooled-4,Tidak ada keduanya,3218,0.37960034236104495
+pooled-4,Tidak ada keduanya,3222,0.37960034236104495
+pooled-4,Tidak ada keduanya,3241,0.37960034236104495
+pooled-4,Tidak ada keduanya,3242,0.37960034236104495
+pooled-4,Tidak ada keduanya,3246,0.37960034236104495
+pooled-4,Tidak ada keduanya,3257,0.37960034236104495
+pooled-4,Tidak ada keduanya,3259,0.37960034236104495
+pooled-4,Tidak ada keduanya,3270,0.37960034236104495
+pooled-4,Tidak ada keduanya,3347,0.37960034236104495
+pooled-4,Tidak ada keduanya,3379,0.37960034236104495
+pooled-4,Tidak ada keduanya,3407,0.37960034236104495
+pooled-4,Tidak ada keduanya,3416,0.37960034236104495
+pooled-4,Tidak ada keduanya,3443,0.37960034236104495
+pooled-4,Tidak ada keduanya,3445,0.37960034236104495
+pooled-4,Tidak ada keduanya,3448,0.37960034236104495
+pooled-4,Tidak ada keduanya,3475,0.37960034236104495
+pooled-4,Tidak ada keduanya,3502,0.37960034236104495
+pooled-4,Tidak ada keduanya,3505,0.37960034236104495
+pooled-4,Tidak ada keduanya,3507,0.37960034236104495
+pooled-4,Tidak ada keduanya,3523,0.37960034236104495
+pooled-4,Tidak ada keduanya,3554,0.37169200189518969
+pooled-4,Tidak ada keduanya,3615,0.37169200189518969
+pooled-4,Tidak ada keduanya,3618,0.37169200189518969
+pooled-4,Tidak ada keduanya,3632,0.37169200189518969
+pooled-4,Tidak ada keduanya,3644,0.37169200189518969
+pooled-4,Tidak ada keduanya,3651,0.37169200189518969
+pooled-4,Tidak ada keduanya,3700,0.37169200189518969
+pooled-4,Tidak ada keduanya,3720,0.37169200189518969
+pooled-4,Tidak ada keduanya,3731,0.37169200189518969
+pooled-4,Tidak ada keduanya,3770,0.37169200189518969
+pooled-4,Tidak ada keduanya,3798,0.37169200189518969
+pooled-4,Tidak ada keduanya,3820,0.37169200189518969
+pooled-4,Tidak ada keduanya,3970,0.37169200189518969
+pooled-4,Tidak ada keduanya,3972,0.37169200189518969
+pooled-4,Tidak ada keduanya,3978,0.37169200189518969
+pooled-4,Tidak ada keduanya,3990,0.37169200189518969
+pooled-4,Tidak ada keduanya,4032,0.37169200189518969
+pooled-4,Tidak ada keduanya,4044,0.37169200189518969
+pooled-4,Tidak ada keduanya,4061,0.37169200189518969
+pooled-4,Tidak ada keduanya,4079,0.37169200189518969
+pooled-4,Tidak ada keduanya,4091,0.37169200189518969
+pooled-4,Tidak ada keduanya,4117,0.37169200189518969
+pooled-4,Tidak ada keduanya,4128,0.37169200189518969
+pooled-4,Tidak ada keduanya,4141,0.37169200189518969
+pooled-4,Tidak ada keduanya,4216,0.37169200189518969
+pooled-4,Tidak ada keduanya,4260,0.37169200189518969
+pooled-4,Tidak ada keduanya,4279,0.37169200189518969
+pooled-4,Tidak ada keduanya,4313,0.37169200189518969
+pooled-4,Tidak ada keduanya,4347,0.37169200189518969
+pooled-4,Tidak ada keduanya,4349,0.37169200189518969
+pooled-4,Tidak ada keduanya,4395,0.37169200189518969
+pooled-4,Tidak ada keduanya,4407,0.37169200189518969
+pooled-4,Tidak ada keduanya,4446,0.37169200189518969
+pooled-4,Tidak ada keduanya,4488,0.37169200189518969
+pooled-4,Tidak ada keduanya,4515,0.37169200189518969
+pooled-4,Tidak ada keduanya,4537,0.37169200189518969
+pooled-4,Tidak ada keduanya,4557,0.37169200189518969
+pooled-4,Tidak ada keduanya,4587,0.37169200189518969
+pooled-4,Tidak ada keduanya,4922,0.37169200189518969
+pooled-4,Tidak ada keduanya,4961,0.37169200189518969
+pooled-4,Tidak ada keduanya,5077,0.37169200189518969
+pooled-4,Tidak ada keduanya,5154,0.37169200189518969
+pooled-4,Tidak ada keduanya,5184,0.37169200189518969
+pooled-4,Tidak ada keduanya,5248,0.24779466793012642
+pooled-4,Tidak ada keduanya,5344,0.24779466793012642
+pooled-4,Tidak ada keduanya,5384,0.24779466793012642

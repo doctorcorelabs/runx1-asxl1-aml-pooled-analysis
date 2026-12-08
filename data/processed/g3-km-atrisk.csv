@@ -1,0 +1,217 @@
+cohort,group,time,at_risk,time_unit
+GSE146173,geno 0,0,160,hari
+GSE146173,geno 0,365,121,hari
+GSE146173,geno 0,730,93,hari
+GSE146173,geno 0,1095,78,hari
+GSE146173,geno 0,1825,16,hari
+GSE146173,geno 0,3650,1,hari
+GSE146173,geno 1,0,20,hari
+GSE146173,geno 1,365,13,hari
+GSE146173,geno 1,730,9,hari
+GSE146173,geno 1,1095,7,hari
+GSE146173,geno 1,1825,1,hari
+GSE146173,geno 1,3650,1,hari
+GSE146173,geno 2,0,11,hari
+GSE146173,geno 2,365,8,hari
+GSE146173,geno 2,730,7,hari
+GSE146173,geno 2,1095,7,hari
+GSE146173,geno 2,1825,2,hari
+GSE146173,geno 2,3650,1,hari
+GSE146173,geno 3,0,14,hari
+GSE146173,geno 3,365,10,hari
+GSE146173,geno 3,730,6,hari
+GSE146173,geno 3,1095,5,hari
+GSE146173,geno 3,1825,2,hari
+GSE146173,geno 3,3650,1,hari
+GSE146173,either vs WT: either,0,45,hari
+GSE146173,either vs WT: either,365,29,hari
+GSE146173,either vs WT: either,730,20,hari
+GSE146173,either vs WT: either,1095,17,hari
+GSE146173,either vs WT: either,1825,3,hari
+GSE146173,either vs WT: either,3650,1,hari
+GSE146173,either vs WT: WT,0,160,hari
+GSE146173,either vs WT: WT,365,121,hari
+GSE146173,either vs WT: WT,730,93,hari
+GSE146173,either vs WT: WT,1095,78,hari
+GSE146173,either vs WT: WT,1825,16,hari
+GSE146173,either vs WT: WT,3650,1,hari
+TCGA-A,geno 0,0,114,hari
+TCGA-A,geno 0,365,57,hari
+TCGA-A,geno 0,730,30,hari
+TCGA-A,geno 0,1095,17,hari
+TCGA-A,geno 0,1825,3,hari
+TCGA-A,geno 0,3650,1,hari
+TCGA-A,geno 1,0,14,hari
+TCGA-A,geno 1,365,8,hari
+TCGA-A,geno 1,730,3,hari
+TCGA-A,geno 1,1095,1,hari
+TCGA-A,geno 1,1825,1,hari
+TCGA-A,geno 1,3650,1,hari
+TCGA-A,geno 2,0,3,hari
+TCGA-A,geno 2,365,3,hari
+TCGA-A,geno 2,730,2,hari
+TCGA-A,geno 2,1095,2,hari
+TCGA-A,geno 2,1825,1,hari
+TCGA-A,geno 2,3650,1,hari
+TCGA-A,geno 3,0,3,hari
+TCGA-A,geno 3,365,2,hari
+TCGA-A,geno 3,730,2,hari
+TCGA-A,geno 3,1095,1,hari
+TCGA-A,geno 3,1825,1,hari
+TCGA-A,geno 3,3650,1,hari
+TCGA-A,either vs WT: either,0,20,hari
+TCGA-A,either vs WT: either,365,12,hari
+TCGA-A,either vs WT: either,730,5,hari
+TCGA-A,either vs WT: either,1095,2,hari
+TCGA-A,either vs WT: either,1825,1,hari
+TCGA-A,either vs WT: either,3650,1,hari
+TCGA-A,either vs WT: WT,0,114,hari
+TCGA-A,either vs WT: WT,365,57,hari
+TCGA-A,either vs WT: WT,730,30,hari
+TCGA-A,either vs WT: WT,1095,17,hari
+TCGA-A,either vs WT: WT,1825,3,hari
+TCGA-A,either vs WT: WT,3650,1,hari
+BeatAML-baris,geno 0,0,312,hari
+BeatAML-baris,geno 0,365,170,hari
+BeatAML-baris,geno 0,730,112,hari
+BeatAML-baris,geno 0,1095,78,hari
+BeatAML-baris,geno 0,1825,42,hari
+BeatAML-baris,geno 0,3650,1,hari
+BeatAML-baris,geno 1,0,23,hari
+BeatAML-baris,geno 1,365,14,hari
+BeatAML-baris,geno 1,730,7,hari
+BeatAML-baris,geno 1,1095,5,hari
+BeatAML-baris,geno 1,1825,3,hari
+BeatAML-baris,geno 1,3650,1,hari
+BeatAML-baris,geno 2,0,13,hari
+BeatAML-baris,geno 2,365,6,hari
+BeatAML-baris,geno 2,730,5,hari
+BeatAML-baris,geno 2,1095,3,hari
+BeatAML-baris,geno 2,1825,2,hari
+BeatAML-baris,geno 2,3650,1,hari
+BeatAML-baris,geno 3,0,8,hari
+BeatAML-baris,geno 3,365,2,hari
+BeatAML-baris,geno 3,730,1,hari
+BeatAML-baris,geno 3,1095,1,hari
+BeatAML-baris,geno 3,1825,1,hari
+BeatAML-baris,geno 3,3650,1,hari
+BeatAML-baris,either vs WT: either,0,44,hari
+BeatAML-baris,either vs WT: either,365,20,hari
+BeatAML-baris,either vs WT: either,730,11,hari
+BeatAML-baris,either vs WT: either,1095,7,hari
+BeatAML-baris,either vs WT: either,1825,4,hari
+BeatAML-baris,either vs WT: either,3650,1,hari
+BeatAML-baris,either vs WT: WT,0,312,hari
+BeatAML-baris,either vs WT: WT,365,170,hari
+BeatAML-baris,either vs WT: WT,730,112,hari
+BeatAML-baris,either vs WT: WT,1095,78,hari
+BeatAML-baris,either vs WT: WT,1825,42,hari
+BeatAML-baris,either vs WT: WT,3650,1,hari
+BeatAML-subjek,geno 0,0,281,hari
+BeatAML-subjek,geno 0,365,151,hari
+BeatAML-subjek,geno 0,730,100,hari
+BeatAML-subjek,geno 0,1095,72,hari
+BeatAML-subjek,geno 0,1825,41,hari
+BeatAML-subjek,geno 0,3650,1,hari
+BeatAML-subjek,geno 1,0,19,hari
+BeatAML-subjek,geno 1,365,13,hari
+BeatAML-subjek,geno 1,730,7,hari
+BeatAML-subjek,geno 1,1095,5,hari
+BeatAML-subjek,geno 1,1825,3,hari
+BeatAML-subjek,geno 1,3650,1,hari
+BeatAML-subjek,geno 2,0,13,hari
+BeatAML-subjek,geno 2,365,6,hari
+BeatAML-subjek,geno 2,730,5,hari
+BeatAML-subjek,geno 2,1095,3,hari
+BeatAML-subjek,geno 2,1825,2,hari
+BeatAML-subjek,geno 2,3650,1,hari
+BeatAML-subjek,geno 3,0,7,hari
+BeatAML-subjek,geno 3,365,2,hari
+BeatAML-subjek,geno 3,730,1,hari
+BeatAML-subjek,geno 3,1095,1,hari
+BeatAML-subjek,geno 3,1825,1,hari
+BeatAML-subjek,geno 3,3650,1,hari
+BeatAML-subjek,either vs WT: either,0,39,hari
+BeatAML-subjek,either vs WT: either,365,19,hari
+BeatAML-subjek,either vs WT: either,730,11,hari
+BeatAML-subjek,either vs WT: either,1095,7,hari
+BeatAML-subjek,either vs WT: either,1825,4,hari
+BeatAML-subjek,either vs WT: either,3650,1,hari
+BeatAML-subjek,either vs WT: WT,0,281,hari
+BeatAML-subjek,either vs WT: WT,365,151,hari
+BeatAML-subjek,either vs WT: WT,730,100,hari
+BeatAML-subjek,either vs WT: WT,1095,72,hari
+BeatAML-subjek,either vs WT: WT,1825,41,hari
+BeatAML-subjek,either vs WT: WT,3650,1,hari
+AMLSG,geno 0,0,1194,hari
+AMLSG,geno 0,365,813,hari
+AMLSG,geno 0,730,614,hari
+AMLSG,geno 0,1095,533,hari
+AMLSG,geno 0,1825,325,hari
+AMLSG,geno 0,3650,44,hari
+AMLSG,geno 1,0,115,hari
+AMLSG,geno 1,365,74,hari
+AMLSG,geno 1,730,48,hari
+AMLSG,geno 1,1095,35,hari
+AMLSG,geno 1,1825,18,hari
+AMLSG,geno 1,3650,3,hari
+AMLSG,geno 2,0,52,hari
+AMLSG,geno 2,365,30,hari
+AMLSG,geno 2,730,18,hari
+AMLSG,geno 2,1095,16,hari
+AMLSG,geno 2,1825,9,hari
+AMLSG,geno 2,3650,5,hari
+AMLSG,geno 3,0,18,hari
+AMLSG,geno 3,365,11,hari
+AMLSG,geno 3,730,6,hari
+AMLSG,geno 3,1095,5,hari
+AMLSG,geno 3,1825,2,hari
+AMLSG,geno 3,3650,1,hari
+AMLSG,either vs WT: either,0,185,hari
+AMLSG,either vs WT: either,365,113,hari
+AMLSG,either vs WT: either,730,70,hari
+AMLSG,either vs WT: either,1095,54,hari
+AMLSG,either vs WT: either,1825,27,hari
+AMLSG,either vs WT: either,3650,7,hari
+AMLSG,either vs WT: WT,0,1194,hari
+AMLSG,either vs WT: WT,365,813,hari
+AMLSG,either vs WT: WT,730,614,hari
+AMLSG,either vs WT: WT,1095,533,hari
+AMLSG,either vs WT: WT,1825,325,hari
+AMLSG,either vs WT: WT,3650,44,hari
+GSE37642-primer,geno 0 (WT),0,311,hari
+GSE37642-primer,geno 0 (WT),365,155,hari
+GSE37642-primer,geno 0 (WT),730,114,hari
+GSE37642-primer,geno 0 (WT),1095,97,hari
+GSE37642-primer,geno 0 (WT),1825,80,hari
+GSE37642-primer,geno 0 (WT),3650,31,hari
+GSE37642-primer,geno 1 (RUNX1-mut),0,57,hari
+GSE37642-primer,geno 1 (RUNX1-mut),365,16,hari
+GSE37642-primer,geno 1 (RUNX1-mut),730,7,hari
+GSE37642-primer,geno 1 (RUNX1-mut),1095,4,hari
+GSE37642-primer,geno 1 (RUNX1-mut),1825,4,hari
+GSE37642-primer,geno 1 (RUNX1-mut),3650,2,hari
+GSE37642-sens-dual,geno 0 (WT),0,311,hari
+GSE37642-sens-dual,geno 0 (WT),365,155,hari
+GSE37642-sens-dual,geno 0 (WT),730,114,hari
+GSE37642-sens-dual,geno 0 (WT),1095,97,hari
+GSE37642-sens-dual,geno 0 (WT),1825,80,hari
+GSE37642-sens-dual,geno 0 (WT),3650,31,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),0,59,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),365,18,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),730,8,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),1095,5,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),1825,5,hari
+GSE37642-sens-dual,geno 1 (RUNX1-mut),3650,3,hari
+GSE37642-S3,geno 0 (WT),0,291,hari
+GSE37642-S3,geno 0 (WT),365,143,hari
+GSE37642-S3,geno 0 (WT),730,102,hari
+GSE37642-S3,geno 0 (WT),1095,87,hari
+GSE37642-S3,geno 0 (WT),1825,71,hari
+GSE37642-S3,geno 0 (WT),3650,27,hari
+GSE37642-S3,geno 1 (RUNX1-mut),0,57,hari
+GSE37642-S3,geno 1 (RUNX1-mut),365,16,hari
+GSE37642-S3,geno 1 (RUNX1-mut),730,7,hari
+GSE37642-S3,geno 1 (RUNX1-mut),1095,4,hari
+GSE37642-S3,geno 1 (RUNX1-mut),1825,4,hari
+GSE37642-S3,geno 1 (RUNX1-mut),3650,2,hari

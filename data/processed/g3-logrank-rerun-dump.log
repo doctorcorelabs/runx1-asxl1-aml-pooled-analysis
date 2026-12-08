@@ -1,0 +1,10 @@
+repl md5: 90441d6ac39a328264e31eda642d76fe
+repl sha256: 7093c61b711beeea81171fa9aa4cb512194a20b5588f6276afd9f11beab00c8a
+hitungan GSE146173 COCOK: {'n': 205, 'E': 114, 'r': 34, 'a': 25, 'dbl': 14, 'eth': 45, 'wt': 160}
+hitungan TCGA-A COCOK: {'n': 129, 'E': 90, 'r': 17, 'a': 6, 'dbl': 3, 'eth': 20, 'wt': 109}
+hitungan BeatAML-baris COCOK: {'n': 356, 'E': 169, 'r': 31, 'a': 21, 'dbl': 8, 'eth': 44, 'wt': 312}
+hitungan pooled COCOK: {'n': 690, 'E': 373, 'r': 82, 'a': 52, 'dbl': 25, 'eth': 109, 'wt': 581}
+ipd baris: 690
+ipd md5: 0b19ed4a91e3373a4e869c64ae92b42b
+ipd sha256: 623d971cf3c7078ea33e24d69a74f0c076f0ccfd7ed0645a1c4d7745fc3be0ac
+G3-LOGRANK-RERUN-DUMP SELESAI

@@ -1,0 +1,357 @@
+dbgap_rnaseq_sample,dbgap_subject_id,dbgap_dnaseq_sample,isDenovo,overallSurvival,os_days,vitalStatus,os_event,RUNX1,ASXL1,cons_r,cons_a,wes_r_dnaseq,wes_a_dnaseq,wes_r_trunc_dnaseq,wes_a_trunc_dnaseq,wes_r_subj,wes_a_subj,wes_r_trunc_subj,wes_a_trunc_subj
+BA2409R,2418,,TRUE,397.0,12084.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2865R,2271,,TRUE,3129.0,95246.76000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2751R,2518,,TRUE,3.0,91.32000000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2286R,2340,,TRUE,33.0,1004.5200000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3379R,2606,BA3379D,TRUE,3022.0,91989.68000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2887R,2038,,TRUE,2531.0,77043.64,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2068R,2469,BA2068D,TRUE,1112.0,33849.28,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3124R,2832,BA3124D,TRUE,1472.0,44807.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2449R,2081,,TRUE,158.0,4809.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2235R,2407,BA2235D,TRUE,2801.0,85262.44,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3038R,2278,BA3038D,TRUE,3041.0,92568.04000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3006R,2239,BA3006D,TRUE,439.0,13363.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2239R,2326,BA2239D,TRUE,2756.0,83892.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2782R,2235,BA2782D,TRUE,752.0,22890.88,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2649R,2097,BA2649D,TRUE,7.0,213.08,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2861R,2015,BA2861D,TRUE,2729.0,83070.76000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2909R,2509,BA2909D,TRUE,2662.0,81031.28,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2653R,2191,BA2653D,TRUE,273.0,8310.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2947R,2506,,TRUE,2487.0,75704.28,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2162R,2220,BA2162D,TRUE,129.0,3926.76,Dead,1.0,,ASXL1 (p.W583*; 47.9%),0,1,False,True,False,True,False,True,False,True
+BA2564R,2339,BA2564D,TRUE,540.0,16437.600000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3243R,2683,,TRUE,1051.0,31992.440000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2525R,2543,BA2525D,TRUE,420.0,12784.800000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2876R,2198,BA2542D,TRUE,719.0,21886.36,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2876R,2198,BA2876D,TRUE,719.0,21886.36,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2357R,2245,BA2357D,TRUE,1237.0,37654.28,Dead,1.0,RUNX1 (p.R201Q; 33.9%),,1,0,True,False,False,False,True,False,False,False
+BA2546R,2259,BA2546D,TRUE,228.0,6940.320000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2742R,2403,BA2742D,TRUE,2.0,60.88,Dead,1.0,RUNX1 (p.X205_splice; 56.7%),,1,0,True,False,True,False,True,False,True,False
+BA2742R,2403,BA2316D,TRUE,2.0,60.88,Dead,1.0,RUNX1 (p.X205_splice; 44.3%),,1,0,True,False,True,False,True,False,True,False
+BA2316R,2403,BA2742D,TRUE,2.0,60.88,Dead,1.0,RUNX1 (p.X205_splice; 56.7%),,1,0,True,False,True,False,True,False,True,False
+BA2316R,2403,BA2316D,TRUE,2.0,60.88,Dead,1.0,RUNX1 (p.X205_splice; 44.3%),,1,0,True,False,True,False,True,False,True,False
+BA2087R,2221,BA2087D,TRUE,1435.0,43681.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2148R,2128,BA2148D,TRUE,143.0,4352.92,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3178R,2789,,TRUE,179.0,5448.76,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2072R,2115,BA2072D,TRUE,1848.0,56253.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2733R,2408,BA2733D,TRUE,920.0,28004.800000000003,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2733R,2408,BA2193D,TRUE,920.0,28004.800000000003,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2069R,2179,BA2069D,TRUE,246.0,7488.240000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2600R,2254,BA2600D,TRUE,1021.0,31079.24,Alive,0.0,RUNX1 (p.P430S; 60.0%)|RUNX1 (p.R166*; 41.2%),,1,0,True,False,True,False,True,False,True,False
+BA3230R,2777,BA3230D,TRUE,329.0,10014.76,Dead,1.0,,ASXL1 (p.E635Rfs*15; 22.0%),0,1,False,True,False,True,False,True,False,True
+BA2731R,2036,BA2731D,TRUE,1346.0,40972.240000000005,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2294R,2499,BA2294D,TRUE,239.0,7275.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2816R,2016,BA2816D,TRUE,605.0,18416.2,Alive,0.0,RUNX1 (p.R201*; 33.3%),,1,0,True,False,True,False,True,False,True,False
+BA2631R,2369,BA2631D,TRUE,2769.0,84288.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2023R,2075,BA2023D,TRUE,386.0,11749.84,Dead,1.0,,ASXL1 (p.G646Wfs*12; 27.3%),0,1,False,True,False,True,False,True,False,True
+BA2485R,2540,,TRUE,1389.0,42281.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2485R,2540,BA2254D,TRUE,1389.0,42281.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2455R,2373,BA2455D,TRUE,33.0,1004.5200000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2325R,2492,BA2325D,TRUE,29.0,882.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2511R,2567,BA2511D,TRUE,1008.0,30683.52,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2505R,2023,BA2834D,TRUE,262.0,7975.280000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2505R,2023,,TRUE,262.0,7975.280000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2871R,2273,BA2871D,TRUE,10.0,304.40000000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2227R,2345,BA2227D,TRUE,713.0,21703.72,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2603R,2314,BA2603D,TRUE,2438.0,74212.72,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2808R,2300,BA2808D,TRUE,198.0,6027.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2482R,2067,BA2482D,TRUE,2453.0,74669.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2747R,2205,BA2747D,TRUE,357.0,10867.08,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2561R,2231,BA2561D,TRUE,335.0,10197.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2561R,2231,BA2977D,TRUE,335.0,10197.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2094R,2231,BA2561D,TRUE,335.0,10197.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2094R,2231,BA2977D,TRUE,335.0,10197.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2567R,2162,BA2567D,TRUE,1005.0,30592.2,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2956R,2123,BA2956D,TRUE,421.0,12815.24,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2474R,2029,BA2474D,TRUE,1373.0,41794.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2065R,2029,BA2474D,TRUE,1373.0,41794.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2110R,2305,BA2110D,TRUE,439.0,13363.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2992R,2348,BA2992D,TRUE,36.0,1095.8400000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2063R,2165,BA2063D,TRUE,973.0,29618.120000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2772R,2397,BA2772D,TRUE,71.0,2161.2400000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2935R,2130,BA2935D,TRUE,705.0,21460.2,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2260R,2447,BA2260D,TRUE,1250.0,38050.0,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2787R,2447,BA2260D,TRUE,1250.0,38050.0,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2524R,2134,BA2524D,TRUE,839.0,25539.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2811R,2448,BA2811D,TRUE,2197.0,66876.68000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2928R,2490,BA2928D,TRUE,1705.0,51900.200000000004,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2651R,2160,BA2651D,TRUE,826.0,25143.440000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2619R,2184,BA2619D,TRUE,167.0,5083.4800000000005,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3013R,2457,BA3013D,TRUE,228.0,6940.320000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3013R,2457,BA2278D,TRUE,228.0,6940.320000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2405R,2354,BA2018D,TRUE,342.0,10410.48,Dead,1.0,,,0,0,False,False,False,False,True,False,True,False
+BA2405R,2354,BA2405D,TRUE,342.0,10410.48,Dead,1.0,RUNX1 (p.Q262*; 72.4%),,1,0,True,False,True,False,True,False,True,False
+BA2856R,2376,BA2856D,TRUE,1022.0,31109.68,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2377R,2385,BA2377D,TRUE,1156.0,35188.64,Alive,0.0,,ASXL1 (p.D943Qfs*6; 38.5%),0,1,False,True,False,True,False,True,False,True
+BA3023R,2149,BA3023D,TRUE,791.0,24078.04,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3023R,2149,BA2074D,TRUE,791.0,24078.04,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2095R,2054,,TRUE,33.0,1004.5200000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2962R,2558,BA2962D,TRUE,327.0,9953.880000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2688R,2289,BA2688D,TRUE,137.0,4170.28,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2420R,2106,BA2420D,TRUE,470.0,14306.800000000001,Dead,1.0,RUNX1 (p.H242Afs*14; 24.5%),,1,0,True,False,True,False,True,False,True,False
+BA2053R,2370,BA2053D,TRUE,595.0,18111.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2081R,2358,BA2081D,TRUE,2485.0,75643.40000000001,Alive,0.0,RUNX1 (p.R162K; 82.0%),,1,0,True,False,False,False,True,False,False,False
+BA2354R,2050,BA2354D,TRUE,1348.0,41033.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3273R,2729,BA3273D,TRUE,560.0,17046.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2893R,2455,BA2893D,TRUE,254.0,7731.76,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2044R,2267,BA2044D,TRUE,245.0,7457.8,Dead,1.0,RUNX1 (p.Y377*; 11.5%)|RUNX1 (p.I114Afs*25; 33.0%),,1,0,True,False,True,False,True,False,True,False
+BA2908R,2516,BA2908D,TRUE,666.0,20273.04,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2054R,2058,BA2054D,TRUE,1168.0,35553.92,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2041R,2121,BA2041D,TRUE,1101.0,33514.44,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2096R,2121,BA2041D,TRUE,1101.0,33514.44,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2464R,2575,BA2464D,TRUE,2505.0,76252.2,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2541R,2484,BA2541D,TRUE,216.0,6575.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2843R,2178,BA2843D,TRUE,67.0,2039.48,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2497R,2517,BA2497D,TRUE,162.0,4931.280000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2718R,2119,BA2718D,TRUE,2423.0,73756.12000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2575R,2043,BA2575D,TRUE,15.0,456.6,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2593R,2461,,TRUE,21.0,639.24,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2791R,2573,BA2791D,TRUE,211.0,6422.84,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2620R,2150,BA2620D,TRUE,2426.0,73847.44,Alive,0.0,,ASXL1 (p.R549Pfs*2; 42.0%),0,1,False,True,False,True,False,True,False,True
+BA2629R,2486,BA2629D,TRUE,104.0,3165.76,Dead,1.0,RUNX1 (p.R250Lfs*13; 50.0%),,1,0,True,False,True,False,True,False,True,False
+BA2682R,2103,BA2682D,TRUE,320.0,9740.800000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2276R,2294,BA2276D,TRUE,364.0,11080.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2709R,2346,BA2709D,TRUE,1024.0,31170.56,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2806R,2285,BA2806D,TRUE,1016.0,30927.04,Alive,0.0,,ASXL1 (p.G645Vfs*58; 8.0%),0,1,False,True,False,True,False,True,False,True
+BA2479R,2362,BA3028D,TRUE,1044.0,31779.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2479R,2362,,TRUE,1044.0,31779.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2281R,2303,,TRUE,35.0,1065.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2932R,2069,BA2932D,TRUE,2383.0,72538.52,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2123R,2000,BA2123D,TRUE,269.0,8188.360000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2844R,2275,BA2844D,TRUE,195.0,5935.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2660R,2170,BA2660D,TRUE,245.0,7457.8,Dead,1.0,RUNX1 (p.R250Lfs*13; 46.7%),,1,0,True,False,True,False,True,False,True,False
+BA2836R,2242,BA2836D,TRUE,430.0,13089.2,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2714R,2366,BA2714D,TRUE,870.0,26482.800000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3317R,2366,BA2714D,TRUE,870.0,26482.800000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2440R,2263,BA2440D,TRUE,31.0,943.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2036R,2445,BA2036D,TRUE,21.0,639.24,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2952R,2114,BA2952D,TRUE,2272.0,69159.68000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2410R,2495,BA2410D,TRUE,81.0,2465.6400000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2139R,2342,BA2139D,TRUE,939.0,28583.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2051R,2464,BA2051D,TRUE,581.0,17685.64,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2748R,2566,BA2748D,TRUE,2143.0,65232.920000000006,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2577R,2566,BA2748D,TRUE,2143.0,65232.920000000006,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2868R,2442,BA2868D,TRUE,250.0,7610.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3011R,2236,BA3011D,TRUE,2104.0,64045.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2052R,2412,BA2052D,TRUE,288.0,8766.720000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2510R,2073,BA2510D,TRUE,210.0,6392.400000000001,Dead,1.0,,ASXL1 (p.W960*; 48.8%),0,1,False,True,False,True,False,True,False,True
+BA2374R,2487,BA2374D,TRUE,2180.0,66359.2,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2675R,2133,BA2675D,TRUE,2095.0,63771.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2031R,2387,BA2031D,TRUE,1937.0,58962.280000000006,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2198R,2338,BA2933D,TRUE,42.0,1278.48,Dead,1.0,RUNX1 (p.R166Q; 41.5%)|RUNX1 (p.R162K; 47.6%),ASXL1 (p.E635Rfs*15; 20.2%),1,1,True,True,False,True,True,True,False,True
+BA2198R,2338,BA2198D,TRUE,42.0,1278.48,Dead,1.0,RUNX1 (p.R166Q; 46.0%)|RUNX1 (p.R162K; 44.5%),ASXL1 (p.E635Rfs*15; 10.5%),1,1,True,True,False,True,True,True,False,True
+BA2066R,2066,BA2066D,TRUE,317.0,9649.48,Dead,1.0,,ASXL1 (p.R693*; 19.8%),0,1,False,True,False,True,False,True,False,True
+BA2459R,2350,BA2459D,TRUE,45.0,1369.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2559R,2329,BA2559D,TRUE,878.0,26726.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2093R,2343,BA2093D,TRUE,628.0,19116.32,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2000R,2304,BA2000D,TRUE,633.0,19268.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2425R,2532,BA2425D,TRUE,314.0,9558.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2386R,2292,BA2386D,TRUE,633.0,19268.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2879R,2292,BA2386D,TRUE,633.0,19268.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3400R,2292,BA2386D,TRUE,633.0,19268.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2035R,2424,BA2035D,TRUE,2182.0,66420.08,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2760R,2524,BA2760D,TRUE,36.0,1095.8400000000001,Dead,1.0,RUNX1 (p.D198N; 35.5%),,1,0,True,False,False,False,True,False,False,False
+BA2201R,2291,BA2201D,TRUE,861.0,26208.84,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2113R,2088,BA2113D,TRUE,25.0,761.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2955R,2039,BA2955D,TRUE,2175.0,66207.0,Alive,0.0,RUNX1 (p.P240Qfs*22; 40.0%),,1,0,True,False,True,False,True,False,True,False
+BA2322R,2060,BA2322D,TRUE,1937.0,58962.280000000006,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2020R,2065,BA2020D,TRUE,762.0,23195.280000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2226R,2014,BA2226D,TRUE,1833.0,55796.520000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2376R,2513,BA2376D,TRUE,1891.0,57562.04,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2121R,2356,BA2121D,TRUE,552.0,16802.88,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2944R,2577,BA2944D,TRUE,747.0,22738.68,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2046R,2265,BA2046D,TRUE,496.0,15098.24,Alive,0.0,RUNX1 (N260fs*223+; MAF 26%),,1,0,False,False,False,False,False,False,False,False
+BA2972R,2111,BA2972D,TRUE,2163.0,65841.72,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2978R,2411,BA2978D,TRUE,2083.0,63406.520000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2851R,2437,BA2851D,TRUE,128.0,3896.32,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2024R,2122,BA2024D,TRUE,33.0,1004.5200000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2271R,2386,BA2271D,TRUE,1957.0,59571.08,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3004R,2420,BA3004D,TRUE,26.0,791.44,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2662R,2393,BA2662D,TRUE,1962.0,59723.280000000006,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2658R,2218,BA2658D,TRUE,2133.0,64928.520000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2512R,2257,BA2512D,TRUE,179.0,5448.76,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2109R,2251,BA2109D,TRUE,585.0,17807.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2242R,2507,BA2242D,TRUE,2027.0,61701.880000000005,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2132R,2140,BA2132D,TRUE,37.0,1126.28,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2521R,2433,BA2521D,TRUE,319.0,9710.36,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2639R,2368,BA2639D,TRUE,2075.0,63163.0,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2775R,2138,BA2775D,TRUE,647.0,19694.68,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2399R,2196,BA2399D,TRUE,668.0,20333.920000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3322R,2009,BA2451D,TRUE,581.0,17685.64,Dead,1.0,RUNX1 (p.E223*; 41.0%),,1,0,True,False,True,False,True,False,True,False
+BA3001R,2344,BA3001D,TRUE,1910.0,58140.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2311R,2222,BA2311D,TRUE,653.0,19877.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3040R,2183,BA3040D,TRUE,238.0,7244.72,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2724R,2041,BA2724D,TRUE,34.0,1034.96,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2821R,2145,BA2821D,TRUE,542.0,16498.48,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2233R,2316,BA2233D,TRUE,95.0,2891.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2501R,2031,BA2501D,TRUE,604.0,18385.760000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2301R,2197,BA2301D,TRUE,673.0,20486.120000000003,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2621R,2347,BA2621D,TRUE,14.0,426.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2866R,2465,BA2866D,TRUE,192.0,5844.4800000000005,Alive,0.0,RUNX1 (p.S322Ffs*278; 45.9%),,1,0,True,False,True,False,True,False,True,False
+BA2477R,2219,BA2477D,TRUE,864.0,26300.16,Dead,1.0,,,0,0,False,False,False,False,False,True,False,True
+BA2244R,2219,BA2477D,TRUE,864.0,26300.16,Dead,1.0,,,0,0,False,False,False,False,False,True,False,True
+BA3089R,2219,BA2477D,TRUE,864.0,26300.16,Dead,1.0,,,0,0,False,False,False,False,False,True,False,True
+BA2400R,2426,BA2400D,TRUE,1856.0,56496.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2762R,2061,BA2762D,TRUE,603.0,18355.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2312R,2537,BA2312D,TRUE,169.0,5144.360000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2211R,2471,BA2211D,TRUE,142.0,4322.4800000000005,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2171R,2321,BA2171D,TRUE,4.0,121.76,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2746R,2522,BA2746D,TRUE,323.0,9832.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2588R,2441,BA2588D,TRUE,597.0,18172.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2296R,2497,BA2296D,TRUE,1950.0,59358.0,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2300R,2037,BA2300D,TRUE,1.0,30.44,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2528R,2531,BA2528D,TRUE,1936.0,58931.840000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2646R,2535,BA2646D,TRUE,1719.0,52326.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2926R,2185,BA2926D,TRUE,278.0,8462.32,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2272R,2052,BA2272D,TRUE,1905.0,57988.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2306R,2085,,TRUE,424.0,12906.560000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2842R,2085,,TRUE,424.0,12906.560000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2855R,2085,,TRUE,424.0,12906.560000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2040R,2085,,TRUE,424.0,12906.560000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2022R,2318,BA2022D,TRUE,559.0,17015.96,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2037R,2182,BA2037D,TRUE,291.0,8858.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2184R,2320,BA2184D,TRUE,582.0,17716.08,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3009R,2213,BA3009D,TRUE,1610.0,49008.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2442R,2549,BA2442D,TRUE,13.0,395.72,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2570R,2367,BA2570D,TRUE,9.0,273.96000000000004,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2098R,2414,BA2098D,TRUE,1830.0,55705.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2778R,2083,BA2778D,TRUE,1801.0,54822.44,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3153R,2664,BA3153D,TRUE,455.0,13850.2,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2704R,2255,BA2704D,TRUE,8.0,243.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2584R,2422,BA2584D,TRUE,427.0,12997.880000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3079R,2830,BA3079D,TRUE,23.0,700.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2361R,2444,BA2361D,TRUE,428.0,13028.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2079R,2224,BA2987D,TRUE,559.0,17015.96,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3099R,2224,BA2987D,TRUE,559.0,17015.96,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2472R,2546,BA2472D,TRUE,372.0,11323.68,Dead,1.0,RUNX1 (p.L89Pfs*49; 15.8%),,1,0,True,False,True,False,True,False,True,False
+BA2047R,2467,BA2047D,TRUE,1542.0,46938.48,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2101R,2483,BA2101D,TRUE,35.0,1065.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2175R,2382,BA2175D,TRUE,373.0,11354.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2507R,2377,BA2507D,TRUE,402.0,12236.880000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2563R,2493,BA2563D,TRUE,398.0,12115.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2984R,2520,BA2984D,TRUE,581.0,17685.64,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA2644R,2280,BA2644D,TRUE,306.0,9314.640000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2644R,2280,BA2011D,TRUE,306.0,9314.640000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2011R,2280,BA2644D,TRUE,306.0,9314.640000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2011R,2280,BA2011D,TRUE,306.0,9314.640000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2217R,2538,BA2217D,TRUE,214.0,6514.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2454R,2234,BA2454D,TRUE,31.0,943.64,Dead,1.0,RUNX1 (p.S322*; 51.4%),ASXL1 (p.R693*; 50.0%),1,1,True,True,True,True,True,True,True,True
+BA2135R,2547,BA2135D,TRUE,122.0,3713.6800000000003,Alive,0.0,,ASXL1 (p.G646Wfs*12; 32.6%),0,1,False,True,False,True,False,True,False,True
+BA2914R,2508,BA2914D,TRUE,1586.0,48277.840000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2500R,2120,BA2500D,TRUE,28.0,852.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3108R,2673,BA3108D,TRUE,1640.0,49921.6,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA2590R,2131,BA2590D,TRUE,282.0,8584.08,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3410R,2695,BA3410D,TRUE,250.0,7610.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3118R,2709,BA3118D,TRUE,279.0,8492.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3206R,2668,BA3206D,TRUE,1220.0,37136.8,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3217R,2624,BA3217D,TRUE,293.0,8918.92,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3405R,2701,BA3405D,TRUE,177.0,5387.88,Alive,0.0,RUNX1 (p.D198G; 94.2%),ASXL1 (p.G646Wfs*12; 30.1%),1,1,True,True,False,True,True,True,False,True
+BA3306R,2811,BA3306D,TRUE,289.0,8797.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3413R,2666,BA3413D,TRUE,153.0,4657.320000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3451R,2780,BA3451D,TRUE,1181.0,35949.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3286R,2645,BA3286D,TRUE,104.0,3165.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3221R,2645,BA3286D,TRUE,104.0,3165.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3212R,2727,BA3212D,TRUE,855.0,26026.2,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3103R,2790,BA3103D,TRUE,225.0,6849.0,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3271R,2792,BA3271D,TRUE,23.0,700.12,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3152R,2758,BA3152D,TRUE,5.0,152.20000000000002,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3095R,2626,BA3095D,TRUE,1512.0,46025.28,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3251R,2815,BA3251D,TRUE,14.0,426.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3362R,2655,BA3362D,TRUE,24.0,730.5600000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3135R,2733,BA3135D,TRUE,48.0,1461.1200000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3098R,2630,BA3098D,TRUE,119.0,3622.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3435R,2613,BA3435D,TRUE,135.0,4109.400000000001,Dead,1.0,RUNX1 (p.T246Hfs*15; 25.0%),ASXL1 (p.G646Wfs*12; 30.2%),1,1,True,True,True,True,True,True,True,True
+BA3261R,2633,BA3261D,TRUE,289.0,8797.16,Dead,1.0,,ASXL1 (p.A752Lfs*20; 43.9%),0,1,False,True,False,True,False,True,False,True
+BA3203R,2767,BA3203D,TRUE,310.0,9436.4,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3299R,2608,BA3299D,TRUE,263.0,8005.72,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3347R,2708,BA3347D,TRUE,233.0,7092.52,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3126R,2686,BA3126D,TRUE,1580.0,48095.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3085R,2785,BA3085D,TRUE,1523.0,46360.12,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3171R,2719,BA3171D,TRUE,402.0,12236.880000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3277R,2818,BA3277D,TRUE,211.0,6422.84,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3433R,2681,BA3433D,TRUE,215.0,6544.6,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3374R,2617,BA3374D,TRUE,316.0,9619.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3403R,2617,BA3374D,TRUE,316.0,9619.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3222R,2617,BA3374D,TRUE,316.0,9619.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3167R,2704,BA3167D,TRUE,162.0,4931.280000000001,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3269R,2622,BA3269D,TRUE,61.0,1856.8400000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3156R,2702,BA3156D,TRUE,50.0,1522.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3421R,2659,BA3421D,TRUE,181.0,5509.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3232R,2714,BA3232D,TRUE,370.0,11262.800000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3289R,2677,BA3289D,TRUE,177.0,5387.88,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3384R,2736,BA3384D,TRUE,1512.0,46025.28,Alive,0.0,RUNX1 (p.P49T; MAF 69%),,1,0,False,False,False,False,False,False,False,False
+BA3427R,2807,BA3427D,TRUE,117.0,3561.48,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3436R,2755,BA3436D,TRUE,1510.0,45964.4,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3162R,2740,BA3162D,TRUE,99.0,3013.56,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3352R,2699,BA3352D,TRUE,22.0,669.6800000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3084R,2694,BA3084D,TRUE,328.0,9984.32,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3149R,2597,BA3149D,TRUE,27.0,821.88,Dead,1.0,RUNX1 (p.M267Ifs*44; 77.6%),ASXL1 (p.E635Rfs*15; 16.4%),1,1,True,True,True,True,True,True,True,True
+BA3180R,2770,BA3180D,TRUE,116.0,3531.04,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3255R,2725,BA3255D,TRUE,272.0,8279.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3438R,2834,BA3438D,TRUE,65.0,1978.6000000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3431R,2647,BA3431D,TRUE,68.0,2069.92,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3181R,2667,BA3181D,TRUE,212.0,6453.280000000001,Alive,0.0,,ASXL1 (p.R634Kfs*24; 38.6%),0,1,False,True,False,True,False,True,False,True
+BA3341R,2628,BA3341D,TRUE,52.0,1582.88,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3191R,2700,BA3191D,TRUE,546.0,16620.24,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3197R,2738,BA3197D,TRUE,10.0,304.40000000000003,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3448R,2752,BA3448D,TRUE,1455.0,44290.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3453R,2764,BA3453D,TRUE,19.0,578.36,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3406R,2796,BA3406D,TRUE,30.0,913.2,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3334R,2640,BA3334D,TRUE,47.0,1430.68,Alive,0.0,,ASXL1 (p.C687Yfs*30; 45.2%),0,1,False,True,False,True,False,True,False,True
+BA3447R,2669,BA3447D,TRUE,249.0,7579.56,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3116R,2810,BA3116D,TRUE,83.0,2526.52,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3280R,2648,BA3280D,TRUE,82.0,2496.08,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3185R,2769,BA3185D,TRUE,75.0,2283.0,Alive,0.0,RUNX1 (p.H105Afs*33; 41.2%)|RUNX1 (p.T104R; 53.3%),ASXL1 (p.G646Wfs*12; 33.3%),1,1,True,True,True,True,True,True,True,True
+BA3094R,2660,BA3094D,TRUE,1386.0,42189.840000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3318R,2593,BA3318D,TRUE,13.0,395.72,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3216R,2632,BA3216D,TRUE,16.0,487.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3332R,2748,BA3332D,TRUE,720.0,21916.8,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3319R,2707,BA3319D,TRUE,1409.0,42889.96,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3328R,2741,BA3328D,TRUE,167.0,5083.4800000000005,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3142R,2612,BA3142D,TRUE,214.0,6514.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3381R,2754,BA3381D,TRUE,486.0,14793.84,Dead,1.0,RUNX1 (p.F259Sfs*338; 18.3%),ASXL1 (p.G646Wfs*12; 32.0%),1,1,True,True,True,True,True,True,True,True
+BA3305R,2634,BA3305D,TRUE,394.0,11993.36,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3189R,2676,BA3189D,TRUE,1356.0,41276.64,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3264R,2603,BA3264D,TRUE,1253.0,38141.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3225R,2658,BA3225D,TRUE,16.0,487.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3422R,2636,BA3422D,TRUE,521.0,15859.24,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3213R,2817,BA3213D,TRUE,536.0,16315.84,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3415R,2825,BA3415D,TRUE,14.0,426.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3270R,2814,BA3270D,TRUE,432.0,13150.08,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3324R,2625,BA3324D,TRUE,200.0,6088.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3335R,2602,BA3335D,TRUE,514.0,15646.16,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3297R,2657,BA3297D,TRUE,1159.0,35279.96,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3227R,2650,BA3227D,TRUE,1188.0,36162.72,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3250R,2718,BA3250D,TRUE,22.0,669.6800000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3177R,2793,BA3177D,TRUE,1.0,30.44,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3315R,2812,BA3315D,TRUE,127.0,3865.88,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3182R,2804,BA3182D,TRUE,1076.0,32753.440000000002,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3078R,2737,BA3078D,TRUE,24.0,730.5600000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3386R,2654,BA3386D,TRUE,1046.0,31840.24,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3176R,2765,BA3176D,TRUE,326.0,9923.44,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3258R,2739,BA3258D,TRUE,1130.0,34397.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3446R,2739,BA3258D,TRUE,1130.0,34397.200000000004,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3136R,2649,BA3136D,TRUE,529.0,16102.76,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3234R,2688,BA3234D,TRUE,91.0,2770.04,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3087R,2693,BA3087D,TRUE,1073.0,32662.120000000003,Alive,0.0,,ASXL1 (p.D821Efs*15; 26.7%)|ASXL1 (p.D821Wfs*6; 20.1%),0,1,False,True,False,True,False,True,False,True
+BA3454R,2679,BA3454D,TRUE,14.0,426.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3302R,2805,BA3302D,TRUE,541.0,16468.04,Dead,1.0,RUNX1 (p.D198N; 47.7%),,1,0,True,False,False,False,True,False,False,False
+BA3242R,2805,BA3302D,TRUE,541.0,16468.04,Dead,1.0,RUNX1 (p.D198N; 47.7%),,1,0,True,False,False,False,True,False,False,False
+BA3117R,2629,BA3117D,TRUE,1064.0,32388.16,Alive,0.0,RUNX1 (p.R166Q; VAF 6%),,1,0,False,False,False,False,False,False,False,False
+BA3266R,2672,BA3266D,TRUE,28.0,852.32,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3268R,2773,BA3268D,TRUE,1028.0,31292.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3353R,2696,BA3353D,TRUE,972.0,29587.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3312R,2703,BA3312D,TRUE,472.0,14367.68,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3119R,2778,BA3119D,TRUE,784.0,23864.960000000003,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3219R,2731,BA3219D,TRUE,4.0,121.76,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3351R,2623,BA3351D,TRUE,927.0,28217.88,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3357R,2788,BA3357D,TRUE,583.0,17746.52,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3310R,2716,BA3310D,TRUE,17.0,517.48,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3200R,2665,BA3200D,TRUE,425.0,12937.0,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3146R,2776,BA3146D,TRUE,140.0,4261.6,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3376R,2781,BA3376D,TRUE,803.0,24443.32,Alive,0.0,,,0,0,False,False,False,False,False,False,False,False
+BA3137R,2759,BA3137D,TRUE,751.0,22860.440000000002,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3300R,2595,BA3300D,TRUE,314.0,9558.16,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3375R,2749,BA3375D,TRUE,171.0,5205.24,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3385R,2594,BA3385D,TRUE,264.0,8036.160000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False
+BA3416R,2607,BA3416D,TRUE,24.0,730.5600000000001,Dead,1.0,,,0,0,False,False,False,False,False,False,False,False

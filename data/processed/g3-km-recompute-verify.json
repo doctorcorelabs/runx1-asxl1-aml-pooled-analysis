@@ -1,0 +1,1095 @@
+{
+  "pekerja": "G3-KM-RECOMPUTE-TET2",
+  "tanggal": "2026-12-08",
+  "sumber_pipeline": "g3-cox-repl-tet2.py (potong sebelum cek-hitungan; D-21/D-23/D-28 + TET2-rebuild ikut)",
+  "berkas_mutasi_tcga": "/data/home/icksh-p1/data/processed/tet2-rebuild-20261208/tcga-mutations-cbioportal-tet2.csv",
+  "berkas_mutasi_tcga_sha256": "53a2fc3777131b6756a743b4e13636cee56185944c4ae17444feac5f0310a3c6",
+  "lifelines": "0.30.3",
+  "konvensi_median": "first-crossing (waktu pertama S <= 0,5)",
+  "ci_method": "Brookmeyer-Crowley, inversi CI 95 persen survival log-log Greenwood; dicek silang Greenwood dari nol; median_survival_times tidak ada di lifelines 0.30.3",
+  "definisi_atrisk": "n_risk = #{time >= t}, dihitung langsung dari IPD (bukan lookup lifelines); definisi baku D-C84",
+  "grid_hari": [
+    0,
+    365,
+    730,
+    1095,
+    1825,
+    3650
+  ],
+  "kasus_tcga_baru": {
+    "TCGA-AB-2876": {
+      "os_months_tugas_2des": 40.08,
+      "os_months_exact": 40.07627314,
+      "meninggal": false,
+      "time_hari": 1219.9217543816,
+      "runx1": 0,
+      "asxl1": 0
+    },
+    "TCGA-AB-2937": {
+      "os_months_tugas_2des": 7.07,
+      "os_months_exact": 7.068415689,
+      "meninggal": true,
+      "time_hari": 215.16257357316002,
+      "runx1": 0,
+      "asxl1": 0
+    },
+    "TCGA-AB-2964": {
+      "os_months_tugas_2des": 41.98,
+      "os_months_exact": 41.98310156,
+      "meninggal": false,
+      "time_hari": 1277.9656114864001,
+      "runx1": 0,
+      "asxl1": 0
+    },
+    "TCGA-AB-2971": {
+      "os_months_tugas_2des": 26.04,
+      "os_months_exact": 26.03807082,
+      "meninggal": true,
+      "time_hari": 792.5988757608001,
+      "runx1": 0,
+      "asxl1": 0
+    },
+    "TCGA-AB-2996": {
+      "os_months_tugas_2des": 51.98,
+      "os_months_exact": 51.97751258,
+      "meninggal": false,
+      "time_hari": 1582.1954829352,
+      "runx1": 0,
+      "asxl1": 0
+    }
+  },
+  "kasus_tcga_baru_ditambah": [
+    "TCGA-AB-2876",
+    "TCGA-AB-2937",
+    "TCGA-AB-2964",
+    "TCGA-AB-2971",
+    "TCGA-AB-2996"
+  ],
+  "counts_kohort": {
+    "GSE146173": {
+      "n": 205,
+      "E": 114,
+      "r": 34,
+      "a": 25,
+      "dbl": 14,
+      "eth": 45,
+      "wt": 160
+    },
+    "TCGA-A": {
+      "n": 134,
+      "E": 92,
+      "r": 17,
+      "a": 6,
+      "dbl": 3,
+      "eth": 20,
+      "wt": 114
+    },
+    "BeatAML-baris": {
+      "n": 356,
+      "E": 169,
+      "r": 31,
+      "a": 21,
+      "dbl": 8,
+      "eth": 44,
+      "wt": 312
+    },
+    "BeatAML-subjek": {
+      "n": 320,
+      "E": 148,
+      "r": 26,
+      "a": 20,
+      "dbl": 7,
+      "eth": 39,
+      "wt": 281
+    },
+    "AMLSG": {
+      "n": 1379,
+      "E": 824,
+      "r": 133,
+      "a": 70,
+      "dbl": 18,
+      "eth": 185,
+      "wt": 1194
+    }
+  },
+  "counts_pooled4_baris": {
+    "n": 2074,
+    "E": 1199,
+    "r": 215,
+    "a": 122,
+    "dbl": 43,
+    "eth": 294,
+    "wt": 1780
+  },
+  "counts_pooled4_subjek": {
+    "n": 2038,
+    "E": 1178,
+    "r": 210,
+    "a": 121,
+    "dbl": 42,
+    "eth": 289,
+    "wt": 1749
+  },
+  "counts_pooled3_baris": {
+    "n": 695,
+    "E": 375,
+    "r": 82,
+    "a": 52,
+    "dbl": 25,
+    "eth": 109,
+    "wt": 586
+  },
+  "counts_pooled3_subjek": {
+    "n": 659,
+    "E": 354,
+    "r": 77,
+    "a": 51,
+    "dbl": 24,
+    "eth": 104,
+    "wt": 555
+  },
+  "median_perkohort_max_abs_diff_vs_run_tet2": 0.0,
+  "ci_inversi_lifelines_vs_greenwood_max_abs_diff": 0.0,
+  "km_median_pipeline_ci": "NaN di semua grup (KaplanMeierFitter.median_survival_times tidak ada di lifelines 0.30.3)",
+  "median_dari_titik_km_pooled4": {
+    "ASXL1 saja": 396.0,
+    "Double-mutant": 379.0,
+    "Either-gene": 480.0,
+    "RUNX1 saja": 536.0,
+    "Tidak ada keduanya": 855.0,
+    "Wild-type keduanya": 855.0
+  },
+  "medians": [
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "Wild-type keduanya",
+      "n": 1780,
+      "events": 984,
+      "median_os_hari": 855.0,
+      "median_os_bulan": 28.088042049934295,
+      "median_ci_low_hari": 750.0,
+      "median_ci_high_hari": 1005.0
+    },
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "RUNX1 saja",
+      "n": 172,
+      "events": 125,
+      "median_os_hari": 536.0,
+      "median_os_bulan": 17.608409986859396,
+      "median_ci_low_hari": 407.0,
+      "median_ci_high_hari": 666.0
+    },
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "ASXL1 saja",
+      "n": 79,
+      "events": 54,
+      "median_os_hari": 396.0,
+      "median_os_bulan": 13.009198423127463,
+      "median_ci_low_hari": 342.0,
+      "median_ci_high_hari": 675.0
+    },
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "Double-mutant",
+      "n": 43,
+      "events": 36,
+      "median_os_hari": 379.0,
+      "median_os_bulan": 12.450722733245728,
+      "median_ci_low_hari": 173.0,
+      "median_ci_high_hari": 607.0
+    },
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "Either-gene",
+      "n": 294,
+      "events": 215,
+      "median_os_hari": 480.0,
+      "median_os_bulan": 15.768725361366622,
+      "median_ci_low_hari": 386.0,
+      "median_ci_high_hari": 577.4363021572
+    },
+    {
+      "curve_set": "pooled-4-kohort",
+      "group": "Tidak ada keduanya",
+      "n": 1780,
+      "events": 984,
+      "median_os_hari": 855.0,
+      "median_os_bulan": 28.088042049934295,
+      "median_ci_low_hari": 750.0,
+      "median_ci_high_hari": 1005.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "Wild-type keduanya",
+      "n": 1749,
+      "events": 968,
+      "median_os_hari": 854.6457572416,
+      "median_os_bulan": 28.07640464,
+      "median_ci_low_hari": 748.0,
+      "median_ci_high_hari": 1008.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "RUNX1 saja",
+      "n": 168,
+      "events": 121,
+      "median_os_hari": 541.0,
+      "median_os_bulan": 17.772667542706962,
+      "median_ci_low_hari": 412.0,
+      "median_ci_high_hari": 669.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "ASXL1 saja",
+      "n": 79,
+      "events": 54,
+      "median_os_hari": 396.0,
+      "median_os_bulan": 13.009198423127463,
+      "median_ci_low_hari": 342.0,
+      "median_ci_high_hari": 675.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "Double-mutant",
+      "n": 42,
+      "events": 35,
+      "median_os_hari": 380.0,
+      "median_os_bulan": 12.483574244415243,
+      "median_ci_low_hari": 173.0,
+      "median_ci_high_hari": 621.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "Either-gene",
+      "n": 289,
+      "events": 210,
+      "median_os_hari": 484.0,
+      "median_os_bulan": 15.900131406044677,
+      "median_ci_low_hari": 386.0,
+      "median_ci_high_hari": 581.0
+    },
+    {
+      "curve_set": "pooled-4-kohort-subjek",
+      "group": "Tidak ada keduanya",
+      "n": 1749,
+      "events": 968,
+      "median_os_hari": 854.6457572416,
+      "median_os_bulan": 28.07640464,
+      "median_ci_low_hari": 748.0,
+      "median_ci_high_hari": 1008.0
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "Wild-type keduanya",
+      "n": 586,
+      "events": 300,
+      "median_os_hari": 818.0,
+      "median_os_bulan": 26.872536136662287,
+      "median_ci_low_hari": 660.0,
+      "median_ci_high_hari": 973.7357400376001
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "RUNX1 saja",
+      "n": 57,
+      "events": 42,
+      "median_os_hari": 488.0,
+      "median_os_bulan": 16.031537450722734,
+      "median_ci_low_hari": 305.2306275428,
+      "median_ci_high_hari": 581.0
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "ASXL1 saja",
+      "n": 27,
+      "events": 14,
+      "median_os_hari": 577.4363021572,
+      "median_os_bulan": 18.96965513,
+      "median_ci_low_hari": 323.0,
+      "median_ci_high_hari": null
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "Double-mutant",
+      "n": 25,
+      "events": 19,
+      "median_os_hari": 226.0,
+      "median_os_bulan": 7.424441524310118,
+      "median_ci_low_hari": 90.06805406096001,
+      "median_ci_high_hari": 634.0
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "Either-gene",
+      "n": 109,
+      "events": 75,
+      "median_os_hari": 470.0,
+      "median_os_bulan": 15.440210249671484,
+      "median_ci_low_hari": 342.0,
+      "median_ci_high_hari": 581.0
+    },
+    {
+      "curve_set": "pooled-3-kohort",
+      "group": "Tidak ada keduanya",
+      "n": 586,
+      "events": 300,
+      "median_os_hari": 818.0,
+      "median_os_bulan": 26.872536136662287,
+      "median_ci_low_hari": 660.0,
+      "median_ci_high_hari": 973.7357400376001
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "Wild-type keduanya",
+      "n": 555,
+      "events": 284,
+      "median_os_hari": 792.5988757608001,
+      "median_os_bulan": 26.03807082,
+      "median_ci_low_hari": 633.0,
+      "median_ci_high_hari": 1005.0
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "RUNX1 saja",
+      "n": 53,
+      "events": 38,
+      "median_os_hari": 489.369760406,
+      "median_os_bulan": 16.07653615,
+      "median_ci_low_hari": 335.2533121892,
+      "median_ci_high_hari": 772.0
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "ASXL1 saja",
+      "n": 27,
+      "events": 14,
+      "median_os_hari": 577.4363021572,
+      "median_os_bulan": 18.96965513,
+      "median_ci_low_hari": 323.0,
+      "median_ci_high_hari": null
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "Double-mutant",
+      "n": 24,
+      "events": 18,
+      "median_os_hari": 379.0,
+      "median_os_bulan": 12.450722733245728,
+      "median_ci_low_hari": 99.0,
+      "median_ci_high_hari": 634.0
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "Either-gene",
+      "n": 104,
+      "events": 70,
+      "median_os_hari": 486.0,
+      "median_os_bulan": 15.965834428383705,
+      "median_ci_low_hari": 363.0,
+      "median_ci_high_hari": 621.0
+    },
+    {
+      "curve_set": "pooled-3-kohort-subjek",
+      "group": "Tidak ada keduanya",
+      "n": 555,
+      "events": 284,
+      "median_os_hari": 792.5988757608001,
+      "median_os_bulan": 26.03807082,
+      "median_ci_low_hari": 633.0,
+      "median_ci_high_hari": 1005.0
+    }
+  ],
+  "per_cohort_median_either_wt": {
+    "GSE146173": {
+      "Wild-type keduanya": {
+        "n": 160,
+        "events": 81,
+        "median_os_hari": 1382.0,
+        "median_ci_low_hari": 818.0,
+        "median_ci_high_hari": null
+      },
+      "RUNX1 saja": {
+        "n": 20,
+        "events": 17,
+        "median_os_hari": 432.0,
+        "median_ci_low_hari": 247.0,
+        "median_ci_high_hari": 1177.0
+      },
+      "ASXL1 saja": {
+        "n": 11,
+        "events": 6,
+        "median_os_hari": 1209.0,
+        "median_ci_low_hari": 168.0,
+        "median_ci_high_hari": null
+      },
+      "Double-mutant": {
+        "n": 14,
+        "events": 10,
+        "median_os_hari": 621.0,
+        "median_ci_low_hari": 99.0,
+        "median_ci_high_hari": null
+      },
+      "Either-gene": {
+        "n": 45,
+        "events": 33,
+        "median_os_hari": 607.0,
+        "median_ci_low_hari": 323.0,
+        "median_ci_high_hari": 1177.0
+      },
+      "Tidak ada keduanya": {
+        "n": 160,
+        "events": 81,
+        "median_os_hari": 1382.0,
+        "median_ci_low_hari": 818.0,
+        "median_ci_high_hari": null
+      }
+    },
+    "TCGA-A": {
+      "Wild-type keduanya": {
+        "n": 114,
+        "events": 77,
+        "median_os_hari": 427.3228786208,
+        "median_ci_low_hari": 304.2298714488,
+        "median_ci_high_hari": 518.3916889584001
+      },
+      "RUNX1 saja": {
+        "n": 14,
+        "events": 10,
+        "median_os_hari": 489.369760406,
+        "median_ci_low_hari": 122.09225104756001,
+        "median_ci_high_hari": 671.5073807768
+      },
+      "ASXL1 saja": {
+        "n": 3,
+        "events": 2,
+        "median_os_hari": 577.4363021572,
+        "median_ci_low_hari": 366.276753234,
+        "median_ci_high_hari": null
+      },
+      "Double-mutant": {
+        "n": 3,
+        "events": 3,
+        "median_os_hari": 181.13686424636,
+        "median_ci_low_hari": 90.06805406096001,
+        "median_ci_high_hari": 822.6215604072
+      },
+      "Either-gene": {
+        "n": 20,
+        "events": 15,
+        "median_os_hari": 489.369760406,
+        "median_ci_low_hari": 181.13686424636,
+        "median_ci_high_hari": 671.5073807768
+      },
+      "Tidak ada keduanya": {
+        "n": 114,
+        "events": 77,
+        "median_os_hari": 427.3228786208,
+        "median_ci_low_hari": 304.2298714488,
+        "median_ci_high_hari": 518.3916889584001
+      }
+    },
+    "BeatAML-baris": {
+      "Wild-type keduanya": {
+        "n": 312,
+        "events": 142,
+        "median_os_hari": 864.0,
+        "median_ci_low_hari": 633.0,
+        "median_ci_high_hari": 1705.0
+      },
+      "RUNX1 saja": {
+        "n": 23,
+        "events": 15,
+        "median_os_hari": 541.0,
+        "median_ci_low_hari": 245.0,
+        "median_ci_high_hari": 1237.0
+      },
+      "ASXL1 saja": {
+        "n": 13,
+        "events": 6,
+        "median_os_hari": 386.0,
+        "median_ci_low_hari": 210.0,
+        "median_ci_high_hari": null
+      },
+      "Double-mutant": {
+        "n": 8,
+        "events": 6,
+        "median_os_hari": 135.0,
+        "median_ci_low_hari": 27.0,
+        "median_ci_high_hari": 486.0
+      },
+      "Either-gene": {
+        "n": 44,
+        "events": 27,
+        "median_os_hari": 386.0,
+        "median_ci_low_hari": 245.0,
+        "median_ci_high_hari": 581.0
+      },
+      "Tidak ada keduanya": {
+        "n": 312,
+        "events": 142,
+        "median_os_hari": 864.0,
+        "median_ci_low_hari": 633.0,
+        "median_ci_high_hari": 1705.0
+      }
+    },
+    "BeatAML-subjek": {
+      "Wild-type keduanya": {
+        "n": 281,
+        "events": 126,
+        "median_os_hari": 870.0,
+        "median_ci_low_hari": 597.0,
+        "median_ci_high_hari": null
+      },
+      "RUNX1 saja": {
+        "n": 19,
+        "events": 11,
+        "median_os_hari": 541.0,
+        "median_ci_low_hari": 245.0,
+        "median_ci_high_hari": null
+      },
+      "ASXL1 saja": {
+        "n": 13,
+        "events": 6,
+        "median_os_hari": 386.0,
+        "median_ci_low_hari": 210.0,
+        "median_ci_high_hari": null
+      },
+      "Double-mutant": {
+        "n": 7,
+        "events": 5,
+        "median_os_hari": 135.0,
+        "median_ci_low_hari": 27.0,
+        "median_ci_high_hari": 486.0
+      },
+      "Either-gene": {
+        "n": 39,
+        "events": 22,
+        "median_os_hari": 470.0,
+        "median_ci_low_hari": 289.0,
+        "median_ci_high_hari": 1237.0
+      },
+      "Tidak ada keduanya": {
+        "n": 281,
+        "events": 126,
+        "median_os_hari": 870.0,
+        "median_ci_low_hari": 597.0,
+        "median_ci_high_hari": null
+      }
+    },
+    "AMLSG": {
+      "Wild-type keduanya": {
+        "n": 1194,
+        "events": 684,
+        "median_os_hari": 888.0,
+        "median_ci_low_hari": 740.0,
+        "median_ci_high_hari": 1146.0
+      },
+      "RUNX1 saja": {
+        "n": 115,
+        "events": 83,
+        "median_os_hari": 579.0,
+        "median_ci_low_hari": 407.0,
+        "median_ci_high_hari": 753.0
+      },
+      "ASXL1 saja": {
+        "n": 52,
+        "events": 40,
+        "median_os_hari": 396.0,
+        "median_ci_low_hari": 277.0,
+        "median_ci_high_hari": 675.0
+      },
+      "Double-mutant": {
+        "n": 18,
+        "events": 17,
+        "median_os_hari": 380.0,
+        "median_ci_low_hari": 155.0,
+        "median_ci_high_hari": 702.0
+      },
+      "Either-gene": {
+        "n": 185,
+        "events": 140,
+        "median_os_hari": 480.0,
+        "median_ci_low_hari": 386.0,
+        "median_ci_high_hari": 639.0
+      },
+      "Tidak ada keduanya": {
+        "n": 1194,
+        "events": 684,
+        "median_os_hari": 888.0,
+        "median_ci_low_hari": 740.0,
+        "median_ci_high_hari": 1146.0
+      }
+    }
+  },
+  "logrank_lifelines": {
+    "GSE146173": {
+      "4_level": {
+        "chi2": 10.706010293430163,
+        "p": 0.013426594893644754,
+        "df": 3
+      },
+      "either": {
+        "chi2": 7.613110684201081,
+        "p": 0.005794543759483267,
+        "df": 1
+      }
+    },
+    "TCGA-A": {
+      "4_level": {
+        "chi2": 1.6761597995247022,
+        "p": 0.6422469593683431,
+        "df": 3
+      },
+      "either": {
+        "chi2": 0.14829399214863437,
+        "p": 0.7001710405603376,
+        "df": 1
+      }
+    },
+    "BeatAML-baris": {
+      "4_level": {
+        "chi2": 16.997217061392785,
+        "p": 0.0007076743999634153,
+        "df": 3
+      },
+      "either": {
+        "chi2": 6.085915401119408,
+        "p": 0.01362637460943363,
+        "df": 1
+      }
+    },
+    "BeatAML-subjek": {
+      "4_level": {
+        "chi2": 10.082264694031302,
+        "p": 0.017879644338884886,
+        "df": 3
+      },
+      "either": {
+        "chi2": 2.144082538728737,
+        "p": 0.14312057251162963,
+        "df": 1
+      }
+    },
+    "AMLSG": {
+      "4_level": {
+        "chi2": 27.912405019428654,
+        "p": 3.789090311360626e-06,
+        "df": 3
+      },
+      "either": {
+        "chi2": 24.030493764381713,
+        "p": 9.482200872407505e-07,
+        "df": 1
+      }
+    },
+    "pooled-3-kohort": {
+      "4_level": {
+        "chi2": 16.57216679447771,
+        "p": 0.000865353555445854,
+        "df": 3
+      },
+      "either": {
+        "chi2": 10.804797009841023,
+        "p": 0.001012374251958102,
+        "df": 1
+      }
+    },
+    "pooled-3-kohort-subjek": {
+      "4_level": {
+        "chi2": 11.742692455186894,
+        "p": 0.00831862948269982,
+        "df": 3
+      },
+      "either": {
+        "chi2": 7.280368419305244,
+        "p": 0.00697122368926717,
+        "df": 1
+      }
+    },
+    "pooled-4-kohort": {
+      "4_level": {
+        "chi2": 41.098204442301714,
+        "p": 6.2329814956525705e-09,
+        "df": 3
+      },
+      "either": {
+        "chi2": 35.19337176399405,
+        "p": 2.9853791344024156e-09,
+        "df": 1
+      }
+    },
+    "pooled-4-kohort-subjek": {
+      "4_level": {
+        "chi2": 36.66927230191713,
+        "p": 5.405714295504407e-08,
+        "df": 3
+      },
+      "either": {
+        "chi2": 31.308131956881866,
+        "p": 2.2015555336372934e-08,
+        "df": 1
+      }
+    }
+  },
+  "pooled4_atrisk_baku": {
+    "Wild-type keduanya": [
+      1780,
+      1157,
+      846,
+      702,
+      382,
+      43
+    ],
+    "RUNX1 saja": [
+      172,
+      105,
+      62,
+      44,
+      19,
+      2
+    ],
+    "ASXL1 saja": [
+      79,
+      44,
+      28,
+      24,
+      10,
+      4
+    ],
+    "Double-mutant": [
+      43,
+      21,
+      11,
+      8,
+      2,
+      0
+    ],
+    "Either-gene": [
+      294,
+      170,
+      101,
+      76,
+      31,
+      6
+    ],
+    "Tidak ada keduanya": [
+      1780,
+      1157,
+      846,
+      702,
+      382,
+      43
+    ]
+  },
+  "per_cohort_atrisk_baku": {
+    "GSE146173": {
+      "Wild-type keduanya": [
+        160,
+        120,
+        93,
+        77,
+        15,
+        0
+      ],
+      "RUNX1 saja": [
+        20,
+        12,
+        8,
+        6,
+        0,
+        0
+      ],
+      "ASXL1 saja": [
+        11,
+        7,
+        6,
+        6,
+        1,
+        0
+      ],
+      "Double-mutant": [
+        14,
+        9,
+        5,
+        4,
+        1,
+        0
+      ],
+      "Either-gene": [
+        45,
+        28,
+        19,
+        16,
+        2,
+        0
+      ],
+      "Tidak ada keduanya": [
+        160,
+        120,
+        93,
+        77,
+        15,
+        0
+      ]
+    },
+    "TCGA-A": {
+      "Wild-type keduanya": [
+        114,
+        56,
+        29,
+        16,
+        2,
+        0
+      ],
+      "RUNX1 saja": [
+        14,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      "ASXL1 saja": [
+        3,
+        3,
+        1,
+        1,
+        0,
+        0
+      ],
+      "Double-mutant": [
+        3,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "Either-gene": [
+        20,
+        11,
+        3,
+        1,
+        0,
+        0
+      ],
+      "Tidak ada keduanya": [
+        114,
+        56,
+        29,
+        16,
+        2,
+        0
+      ]
+    },
+    "BeatAML-baris": {
+      "Wild-type keduanya": [
+        312,
+        169,
+        111,
+        77,
+        41,
+        0
+      ],
+      "RUNX1 saja": [
+        23,
+        13,
+        6,
+        4,
+        2,
+        0
+      ],
+      "ASXL1 saja": [
+        13,
+        5,
+        4,
+        2,
+        1,
+        0
+      ],
+      "Double-mutant": [
+        8,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Either-gene": [
+        44,
+        19,
+        10,
+        6,
+        3,
+        0
+      ],
+      "Tidak ada keduanya": [
+        312,
+        169,
+        111,
+        77,
+        41,
+        0
+      ]
+    },
+    "AMLSG": {
+      "Wild-type keduanya": [
+        1194,
+        812,
+        613,
+        532,
+        324,
+        43
+      ],
+      "RUNX1 saja": [
+        115,
+        73,
+        47,
+        34,
+        17,
+        2
+      ],
+      "ASXL1 saja": [
+        52,
+        29,
+        17,
+        15,
+        8,
+        4
+      ],
+      "Double-mutant": [
+        18,
+        10,
+        5,
+        4,
+        1,
+        0
+      ],
+      "Either-gene": [
+        185,
+        112,
+        69,
+        53,
+        26,
+        6
+      ],
+      "Tidak ada keduanya": [
+        1194,
+        812,
+        613,
+        532,
+        324,
+        43
+      ]
+    }
+  },
+  "jumlah_lookup_tet2_per_kohort": {
+    "Wild-type keduanya": [
+      1780,
+      1161,
+      849,
+      706,
+      386,
+      47
+    ],
+    "RUNX1 saja": [
+      172,
+      109,
+      67,
+      48,
+      23,
+      6
+    ],
+    "ASXL1 saja": [
+      79,
+      47,
+      32,
+      28,
+      14,
+      8
+    ],
+    "Double-mutant": [
+      43,
+      25,
+      15,
+      12,
+      6,
+      4
+    ],
+    "Either-gene": [
+      294,
+      174,
+      106,
+      80,
+      35,
+      10
+    ],
+    "Tidak ada keduanya": [
+      1780,
+      1161,
+      849,
+      706,
+      386,
+      47
+    ]
+  },
+  "baku_minus_jumlah_lookup": {
+    "Wild-type keduanya": [
+      0,
+      -4,
+      -3,
+      -4,
+      -4,
+      -4
+    ],
+    "RUNX1 saja": [
+      0,
+      -4,
+      -5,
+      -4,
+      -4,
+      -4
+    ],
+    "ASXL1 saja": [
+      0,
+      -3,
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "Double-mutant": [
+      0,
+      -4,
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "Either-gene": [
+      0,
+      -4,
+      -5,
+      -4,
+      -4,
+      -4
+    ],
+    "Tidak ada keduanya": [
+      0,
+      -4,
+      -3,
+      -4,
+      -4,
+      -4
+    ]
+  },
+  "aditif_semua_sel": true,
+  "rows_medians_csv": 24,
+  "rows_points_csv": 2978,
+  "rows_logrank_csv": 18,
+  "rows_atrisk_csv": 36,
+  "ipd_pooled4_baris": 2074,
+  "ipd_pooled3_baris": 695
+}

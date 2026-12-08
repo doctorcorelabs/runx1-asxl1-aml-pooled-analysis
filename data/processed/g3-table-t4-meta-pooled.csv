@@ -1,0 +1,17 @@
+Uji ko-primer,Pooled,n (event),HR fixed effect (95% CI),HR random effects (95% CI),nilai p mentah,nilai p Holm-adjusted,"Q (df, p)",I2
+RUNX1-mut vs wild-type,3 kohort (baris),695 (375),"1,76 (1,33-2,32)","1,75 (1,32-2,33)","7,41e-05",-,"2,06 (df 2, p=0,357)","3,0%"
+RUNX1-mut vs wild-type,"3 kohort (subjek, ANY-ROW; tanpa AMLSG dan GSE37642)",659 (354),"1,62 (1,21-2,17)","1,62 (1,21-2,17)","0,0011",-,"1,89 (df 2, p=0,388)",0%
+RUNX1-mut vs wild-type,"4 kohort (3 + GSE37642, baris)",1063 (651),"1,97 (1,61-2,41)","1,94 (1,55-2,43)","6,97e-11",-,"3,48 (df 3, p=0,324)","13,7%"
+RUNX1-mut vs wild-type,"5 kohort (4 + AMLSG; baris, sensitivitas)",2442 (1475),"1,73 (1,49-2,00)","1,76 (1,42-2,18)","2,06e-13","6,17e-13","6,51 (df 4, p=0,164)","38,6%"
+RUNX1-mut vs wild-type,"5 kohort (subjek, ANY-ROW; primer)",2406 (1454),"1,69 (1,46-1,96)","1,72 (1,39-2,11)","2,75e-12","8,26e-12","6,43 (df 4, p=0,169)","37,8%"
+ASXL1-mut vs wild-type,3 kohort (baris),695 (375),"1,40 (0,98-2,01)","1,40 (0,98-2,01)","0,066",-,"1,04 (df 2, p=0,593)",0%
+ASXL1-mut vs wild-type,"3 kohort (subjek, ANY-ROW; tanpa AMLSG dan GSE37642)",659 (354),"1,36 (0,94-1,96)","1,36 (0,94-1,96)","0,101",-,"0,72 (df 2, p=0,699)",0%
+ASXL1-mut vs wild-type,"4 kohort (3 + AMLSG; baris, sensitivitas)",2074 (1199),"1,62 (1,30-2,01)","1,62 (1,30-2,01)","1,26e-05","1,26e-05","1,75 (df 3, p=0,626)",0%
+ASXL1-mut vs wild-type,"4 kohort (subjek, ANY-ROW; primer)",2038 (1178),"1,60 (1,29-1,99)","1,60 (1,29-1,99)","2,06e-05","2,06e-05","1,68 (df 3, p=0,642)",0%
+Either-gene vs tidak ada keduanya,3 kohort (baris),695 (375),"1,55 (1,20-2,00)","1,54 (1,16-2,03)","8,67e-04",-,"2,31 (df 2, p=0,315)","13,3%"
+Either-gene vs tidak ada keduanya,"3 kohort (subjek, ANY-ROW; tanpa AMLSG dan GSE37642)",659 (354),"1,45 (1,11-1,89)","1,44 (1,10-1,90)","0,0064",-,"2,12 (df 2, p=0,346)","5,8%"
+Either-gene vs tidak ada keduanya,"4 kohort (3 + AMLSG; baris, sensitivitas)",2074 (1199),"1,57 (1,35-1,82)","1,57 (1,35-1,82)","2,83e-09","5,66e-09","1,84 (df 3, p=0,607)",0%
+Either-gene vs tidak ada keduanya,"4 kohort (subjek, ANY-ROW; primer)",2038 (1178),"1,54 (1,32-1,79)","1,54 (1,32-1,79)","2,11e-08","4,22e-08","1,91 (df 3, p=0,590)",0%
+"RUNX1-mut vs wild-type (Model B, adjusted)","5 kohort (subjek, ANY-ROW; primer Model B)",2201 (1327),"1,46 (1,24-1,71)","1,46 (1,24-1,71)","4,28e-06","1,28e-05","1,77 (df 4, p=0,778)",0%
+"ASXL1-mut vs wild-type (Model B, adjusted)","4 kohort (subjek, ANY-ROW; primer Model B)",1833 (1051),"1,48 (1,17-1,87)","1,48 (1,17-1,87)","0,0011","0,0011","2,19 (df 3, p=0,533)",0%
+"Either-gene vs tidak ada keduanya (Model B, adjusted)","4 kohort (subjek, ANY-ROW; primer Model B)",1833 (1051),"1,42 (1,20-1,68)","1,42 (1,20-1,68)","5,59e-05","0,00011","0,63 (df 3, p=0,891)",0%

@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/gerstung-lab/AML-multistage",
+  "citation": "Gerber et al. AMLSG cohort; files as cited in the manuscript Methods 2.2.2 (SHA-256 verified on download).",
+  "download_target": "data/raw/amls-g/",
+  "download_script": "scripts/download/download-amlsg.py",
+  "files": [
+    {
+      "name": "AMLSG_Clinical_Anon.RData",
+      "bytes": 96505,
+      "sha256": "b0720bc340664de482389cacf74cfecfeec5f3a6adb7a5ba9533486313f78bb8"
+    },
+    {
+      "name": "AMLSG_Genetic.txt",
+      "bytes": 537966,
+      "sha256": "8b3a399f491d28fa8af7e3e24c896637023e66720ffbcd021b9e43e2995d902d"
+    }
+  ]
+}

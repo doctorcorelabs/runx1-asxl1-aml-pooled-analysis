@@ -1,0 +1,56 @@
+G3-SENS-IPD2-FLT3-R dimulai
+R R version 4.5.0 (2025-04-11) survival 3.8.12
+IPD: n=2003 E=1152
+FLT3-ITD: mut=512 wt=1491
+R-FIT runx1: n=2003 nevent=1152 HR=1.3680 (1.1414-1.6395) p=0.0006932
+  PH km: global chi2=3.523 df=4 p=0.4745 | eksposur p=0.09833
+  PH rank: global chi2=3.353 df=4 p=0.5005 | eksposur p=0.08965
+  zph-km runx1:
+        chisq df     p
+runx1  2.7324  1 0.098
+age    0.2611  1 0.609
+npm1   0.8977  1 0.343
+tp53   0.0248  1 0.875
+GLOBAL 3.5226  4 0.474
+  zph-rank runx1:
+       chisq df    p
+runx1  2.881  1 0.09
+age    0.181  1 0.67
+npm1   0.553  1 0.46
+tp53   0.044  1 0.83
+GLOBAL 3.353  4 0.50
+R-FIT asxl1: n=2003 nevent=1152 HR=1.4129 (1.1241-1.7759) p=0.003047
+  PH km: global chi2=1.308 df=4 p=0.86 | eksposur p=0.5445
+  PH rank: global chi2=1.152 df=4 p=0.886 | eksposur p=0.4349
+  zph-km asxl1:
+        chisq df    p
+asxl1  0.3673  1 0.54
+age    0.1904  1 0.66
+npm1   0.8508  1 0.36
+tp53   0.0175  1 0.89
+GLOBAL 1.3079  4 0.86
+  zph-rank asxl1:
+        chisq df    p
+asxl1  0.6098  1 0.43
+age    0.1287  1 0.72
+npm1   0.5054  1 0.48
+tp53   0.0336  1 0.85
+GLOBAL 1.1518  4 0.89
+R-FIT either: n=2003 nevent=1152 HR=1.3903 (1.1811-1.6365) p=7.479e-05
+  PH km: global chi2=3.101 df=4 p=0.5411 | eksposur p=0.1279
+  PH rank: global chi2=3.014 df=4 p=0.5555 | eksposur p=0.1101
+  zph-km either:
+       chisq df    p
+either 2.318  1 0.13
+age    0.241  1 0.62
+npm1   0.925  1 0.34
+tp53   0.030  1 0.86
+GLOBAL 3.101  4 0.54
+  zph-rank either:
+        chisq df    p
+either 2.5528  1 0.11
+age    0.1666  1 0.68
+npm1   0.5680  1 0.45
+tp53   0.0506  1 0.82
+GLOBAL 3.0139  4 0.56
+G3-SENS-IPD2-FLT3-R SELESAI

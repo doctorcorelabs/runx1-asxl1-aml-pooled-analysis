@@ -1,0 +1,10 @@
+# Canonical environment. Versions read from the analysis machine (muse-5) on 2026-12-08.
+# Python 3.13.5
+lifelines==0.30.3
+pandas==2.3.3
+numpy==2.5.5
+scipy==1.18.1
+pyreadr==0.5.9
+matplotlib==3.11.2
+
+# R 4.5.0, package survival 3.8.12 (install from CRAN; no requirements file for R).
